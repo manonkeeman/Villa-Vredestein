@@ -2,6 +2,7 @@ import React, { useEffect } from "react";
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import Nav from "./Components/Nav/Nav";
 import Footer from "./Components/Footer/Footer";
+import { useContent } from "./i18n/content";
 import Experience from "./Components/Experience/Experience";
 import CookieConsent from "./Components/CookieConsent/CookieConsent";
 import Home from "./Pages/Public/Home";
@@ -42,6 +43,7 @@ function TrackPageView() {
 }
 
 function BackToTopBtn() {
+    const tc = useContent();
     const [visible, setVisible] = React.useState(false);
     useEffect(() => {
         const onScroll = () => setVisible(window.scrollY > 300);
@@ -53,7 +55,7 @@ function BackToTopBtn() {
         <button
             className="back-to-top"
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            aria-label="Naar boven"
+            aria-label={tc("Naar boven")}
         >
             ↑
         </button>

@@ -109,14 +109,17 @@ const VerblijfDetail = () => {
                         <h2 className="vd-section-title">{tc("Foto's")}</h2>
                         <div className="vd-galerij-grid">
                             {rest.map((img) => (
-                                <div key={img.src} className="vd-galerij-item">
-                                    <img
-                                        src={img.src}
-                                        alt={tc(img.alt)}
-                                        loading="lazy"
-                                        style={img.pos ? { objectPosition: img.pos } : undefined}
-                                    />
-                                </div>
+                                <figure key={img.src} className="vd-galerij-fig">
+                                    <div className="vd-galerij-item">
+                                        <img
+                                            src={img.src}
+                                            alt={tc(img.alt)}
+                                            loading="lazy"
+                                            style={img.pos ? { objectPosition: img.pos } : undefined}
+                                        />
+                                    </div>
+                                    {img.cap && <figcaption className="vd-galerij-cap">{tc(img.cap)}</figcaption>}
+                                </figure>
                             ))}
                         </div>
                     </div>

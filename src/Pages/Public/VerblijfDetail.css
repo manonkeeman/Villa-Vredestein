@@ -141,3 +141,5 @@
 .vd-galerij-item img { border-radius: 10px; }
 .vd-galerij-item { display: flex; align-items: center; justify-content: center; }
 .vd-galerij-item img { width: auto; height: auto; max-width: 100%; max-height: 100%; }
+.vd-galerij-fig { margin: 0; }
+.vd-galerij-cap { margin-top: .55rem; font-size: .8rem; line-height: 1.5; color: #988068; font-style: italic; }
