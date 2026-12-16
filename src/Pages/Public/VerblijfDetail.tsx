@@ -5,6 +5,7 @@ import { useTranslation } from "react-i18next";
 import { OPTIES } from "../../Data/verblijfOpties";
 import NotFound from "./NotFound";
 import "./VerblijfDetail.css";
+import Breadcrumbs from "../../Components/Seo/Breadcrumbs";
 import { useContent } from "../../i18n/content";
 
 const VerblijfDetail = () => {
@@ -47,13 +48,17 @@ const VerblijfDetail = () => {
                 <meta property="og:url" content={canonicalUrl} />
                 <meta property="og:title" content={`${tc(optie.titel)}, Villa Vredestein`} />
                 <meta property="og:description" content={tc(optie.beschrijving)} />
-                <meta property="og:image" content={hero.src} />
+                <meta property="og:image" content={`https://villavredestein.com${hero.src}`} />
                 <meta property="og:site_name" content="Villa Vredestein" />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content={`${tc(optie.titel)}, Villa Vredestein`} />
                 <meta name="twitter:description" content={tc(optie.beschrijving)} />
-                <meta name="twitter:image" content={hero.src} />
+                <meta name="twitter:image" content={`https://villavredestein.com${hero.src}`} />
             </Helmet>
+            <Breadcrumbs items={[
+                { name: "Verblijven en verhuur", url: "https://villavredestein.com/verblijven" },
+                { name: optie.titel, url: canonicalUrl },
+            ]} />
 
             {/* Hero */}
             <header className="vd-hero">

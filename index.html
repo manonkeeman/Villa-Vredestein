@@ -37,11 +37,11 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["LodgingBusiness", "TouristAttraction"],
+        "@type": ["LodgingBusiness", "LandmarksOrHistoricalBuildings"],
         "@id": "https://villavredestein.com/#business",
         "name": "Villa Vredestein",
         "alternateName": "Rustoord Vredestein",
-        "description": "Historische villa uit 1905 aan de Hoofdstraat in Driebergen-Rijsenburg. Gebouwd door burgemeester Baltus Koker, gerenoveerd door Manon Keeman en Maxim Staal. Verblijf en verhuur in een bijzonder pand op de Utrechtse Heuvelrug.",
+        "description": "Historische villa uit 1905 aan de Hoofdstraat 147 in Driebergen-Rijsenburg, op de Utrechtse Heuvelrug. Gebouwd in opdracht van B.J. Koker, later rustoord, pension, kantoor, verzorgingshuis en studentenhuis. Sinds 2020 gerestaureerd door Manon Keeman en Maxim Staal. Logeerkamer, tijdelijk verblijf, de hele villa en fotoproducties.",
         "url": "https://villavredestein.com",
         "logo": {
           "@type": "ImageObject",
@@ -73,18 +73,19 @@
         "hasMap": "https://maps.google.com/?q=Hoofdstraat+147+Driebergen-Rijsenburg",
         "sameAs": ["https://www.instagram.com/villa.vredestein"],
         "priceRange": "Op aanvraag",
-        "numberOfRooms": 6,
+        "numberOfRooms": 7,
         "amenityFeature": [
           { "@type": "LocationFeatureSpecification", "name": "Tuin", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "Gedeelde woonkamer", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "Historisch pand", "value": true },
           { "@type": "LocationFeatureSpecification", "name": "Beschikbaar als decor voor fotoproducties", "value": true }
         ],
-        "founder": { "@type": "Person", "name": "Baltus Koker" },
-        "employee": [
+        "founder": [
           { "@type": "Person", "name": "Manon Keeman" },
           { "@type": "Person", "name": "Maxim Staal" }
-        ]
+        ],
+        "knowsAbout": ["Geschiedenis van Driebergen-Rijsenburg", "Restauratie van een villa uit 1905", "Huisbiografie Hoofdstraat 147"],
+        "subjectOf": { "@type": "Book", "name": "Hoofdstraat 147", "url": "https://villavredestein.com/boek" }
       },
       {
         "@type": "WebSite",
@@ -94,19 +95,6 @@
         "description": "Historische villa uit 1905 in Driebergen-Rijsenburg.",
         "inLanguage": ["nl", "en", "fr", "de", "es", "it"],
         "about": { "@id": "https://villavredestein.com/#business" }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://villavredestein.com/" },
-          { "@type": "ListItem", "position": 2, "name": "Tijdlijn", "item": "https://villavredestein.com/tijdlijn" },
-          { "@type": "ListItem", "position": 3, "name": "Galerij", "item": "https://villavredestein.com/galerij" },
-          { "@type": "ListItem", "position": 4, "name": "Omgeving", "item": "https://villavredestein.com/omgeving" },
-          { "@type": "ListItem", "position": 5, "name": "Verblijven en verhuur", "item": "https://villavredestein.com/verblijven" },
-          { "@type": "ListItem", "position": 6, "name": "Over ons", "item": "https://villavredestein.com/verhaal" },
-          { "@type": "ListItem", "position": 7, "name": "In de pers", "item": "https://villavredestein.com/in-de-pers" },
-          { "@type": "ListItem", "position": 8, "name": "Contact", "item": "https://villavredestein.com/contact" }
-        ]
       }
     ]
   }

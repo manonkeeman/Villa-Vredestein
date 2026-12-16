@@ -8,6 +8,7 @@ import ImgWoonkamerSlopen from "../../Assets/Images/rest-woonkamer-vloer-slopen.
 import ImgWoonkamerNu from "../../Assets/Images/int-woonkamer.jpg";
 import NotFound from "./NotFound";
 import "./GalerijVilla.css";
+import Breadcrumbs from "../../Components/Seo/Breadcrumbs";
 import { useContent } from "../../i18n/content";
 
 const GalerijCategorie = () => {
@@ -79,6 +80,10 @@ const GalerijCategorie = () => {
                 <meta name="twitter:description" content={tc(cat.intro)} />
                 <meta name="twitter:image" content="https://villavredestein.com/og-image.jpg" />
             </Helmet>
+            <Breadcrumbs items={[
+                { name: "Galerij", url: "https://villavredestein.com/galerij" },
+                { name: cat.label, url: canonicalUrl },
+            ]} />
 
             <header className="gv-header">
                 <Link to="/galerij" className="gv-back-link">{tc("← Alle categorieën")}</Link>

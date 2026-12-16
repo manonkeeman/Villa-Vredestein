@@ -16,6 +16,15 @@ import Villa9 from "../../Assets/Images/BezoekOnsVillaVredestein.jpg";
 import CarpeDiemVideo from "../../Assets/Videos/carpe-diem.mp4";
 import CafeRacer1 from "../../Assets/Images/cafe-racer-1.jpg";
 import { useContent } from "../../i18n/content";
+import Breadcrumbs from "../../Components/Seo/Breadcrumbs";
+
+const MAANDEN = ["januari", "februari", "maart", "april", "mei", "juni", "juli", "augustus", "september", "oktober", "november", "december"];
+// "15 januari 2024" -> "2024-01-15" (schema.org en Open Graph vragen ISO 8601)
+const isoDatum = (d?: string) => {
+    const m = /^(\d{1,2}) ([a-z]+) (\d{4})$/.exec((d || "").trim().toLowerCase());
+    const maand = m ? MAANDEN.indexOf(m[2]) + 1 : 0;
+    return m && maand ? `${m[3]}-${String(maand).padStart(2, "0")}-${m[1].padStart(2, "0")}` : undefined;
+};
 
 const imageMap = {
     "villa-vredestein": Villa1,
@@ -51,7 +60,10 @@ const Blog = () => {
 
     const langCode = i18n.language?.split("-")[0] || "nl";
     const canonicalUrl = `https://villavredestein.com/blog/${slug}`;
-    const ogImage = `https://villavredestein.com/og-image.jpg`;
+    const ogImage = image ? `https://villavredestein.com${image}` : `https://villavredestein.com/og-image.jpg`;
+    const nlBlogs = t("blogs", { lng: "nl", returnObjects: true });
+    const nlBlog = Array.isArray(nlBlogs) ? nlBlogs.find((b) => b.slug === slug) : null;
+    const published = isoDatum(nlBlog?.date);
     const video = videoMap[slug] || null;
     const inlineMedia = inlineMediaMap[slug] || [];
 
@@ -60,7 +72,8 @@ const Blog = () => {
         "@type": "Article",
         "headline": blog.title,
         "description": blog.summary,
-        "datePublished": blog.date,
+        "datePublished": published,
+        "inLanguage": langCode,
         "author": { "@type": "Person", "name": "Manon Keeman" },
         "publisher": {
             "@type": "Organization",
@@ -82,19 +95,17 @@ const Blog = () => {
                 <meta property="og:title" content={`${blog.title}, Villa Vredestein`} />
                 <meta property="og:description" content={tc(blog.summary)} />
                 <meta property="og:image" content={ogImage} />
-                <meta property="og:image:width" content="1200" />
-                <meta property="og:image:height" content="630" />
-                <meta property="og:image:type" content="image/jpeg" />
                 <meta property="og:image:alt" content={tc("Villa Vredestein, historische villa uit 1905 in Driebergen-Rijsenburg")} />
                 <meta property="og:type" content="article" />
                 <meta property="og:url" content={canonicalUrl} />
-                <meta property="article:published_time" content={blog.date} />
+                {published && <meta property="article:published_time" content={published} />}
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta name="twitter:title" content={`${blog.title}, Villa Vredestein`} />
                 <meta name="twitter:description" content={tc(blog.summary)} />
                 <meta name="twitter:image" content={ogImage} />
                 <script type="application/ld+json">{articleSchema}</script>
             </Helmet>
+            <Breadcrumbs items={[{ name: blog.title, url: canonicalUrl }]} />
 
             <article className="blog-article">
                 <header className="blog-header">

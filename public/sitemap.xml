@@ -13,7 +13,7 @@
   <!-- Home -->
   <url>
     <loc>https://villavredestein.com/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/" />
@@ -23,7 +23,7 @@
   <!-- Verblijven (hoogste prioriteit na home) -->
   <url>
     <loc>https://villavredestein.com/verblijven</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.95</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/verblijven" />
@@ -33,7 +33,7 @@
   <!-- Verblijven detailpagina's -->
   <url>
     <loc>https://villavredestein.com/verblijven/kamer</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/verblijven/kamer" />
@@ -41,7 +41,7 @@
   </url>
   <url>
     <loc>https://villavredestein.com/verblijven/tijdelijk</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/verblijven/tijdelijk" />
@@ -49,7 +49,7 @@
   </url>
   <url>
     <loc>https://villavredestein.com/verblijven/villa</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/verblijven/villa" />
@@ -57,7 +57,7 @@
   </url>
   <url>
     <loc>https://villavredestein.com/verblijven/fotoproductie</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/verblijven/fotoproductie" />
@@ -67,7 +67,7 @@
   <!-- Over ons (canonical slug: /verhaal) -->
   <url>
     <loc>https://villavredestein.com/verhaal</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/verhaal" />
@@ -88,7 +88,7 @@
   <!-- De Ruimtes -->
   <url>
     <loc>https://villavredestein.com/ruimtes</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/ruimtes" />
@@ -118,7 +118,7 @@
   <!-- Het boek -->
   <url>
     <loc>https://villavredestein.com/boek</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/boek" />
@@ -128,7 +128,7 @@
   <!-- Het boek lezen -->
   <url>
     <loc>https://villavredestein.com/boek/lezen</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/boek/lezen" />
@@ -138,25 +138,15 @@
   <!-- Villa Galerij (hoofdnavigatie: Galerij) -->
   <url>
     <loc>https://villavredestein.com/galerij</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/galerij" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://villavredestein.com/galerij" />
   </url>
-
-  <!-- Galerij categorieën -->
-  <url>
-    <loc>https://villavredestein.com/galerij/samenleven</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/galerij/samenleven" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://villavredestein.com/galerij/samenleven" />
-  </url>
   <url>
     <loc>https://villavredestein.com/galerij/ansichtkaarten</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/galerij/ansichtkaarten" />
@@ -164,7 +154,7 @@
   </url>
   <url>
     <loc>https://villavredestein.com/galerij/geschiedenis</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/galerij/geschiedenis" />
@@ -172,7 +162,7 @@
   </url>
   <url>
     <loc>https://villavredestein.com/galerij/plattegrond</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/galerij/plattegrond" />
@@ -180,7 +170,7 @@
   </url>
   <url>
     <loc>https://villavredestein.com/galerij/de-verbouwing</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/galerij/de-verbouwing" />
@@ -190,7 +180,7 @@
   <!-- Tijdlijn -->
   <url>
     <loc>https://villavredestein.com/tijdlijn</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/tijdlijn" />
@@ -200,7 +190,7 @@
   <!-- Contact -->
   <url>
     <loc>https://villavredestein.com/contact</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.75</priority>
     <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/contact" />

@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { useContent } from "../../i18n/content";
 import chaptersData from "../../Data/boekTekst.json";
 import "./BoekLezen.css";
+import Breadcrumbs from "../../Components/Seo/Breadcrumbs";
 
 // De boektekst (Nederlands) staat in src/Data/boekTekst.json; de pagina zelf is vertaald.
 type Block =
@@ -102,6 +103,10 @@ const BoekLezen = () => {
                 <meta property="og:site_name" content="Villa Vredestein" />
                 <meta name="twitter:card" content="summary_large_image" />
             </Helmet>
+            <Breadcrumbs items={[
+                { name: "Het boek Hoofdstraat 147", url: "https://villavredestein.com/boek" },
+                { name: "Lees het boek", url: "https://villavredestein.com/boek/lezen" },
+            ]} />
 
             <header className="bl-head">
                 <Link to="/boek" className="bl-back">← {tc("Terug naar het boek")}</Link>
