@@ -1,6 +1,5 @@
 import IntWoonkamer        from "../Assets/Images/int-woonkamer.jpg";
 import IntKroonluchterAvond from "../Assets/Images/int-kroonluchter-bloemen.jpg";
-import IntMiddenverdieping from "../Assets/Images/int-middenverdieping.jpg";
 import RestGietvloer       from "../Assets/Images/rest-gietvloer.jpg";
 import LifeKokenNieuw      from "../Assets/Images/life-koken-nieuwe-keuken.jpg";
 import LifeKokenVredestein from "../Assets/Images/life-koken-vredestein.jpg";
@@ -8,11 +7,11 @@ import LifeBuitenEten      from "../Assets/Images/life-buiten-eten.jpg";
 import LifeAvondsfeer      from "../Assets/Images/life-avondsfeer.jpg";
 import TuinTerras          from "../Assets/Images/tuin-terras.jpg";
 import ExtHoogte           from "../Assets/Images/ext-hoogte.jpg";
-import ExtVillaVoorkant    from "../Assets/Images/ext-villa-voorkant.jpg";
 import ExtVillaBloei       from "../Assets/Images/ext-villa-bloei.jpg";
 import ExtVredesteinBord   from "../Assets/Images/ext-vredestein-bord.jpg";
 import FotoSchuurdeur      from "../Assets/Images/fotoproductie-schuurdeur.jpg";
 import FotoOprijlaan       from "../Assets/Images/fotoproductie-oprijlaan.jpg";
+import PlattegrondKamers   from "../Assets/Images/plattegrond-tweede-verd-kamers.jpg";
 import FotoBackstage1      from "../Assets/Images/fotoproductie-backstage-1.jpg";
 
 export type VerblijfAfbeelding = { src: string; alt: string; pos?: string };
@@ -46,7 +45,7 @@ export const OPTIES: VerblijfOptie[] = [
         kenmerken: ["Vanaf één nacht", "Eigen kamer", "Gedeelde badkamer & keuken", "Gedeelde zitruimte", "Tuin & terras", "Parkeerplaats"],
         afbeeldingen: [
             { src: ExtHoogte, alt: "Villa Vredestein aan de Hoofdstraat, met de kamers op de bovenste verdieping" },
-            { src: ExtVillaVoorkant, alt: "Voorgevel van Villa Vredestein" },
+            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de zit-slaapkamers, badkamer en gang" },
             { src: IntKroonluchterAvond, alt: "Het erker raam van Villa Vredestein op een warme avond" },
             { src: LifeAvondsfeer, alt: "Het erf van Villa Vredestein in de avond" },
         ],
@@ -88,9 +87,9 @@ export const OPTIES: VerblijfOptie[] = [
         featured: true,
         afbeeldingen: [
             { src: TuinTerras, alt: "Tuin en terras van Villa Vredestein" },
+            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de zit-slaapkamers, badkamer en gang" },
             { src: LifeBuitenEten, alt: "Samen buiten eten op het terras" },
             { src: LifeKokenVredestein, alt: "Gedeelde keuken in Villa Vredestein" },
-            { src: IntMiddenverdieping, alt: "Trap en overloop naar de kamers" },
         ],
     },
     {
