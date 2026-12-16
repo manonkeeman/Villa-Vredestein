@@ -139,3 +139,5 @@
 
 /* Foto's met eigen afgeronde hoeken, ook als er balken omheen staan */
 .vd-galerij-item img { border-radius: 10px; }
+.vd-galerij-item { display: flex; align-items: center; justify-content: center; }
+.vd-galerij-item img { width: auto; height: auto; max-width: 100%; max-height: 100%; }
