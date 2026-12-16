@@ -56,15 +56,13 @@ const Contact = () => {
                             <p>{tc("Hoofdstraat 147")}<br />{tc("3971 KJ Driebergen-Rijsenburg")}</p>
                         </div>
                     </div>
-                    <a
-                        href="https://wa.me/31625015299"
-                        target="_blank"
-                        rel="noreferrer"
-                        className="ct-info-block ct-info-block--icon-only"
-                        aria-label={tc("Contact via WhatsApp: +31 6 25 01 52 99")}
-                    >
-                        <FaWhatsapp className="ct-info-icon ct-info-icon--lg" aria-hidden="true" />
-                    </a>
+                    <div className="ct-info-block">
+                        <FaWhatsapp className="ct-info-icon" aria-hidden="true" />
+                        <div>
+                            <h3>{tc("WhatsApp")}</h3>
+                            <a href="https://wa.me/31625015299" target="_blank" rel="noreferrer" aria-label={tc("Contact via WhatsApp: +31 6 25 01 52 99")}>{tc("Stuur een bericht")}</a>
+                        </div>
+                    </div>
                     <div className="ct-info-block">
                         <FaInstagram className="ct-info-icon" aria-hidden="true" />
                         <div>
