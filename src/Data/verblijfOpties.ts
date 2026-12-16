@@ -1,13 +1,19 @@
 import IntWoonkamer        from "../Assets/Images/int-woonkamer.jpg";
-import IntWoonkamer2       from "../Assets/Images/int-woonkamer2.jpg";
-import IntBank             from "../Assets/Images/int-bank.jpg";
-import IntKroonluchter     from "../Assets/Images/int-kroonluchter.jpg";
+import IntKroonluchterAvond from "../Assets/Images/int-kroonluchter-bloemen.jpg";
+import IntMiddenverdieping from "../Assets/Images/int-middenverdieping.jpg";
+import RestGietvloer       from "../Assets/Images/rest-gietvloer.jpg";
+import LifeKokenNieuw      from "../Assets/Images/life-koken-nieuwe-keuken.jpg";
+import LifeKokenVredestein from "../Assets/Images/life-koken-vredestein.jpg";
+import LifeBuitenEten      from "../Assets/Images/life-buiten-eten.jpg";
+import LifeAvondsfeer      from "../Assets/Images/life-avondsfeer.jpg";
 import TuinTerras          from "../Assets/Images/tuin-terras.jpg";
+import ExtHoogte           from "../Assets/Images/ext-hoogte.jpg";
 import ExtVillaVoorkant    from "../Assets/Images/ext-villa-voorkant.jpg";
+import ExtVillaBloei       from "../Assets/Images/ext-villa-bloei.jpg";
+import ExtVredesteinBord   from "../Assets/Images/ext-vredestein-bord.jpg";
 import FotoSchuurdeur      from "../Assets/Images/fotoproductie-schuurdeur.jpg";
-import FotoSchuurdeur2     from "../Assets/Images/fotoproductie-schuurdeur-2.jpg";
+import FotoOprijlaan       from "../Assets/Images/fotoproductie-oprijlaan.jpg";
 import FotoBackstage1      from "../Assets/Images/fotoproductie-backstage-1.jpg";
-import FotoBackstage2      from "../Assets/Images/fotoproductie-backstage-2.jpg";
 
 export type VerblijfAfbeelding = { src: string; alt: string; pos?: string };
 
@@ -39,10 +45,10 @@ export const OPTIES: VerblijfOptie[] = [
         vanaf: "Op aanvraag",
         kenmerken: ["Vanaf één nacht", "Eigen kamer", "Gedeelde badkamer & keuken", "Gedeelde zitruimte", "Tuin & terras", "Parkeerplaats"],
         afbeeldingen: [
-            { src: ExtVillaVoorkant, alt: "Voorgevel van Villa Vredestein, met de kamers op de bovenste verdieping" },
-            { src: IntWoonkamer2, alt: "Gedeelde woonkamer in Villa Vredestein" },
-            { src: TuinTerras, alt: "Tuin en terras van Villa Vredestein" },
-            { src: IntKroonluchter, alt: "Kristallen kroonluchter in Villa Vredestein" },
+            { src: ExtHoogte, alt: "Villa Vredestein aan de Hoofdstraat, met de kamers op de bovenste verdieping" },
+            { src: ExtVillaVoorkant, alt: "Voorgevel van Villa Vredestein" },
+            { src: IntKroonluchterAvond, alt: "Het erker raam van Villa Vredestein op een warme avond" },
+            { src: LifeAvondsfeer, alt: "Het erf van Villa Vredestein in de avond" },
         ],
     },
     {
@@ -59,10 +65,10 @@ export const OPTIES: VerblijfOptie[] = [
         vanaf: "Op aanvraag",
         kenmerken: ["7 slaapkamers", "Volledige woonkamer", "3 keukens", "3 badkamers (derde in aanbouw)", "Grote tuin & terras", "Oprit met parkeerplaats"],
         afbeeldingen: [
-            { src: IntWoonkamer, alt: "Woonkamer van Villa Vredestein" },
-            { src: IntKroonluchter, alt: "Kristallen kroonluchter in Villa Vredestein" },
-            { src: ExtVillaVoorkant, alt: "Voorgevel van Villa Vredestein" },
-            { src: TuinTerras, alt: "Tuin en terras van Villa Vredestein" },
+            { src: IntWoonkamer, alt: "Woonkamer van Villa Vredestein met erker" },
+            { src: RestGietvloer, alt: "Eetruimte met gietvloer en houtkachel" },
+            { src: LifeKokenNieuw, alt: "Samen koken in de keuken van Villa Vredestein" },
+            { src: ExtVillaBloei, alt: "Villa Vredestein met de tuin in bloei" },
         ],
     },
     {
@@ -81,10 +87,10 @@ export const OPTIES: VerblijfOptie[] = [
         kenmerken: ["Flexibele duur", "Gemeubileerd", "Inclusief internet", "Digitaal rooster & huisregels via app", "Gedeelde badkamer, keuken en zitruimte", "Parkeerplaats"],
         featured: true,
         afbeeldingen: [
-            { src: IntBank, alt: "Gedeelde zitruimte in Villa Vredestein" },
-            { src: ExtVillaVoorkant, alt: "Voorgevel van Villa Vredestein, met de kamers op de bovenste verdieping" },
-            { src: IntWoonkamer2, alt: "Gedeelde woonkamer in Villa Vredestein" },
             { src: TuinTerras, alt: "Tuin en terras van Villa Vredestein" },
+            { src: LifeBuitenEten, alt: "Samen buiten eten op het terras" },
+            { src: LifeKokenVredestein, alt: "Gedeelde keuken in Villa Vredestein" },
+            { src: IntMiddenverdieping, alt: "Trap en overloop naar de kamers" },
         ],
     },
     {
@@ -111,9 +117,9 @@ export const OPTIES: VerblijfOptie[] = [
         ],
         afbeeldingen: [
             { src: FotoSchuurdeur, alt: "Fotoshoot bij de rustieke schuurdeur van Villa Vredestein", pos: "center 15%" },
-            { src: FotoBackstage1, alt: "Achter de schermen bij een professionele fotoshoot in Villa Vredestein", pos: "center 10%" },
-            { src: FotoBackstage2, alt: "De fotograaf aan het werk tijdens een shoot in Villa Vredestein", pos: "center 10%" },
-            { src: FotoSchuurdeur2, alt: "Fotoshoot bij Villa Vredestein", pos: "center 15%" },
+            { src: FotoOprijlaan, alt: "Fotoshoot op de oprijlaan van Villa Vredestein" },
+            { src: FotoBackstage1, alt: "Achter de schermen bij een professionele fotoshoot in Villa Vredestein" },
+            { src: ExtVredesteinBord, alt: "De historische gevel met het Vredestein-opschrift" },
         ],
     },
 ];
