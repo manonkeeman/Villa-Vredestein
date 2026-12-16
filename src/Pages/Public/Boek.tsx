@@ -101,8 +101,8 @@ const Boek = () => {
                     <h2 id="boek-intro-kop">{tc("Een huis als hoofdpersoon")}</h2>
                 </div>
                 <div className="boek-intro-tekst">
-                    <p>{tc("Hoofdstraat 147 volgt één adres door de tijd. Niet alleen de stenen, maar vooral de mensen: wie er woonden, werkten, logeerden en studeerden.")}</p>
-                    <p>{tc("Van een huis aan de straatweg tot rustoord, kantoor, pension, verzorgingshuis en studentenhuis, en de terugkeer naar de sfeer van 1900. Ook wat niet meer te achterhalen is, staat eerlijk in het boek.")}</p>
+                    <p>{tc("Achter de voordeur van Hoofdstraat 147 hebben ruim honderd jaar lang mensen geleefd. Ze woonden er, werkten er, kwamen er op adem en studeerden er. Dit boek volgt hun sporen.")}</p>
+                    <p>{tc("Het huis aan de straatweg werd rustoord, kantoor, pension, verzorgingshuis en studentenhuis. Nu ademt het weer de sfeer van rond 1900. Waar de archieven zwijgen, zegt het boek dat ook eerlijk.")}</p>
                 </div>
             </section>
 
