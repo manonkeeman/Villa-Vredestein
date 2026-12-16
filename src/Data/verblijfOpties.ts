@@ -52,12 +52,12 @@ export const OPTIES: VerblijfOptie[] = [
         sub: "Exclusief gebruik",
         beschrijving: "De gehele Villa Vredestein voor jouw familie. Alle gemeenschappelijke ruimtes en de volledige tuin. Ook ideaal voor expats of als tijdelijk thuis tijdens een verbouwing.",
         langeBeschrijving: [
-            "Voor wie de hele villa wil: zes slaapkamers (een zevende in aanbouw), drie keukens en een grote tuin met terras, allemaal voor jouw familie of groep alleen.",
+            "Voor wie de hele villa wil: zeven slaapkamers, drie keukens en een grote tuin met terras, allemaal voor jouw familie of groep alleen.",
             "De benedenverdieping heeft een riante woonkamer met houtkachel, een keukeneiland met bar en een aparte eetkamer, perfect voor een langer verblijf met meerdere gezinsleden.",
             "Deze optie is geliefd bij expats die net in Nederland zijn, en bij gezinnen die tijdelijk een thuis zoeken tijdens een eigen verbouwing.",
         ],
         vanaf: "Op aanvraag",
-        kenmerken: ["6 slaapkamers (7e in aanbouw)", "Volledige woonkamer", "3 keukens", "3 badkamers (derde in aanbouw)", "Grote tuin & terras", "Oprit met parkeerplaats"],
+        kenmerken: ["7 slaapkamers", "Volledige woonkamer", "3 keukens", "3 badkamers (derde in aanbouw)", "Grote tuin & terras", "Oprit met parkeerplaats"],
         afbeeldingen: [
             { src: IntWoonkamer, alt: "Woonkamer van Villa Vredestein" },
             { src: IntKroonluchter, alt: "Kristallen kroonluchter in Villa Vredestein" },

@@ -140,7 +140,7 @@ const Verblijven = () => {
                 {[
                     { num: "1905", label: "Gebouwd" },
                     { num: "292 m²", label: "Woonoppervlak" },
-                    { num: "6", label: "Slaapkamers" },
+                    { num: "7", label: "Slaapkamers" },
                     { num: "680 m²", label: "Perceel" },
                     { num: "3", label: "Verdiepingen" },
                 ].map((s) => (
