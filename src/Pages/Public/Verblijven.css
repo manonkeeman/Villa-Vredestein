@@ -96,6 +96,7 @@
 .verb-stat:last-child { border-right: none; }
 .verb-stat strong { font-size: 1.5rem; font-weight: 700; color: #fff; letter-spacing: -0.02em; }
 .verb-stat span { font-size: 0.68rem; color: #786050; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 0.2rem; }
+.verb-stat small { font-size: 0.66rem; color: #5e4b3e; margin-top: 0.15rem; }
 
 /* Inner wrapper */
 .verb-inner { max-width: 1200px; margin: 0 auto; padding: 0 2rem; }

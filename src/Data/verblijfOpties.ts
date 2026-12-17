@@ -62,7 +62,7 @@ export const OPTIES: VerblijfOptie[] = [
             "Deze optie is geliefd bij expats die net in Nederland zijn, en bij gezinnen die tijdelijk een thuis zoeken tijdens een eigen verbouwing.",
         ],
         vanaf: "Op aanvraag",
-        kenmerken: ["7 slaapkamers", "Volledige woonkamer", "3 keukens", "3 badkamers (derde in aanbouw)", "Grote tuin & terras", "Oprit met parkeerplaats"],
+        kenmerken: ["7 slaapkamers", "Volledige woonkamer", "3 keukens (2 in aanbouw)", "3 badkamers (1 in aanbouw)", "Grote tuin & terras", "Oprit met parkeerplaats"],
         afbeeldingen: [
             { src: IntWoonkamer, alt: "Woonkamer van Villa Vredestein met erker" },
             { src: RestGietvloer, alt: "Eetruimte met gietvloer en houtkachel" },

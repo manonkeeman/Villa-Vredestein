@@ -141,16 +141,17 @@ const Verblijven = () => {
                     { num: "1905", label: "Gebouwd" },
                     { num: "292 m²", label: "Woonoppervlak" },
                     { num: "7", label: "Slaapkamers" },
-                    { num: "3", label: "Badkamers" },
-                    { num: "2", label: "Keukens" },
-                    { num: "1", label: "Sportkamer" },
-                    { num: "1", label: "Sauna" },
+                    { num: "3", label: "Badkamers", sub: "(1 in aanbouw)" },
+                    { num: "3", label: "Keukens", sub: "(2 in aanbouw)" },
+                    { num: "1", label: "Sportkamer", sub: "(in aanbouw)" },
+                    { num: "1", label: "Sauna", sub: "(in aanbouw)" },
                     { num: "680 m²", label: "Perceel" },
                     { num: "3", label: "Verdiepingen" },
                 ].map((s) => (
                     <div key={s.label} className="verb-stat">
                         <strong>{tc(s.num)}</strong>
                         <span>{tc(s.label)}</span>
+                        {s.sub && <small>{tc(s.sub)}</small>}
                     </div>
                 ))}
             </div>
