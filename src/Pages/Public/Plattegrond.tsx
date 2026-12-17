@@ -106,7 +106,7 @@ const VERDIEPINGEN: Verdieping[] = [
 ];
 
 const STATS = [
-    { val: "6",    label: "Slaapkamers", sub: "(+1 in aanbouw)" },
+    { val: "7",    label: "Slaapkamers", sub: "(1 in aanbouw)" },
     { val: "2→3",  label: "Keukens",     sub: "(3e in aanbouw)" },
     { val: "2→3",  label: "Badkamers",   sub: "(3e in aanbouw)" },
     { val: "680",  label: "m² perceel",  sub: "" },

@@ -56,7 +56,7 @@ function CountUp({ text }: { text: string }) {
 
 const KENMERKEN = [
     { label: "1905", sub: "Gebouwd" },
-    { label: "6", sub: "Slaapkamers" },
+    { label: "7", sub: "Slaapkamers" },
     { label: "Heuvelrug", sub: "Voor de deur" },
     { label: "15 min", sub: "Utrecht Centraal" },
     { label: "50 min", sub: "Schiphol" },
