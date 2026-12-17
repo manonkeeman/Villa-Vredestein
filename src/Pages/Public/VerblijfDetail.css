@@ -143,3 +143,33 @@
 .vd-galerij-item img { width: auto; height: auto; max-width: 100%; max-height: 100%; }
 .vd-galerij-fig { margin: 0; }
 .vd-galerij-cap { margin-top: .55rem; font-size: .8rem; line-height: 1.5; color: #988068; font-style: italic; }
+
+/* Galerijtegels zijn knoppen die de foto vergroten */
+button.vd-galerij-item { position: relative; width: 100%; padding: 0; border: 0; cursor: zoom-in; font: inherit; color: inherit; }
+button.vd-galerij-item:focus-visible { outline: 2px solid #fcbc2d; outline-offset: 3px; }
+.vd-galerij-zoom {
+    position: absolute; right: .6rem; bottom: .6rem;
+    width: 2rem; height: 2rem; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(14, 11, 7, .7); color: #fcbc2d; font-size: 1rem;
+    opacity: 0; transition: opacity .25s;
+}
+button.vd-galerij-item:hover .vd-galerij-zoom,
+button.vd-galerij-item:focus-visible .vd-galerij-zoom { opacity: 1; }
+@media (hover: none) { .vd-galerij-zoom { opacity: 1; } }
+.vd-galerij-hint { margin: 1rem 0 0; font-size: .8rem; color: #786050; }
+
+/* Staande galerij: drie gelijke staande tegels, foto's vullen de tegel */
+.vd-galerij-staand .vd-galerij-item { aspect-ratio: 3/4; }
+.vd-galerij-staand .vd-galerij-item img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; }
+/* Plattegronden altijd helemaal zichtbaar, op wit */
+.vd-galerij-item.vd-galerij-contain { background: #fff; }
+.vd-galerij-staand .vd-galerij-item.vd-galerij-contain img,
+.vd-galerij-item.vd-galerij-contain img { object-fit: contain; padding: .6rem; box-sizing: border-box; }
+.vd-galerij-staand .vd-galerij-item img { border-radius: 0; }
+@media (max-width: 900px) { .vd-galerij-staand { grid-template-columns: repeat(3, 1fr); gap: .6rem; } }
+@media (max-width: 560px) {
+    .vd-galerij-staand { grid-template-columns: 1fr 1fr; }
+    .vd-galerij-staand .vd-galerij-fig:first-child { grid-column: 1 / -1; }
+    .vd-galerij-staand .vd-galerij-fig:first-child .vd-galerij-item { aspect-ratio: 6/7; }
+}

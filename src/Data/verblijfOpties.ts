@@ -1,5 +1,4 @@
 import IntWoonkamer        from "../Assets/Images/int-woonkamer.jpg";
-import IntKroonluchterAvond from "../Assets/Images/int-kroonluchter-bloemen.jpg";
 import RestGietvloer       from "../Assets/Images/rest-gietvloer.jpg";
 import LifeKokenNieuw      from "../Assets/Images/life-koken-nieuwe-keuken.jpg";
 import LifeKokenVredestein from "../Assets/Images/life-koken-vredestein.jpg";
@@ -13,8 +12,10 @@ import FotoSchuurdeur      from "../Assets/Images/fotoproductie-schuurdeur.jpg";
 import FotoOprijlaan       from "../Assets/Images/fotoproductie-oprijlaan.jpg";
 import PlattegrondKamers   from "../Assets/Images/plattegrond-tweede-verd-kamers.jpg";
 import FotoBackstage1      from "../Assets/Images/fotoproductie-backstage-1.jpg";
+import ExtLuchtballon      from "../Assets/Images/ext-luchtballon.jpg";
 
-export type VerblijfAfbeelding = { src: string; alt: string; pos?: string; cap?: string };
+// fit: "contain" toont de hele afbeelding (bv. een plattegrond) i.p.v. bij te snijden.
+export type VerblijfAfbeelding = { src: string; alt: string; pos?: string; cap?: string; fit?: "contain" };
 
 export type VerblijfOptie = {
     id: string;
@@ -26,6 +27,8 @@ export type VerblijfOptie = {
     vanaf: string;
     kenmerken: string[];
     afbeeldingen: VerblijfAfbeelding[];
+    // true: galerijfoto's zijn staand en worden als gelijke staande tegels getoond
+    galerijStaand?: boolean;
     featured?: boolean;
 };
 
@@ -45,10 +48,11 @@ export const OPTIES: VerblijfOptie[] = [
         kenmerken: ["Vanaf één nacht", "Eigen kamer", "Gedeelde badkamer & keuken", "Gedeelde zitruimte", "Tuin & terras", "Parkeerplaats"],
         afbeeldingen: [
             { src: ExtHoogte, alt: "Villa Vredestein aan de Hoofdstraat, met de kamers op de bovenste verdieping" },
-            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de logeerkamer Japan, de studentenkamers Argentinië en Thailand, keuken en zitkamer, badkamer en berging", cap: "De tweede verdieping nu: logeerkamer Japan, twee studentenkamers (Argentinië en Thailand), een gedeelde keuken met zitkamer en eettafel, een badkamer en een berging." },
-            { src: IntKroonluchterAvond, alt: "Het erker raam van Villa Vredestein op een warme avond" },
-            { src: LifeAvondsfeer, alt: "Het erf van Villa Vredestein in de avond" },
+            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de logeerkamer Japan, de studentenkamers Argentinië en Thailand, keuken en zitkamer, badkamer en berging", fit: "contain" },
+            { src: LifeAvondsfeer, alt: "De achterkant van Villa Vredestein en het erf in de avond" },
+            { src: ExtLuchtballon, alt: "De achterkant van Villa Vredestein met het dakterras, een luchtballon drijft over" },
         ],
+        galerijStaand: true,
     },
     {
         id: "villa",
@@ -87,7 +91,7 @@ export const OPTIES: VerblijfOptie[] = [
         featured: true,
         afbeeldingen: [
             { src: TuinTerras, alt: "Tuin en terras van Villa Vredestein" },
-            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de logeerkamer Japan, de studentenkamers Argentinië en Thailand, keuken en zitkamer, badkamer en berging", cap: "De tweede verdieping nu: logeerkamer Japan, twee studentenkamers (Argentinië en Thailand), een gedeelde keuken met zitkamer en eettafel, een badkamer en een berging." },
+            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de logeerkamer Japan, de studentenkamers Argentinië en Thailand, keuken en zitkamer, badkamer en berging", fit: "contain" },
             { src: LifeBuitenEten, alt: "Samen buiten eten op het terras" },
             { src: LifeKokenVredestein, alt: "Gedeelde keuken in Villa Vredestein" },
         ],

@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { useParams, useNavigate, Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -7,6 +7,7 @@ import NotFound from "./NotFound";
 import "./VerblijfDetail.css";
 import Breadcrumbs from "../../Components/Seo/Breadcrumbs";
 import { useContent } from "../../i18n/content";
+import Lightbox from "../../Components/Lightbox/Lightbox";
 
 const VerblijfDetail = () => {
     const tc = useContent();
@@ -18,6 +19,7 @@ const VerblijfDetail = () => {
     const addRef = (el) => { if (el && !revealRefs.current.includes(el)) revealRefs.current.push(el); };
 
     const optie = OPTIES.find((o) => o.id === id);
+    const [groot, setGroot] = useState<number | null>(null);
 
     useEffect(() => {
         const observer = new IntersectionObserver(
@@ -112,23 +114,40 @@ const VerblijfDetail = () => {
                 <section className="vd-galerij reveal-section" ref={addRef}>
                     <div className="vd-inner">
                         <h2 className="vd-section-title">{tc("Foto's")}</h2>
-                        <div className="vd-galerij-grid">
-                            {rest.map((img) => (
+                        <div className={`vd-galerij-grid${optie.galerijStaand ? " vd-galerij-staand" : ""}`}>
+                            {rest.map((img, i) => (
                                 <figure key={img.src} className="vd-galerij-fig">
-                                    <div className="vd-galerij-item">
+                                    <button
+                                        type="button"
+                                        className={`vd-galerij-item${img.fit === "contain" ? " vd-galerij-contain" : ""}`}
+                                        onClick={() => setGroot(i)}
+                                        aria-label={`${tc("Vergroot foto")}: ${tc(img.alt)}`}
+                                    >
                                         <img
                                             src={img.src}
                                             alt={tc(img.alt)}
                                             loading="lazy"
                                             style={img.pos ? { objectPosition: img.pos } : undefined}
                                         />
-                                    </div>
+                                        <span className="vd-galerij-zoom" aria-hidden="true">⤢</span>
+                                    </button>
                                     {img.cap && <figcaption className="vd-galerij-cap">{tc(img.cap)}</figcaption>}
                                 </figure>
                             ))}
                         </div>
+                        <p className="vd-galerij-hint">{tc("Klik op een foto om hem te vergroten en in te zoomen.")}</p>
                     </div>
                 </section>
+            )}
+
+            {groot !== null && (
+                <Lightbox
+                    items={rest.map((img) => ({ src: img.src, alt: tc(img.alt) }))}
+                    index={groot}
+                    onIndex={setGroot}
+                    onClose={() => setGroot(null)}
+                    labels={{ close: tc("Sluiten"), prev: tc("Vorige"), next: tc("Volgende"), zoomIn: tc("Inzoomen"), zoomOut: tc("Uitzoomen") }}
+                />
             )}
         </main>
     );
