@@ -1,0 +1,1904 @@
+[
+  {
+    "id": "over-dit-boek",
+    "kicker": "",
+    "titel": "About this book",
+    "groep": "Preface",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "A house biography is the life story of a single house. Huisbiografie finds out what old newspapers, maps, registers and archives have to say about one address, and turns that into a book for someone who cares about that house."
+      },
+      {
+        "t": "p",
+        "text": "This book is about Hoofdstraat 147, 3971KJ Driebergen-Rijsenburg: about the house, the ground beneath it, the street and Driebergen-Rijsenburg around it. A house rarely tells its whole story by itself. Anyone who wants to know why it stands here also looks at the neighbours, the map and the newspaper."
+      },
+      {
+        "t": "p",
+        "text": "Almost everything you read comes from sources open to everyone: newspapers from Delpher, the newspaper archive of the Royal Library; regional newspapers (Regionaal Archief Zuid-Utrecht); map sheets of the Kadaster, the Dutch land registry, from 1850 onwards; the national address and building registers; and archives, image banks and websites about the town. For the owners, the Kadaster carried out research in the public registers. Under each chapter you will find where it comes from, so you can check it yourself; the full list is at the back."
+      },
+      {
+        "t": "p",
+        "text": "What is not certain is called a supposition in the text. What this book does not know is gathered at the back, together with where you could look further."
+      },
+      {
+        "t": "p",
+        "text": "Historical names appear only when the sources support their identity and their link with the house. Sensitive private details stay out of the book. Current residents are not researched; about them, the book contains only what was released for it. A drawing shows how things may once have looked: an impression to go with the story, not an image from that time."
+      }
+    ]
+  },
+  {
+    "id": "hoofdstuk-1",
+    "kicker": "I",
+    "titel": "A house on the high road",
+    "groep": "The history",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Walk from Driebergen-Zeist station into the village and you follow the Hoofdstraat. For centuries this has been the road between Utrecht and Arnhem, the old Rijksstraatweg, and Driebergen grew along it like a ribbon. On that street, close to the corner of the Lindelaan, stands a house with a brick arch in its gable. In that arch is a name: Vredestein. This book is about that house, about the people who slept, ate, recovered, worked and studied there, and about the village around it."
+      },
+      {
+        "t": "p",
+        "text": "The ground beneath the house is sand. The geological map calls the subsoil here a complex of cover-sand ridges: low ridges of sand laid down by the wind at the end of the last ice age, at the foot of the much higher push moraine of the Utrechtse Heuvelrug. That location determined everything. North of the road, woods and heath rise up; to the south lie the wet meadows of the Langbroekerwetering. The high road runs exactly along the dry edge in between, and that is why people built here early on."
+      },
+      {
+        "t": "p",
+        "text": "On the oldest cadastral plan, that of 1832, the plot where the house now stands is already built on. The owners' register lists a ‘house, barn and yard’ of seven hundred and fifty square metres, owned by Gerrit Fukkink, carpenter in Driebergen. A carpenter's house, then, with a workshop behind it, on a road that was still a row of such village houses. By 1832 that carpenter was already an old man. Only one adult Gerrit Fukkink appears in the Driebergen records, and in all likelihood he is the owner in the cadastre: he died in Driebergen on 20 April 1834, aged eighty-three, two years after the survey. His wife Elizabeth van Lutzenburg survived him and died on 6 December 1843; their daughter Elisabeth, born in Driebergen, had married in 1820. According to the family records Manon and Maxim gathered, he came from Lintelo near Aalten in the Achterhoek and married in Driebergen in 1785. The ‘house, barn and yard’ was therefore probably his own home and workshop, and it seems likely that his widow went on living there until 1843; who owned the plot after that has not been found until 1905. In that year the land was registered to Baltus Koker. The Fukkinks remained carpenters in Driebergen: the sheepfold on the Heidestein estate, a few kilometres away, was designed by the Fukkink brothers, ‘carpenter and broker from Driebergen-Rijsenburg’. Whether a later Fukkink also worked on this house, no source says. The present house dates from 1905: so says the municipal building register, and Dick Steenwijk's village history Heg en Steg gives the same year. What became of the carpenter's old house, none of the sources says; it was probably demolished to make way for the villa. On an undated postcard from Manon and Maxim's collection, a low, older house with a rendered front still stands to the left of the villa: this is what the village houses looked like among which Vredestein was placed."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-01.jpg",
+        "w": 576,
+        "h": 375,
+        "alt": "Postcard ‘Vredestein – Driebergen’, undated: to the left of the villa still stands a low, older village house with a rendered front.",
+        "cap": "Postcard ‘Vredestein – Driebergen’, undated: to the left of the villa still stands a low, older village house with a rendered front. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "h2",
+        "text": "The place through time"
+      },
+      {
+        "t": "p",
+        "text": "The same place through time. The marker shows this house."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-02.jpg",
+        "w": 1000,
+        "h": 515,
+        "alt": "Historical map of the same place around 1850",
+        "cap": "Driebergen as a ribbon along the high road; behind the houses there are still fields and woods.",
+        "soort": "",
+        "jaar": "1850"
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-03.jpg",
+        "w": 1000,
+        "h": 515,
+        "alt": "Historical map of the same place around 1900",
+        "cap": "Villas and guesthouses fill the Hoofdstraat; the station lies on the railway to the north-west.",
+        "soort": "",
+        "jaar": "1900"
+      },
+      {
+        "t": "bron",
+        "text": "Kadaster Topotijdreis, map sheets 1850 and 1900.",
+        "url": ""
+      },
+      {
+        "t": "h2",
+        "text": "Further in time"
+      },
+      {
+        "t": "p",
+        "text": "The same section, further in time."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-04.jpg",
+        "w": 1000,
+        "h": 515,
+        "alt": "Historical map of the same place around 1925",
+        "cap": "The tram runs along the Hoofdstraat; the village grows towards the Lindelaan and the Traaij.",
+        "soort": "",
+        "jaar": "1925"
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-05.jpg",
+        "w": 1000,
+        "h": 515,
+        "alt": "Historical map of the same place around 1965",
+        "cap": "The new motorway lies west of the village; the house stands in the middle of the centre.",
+        "soort": "",
+        "jaar": "1965"
+      },
+      {
+        "t": "bron",
+        "text": "Kadaster Topotijdreis, map sheets 1925 and 1965.",
+        "url": ""
+      },
+      {
+        "t": "p",
+        "text": "Between those two moments, 1832 and 1905, Driebergen changed character. Wealthy townspeople from Utrecht and Amsterdam discovered the wooded ridge and had country estates laid out there; the whole southern flank of the Heuvelrug became known as the Stichtse Lustwarande, the pleasure garden of the Sticht. Halfway through the nineteenth century the railway arrived, with a station on the edge of the village, and later a tram ran along the Hoofdstraat. Those who worked in the city could now live in the country. Villas and guesthouses rose along the Hoofdstraat, and on the map of 1900 the buildings already form an unbroken ribbon. The protected village view of neighbouring Rijsenburg, with its church and its seminary, lies seven hundred metres from this house."
+      },
+      {
+        "t": "p",
+        "text": "On an old postcard, which the archive keeps under the name Hoofdstraat but which itself says ‘Dorpstraat Driebergen’, the photographer looks into the Hoofdstraat from the west. On the right is the hotel Het Wapen van Driebergen, one of the coaching inns along the road. The street is still sand and cobbles, with trees on either side and hardly any traffic. The card is undated, but this is how the street looked in the years around the building of the house Vredestein."
+      },
+      {
+        "t": "bronnen",
+        "text": "Sources: Website of the current residents; BRO Geomorphological map; Kadaster 1832, owners' register Driebergen, section B, plot 205 (HisGIS); Basisregistratie Adressen en Gebouwen (BAG, national register of addresses and buildings); Heuvelrugtopografie.nl; Het Utrechts Archief via Open Archieven; Kadaster, research into former owners (2026); Personal recollections; Wikipedia; Supplied photo; Rijksdienst voor het Cultureel Erfgoed (Cultural Heritage Agency)."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-06.jpg",
+        "w": 1000,
+        "h": 629,
+        "alt": "View of the Hoofdstraat in Driebergen, seen from the west, with the hotel Het Wapen van Driebergen on the right. Undated postcard from Het Utrechts Archief; the card itself calls the street Dorpstraat.",
+        "cap": "View of the Hoofdstraat in Driebergen, seen from the west, with the hotel Het Wapen van Driebergen on the right. Undated postcard from Het Utrechts Archief; the card itself calls the street Dorpstraat.",
+        "soort": "Archive photo",
+        "jaar": ""
+      }
+    ]
+  },
+  {
+    "id": "hoofdstuk-2",
+    "kicker": "II",
+    "titel": "The Kokerpark",
+    "groep": "The history",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "The man behind the house was mayor of Krimpen aan den IJssel, but his family lived in Driebergen. Baltus Koker was born in Lochem in 1869, the son of the municipal secretary Jan Koker, and was mayor of Krimpen, on the Hollandse IJssel, from 1895 to 1915. His father had meanwhile become municipal secretary of Driebergen and Rijsenburg. When Jan Koker died in Driebergen in September 1901, aged sixty-eight, the death notice was signed by the widow and also by ‘Krimpen a/d IJssel, B. Koker’. Dick Steenwijk's village history Heg en Steg tells what happened next: in 1905 B.J. Koker had a house built on the high road, opposite the Meenkselaan, ‘as an improved version of that of his late father’. Steenwijk writes B.J. Koker, the newspaper of 1915 B. Koker Jz.; it is the same man, Baltus, son of Jan. He sold the land behind it as building plots, on which a few villas soon rose, and the lane in front of it, which was named Lindelaan in 1909, remained his property until 1913. The first residents still tried to call their lane ‘Kokerpark’; that name appears several times in 1912 in the advertisements of the local newspaper Het Nieuws. A year after Koker was honourably discharged as mayor in 1915, the villa Vredestein, the villa Irma on the corner of the Lindelaan and a row of town houses on the Lindelaan were sold in a single auction; Het Nieuws wrote that ‘the so-called Kokerpark’ was going under the hammer. The notary who handled the sale alongside the Driebergen notary De Visser was based in Capelle aan den IJssel, close to Krimpen. The Kadaster confirms the link with this place. Research in the public registers shows that the three old plots from which this property came, section B numbers 880, 393 and 392, were registered on 31 December 1905 to ‘B. Koker, son of Jan’. In the year the villa was built, the land was therefore his. One reservation remains: the building application has not been found, and Steenwijk does not say explicitly whether he means this house or one of the other villas. But whoever owned the land in 1905 and had the house auctioned eleven years later as the first lot of ‘the so-called Kokerpark’, through a notary from near Krimpen, was almost certainly also the man who had it built. How Koker came by the land is not known. Barend Kraal remembered that around 1892, ‘right next to Koker’, stood the small house of the retired gentleman Mr Wallenberg, and it is conceivable that the villa was built on family land, with or without the neighbour's little house. There is no proof of this."
+      },
+      {
+        "t": "p",
+        "text": "Koker did not build just one house here but a small villa park: Vredestein on the high road, Irma on the corner, and five town houses on the Lindelaan, all with front and back gardens and, as the auction advertisement proudly announced, fitted with electric light and running water. The villa Vredestein came first in that advertisement: seven ares of land, cadastral section B number 2256, let until 1 May 1917 for six hundred guilders a year. An auxiliary cadastral map that Manon and Maxim found in the cadastral archive shows that plot: 2255 and 2256 lie side by side on the high road, each with a house on it, next to the much larger plot 2254 behind. Seven ares is roughly the size of today's plot, which now bears the number 4712; the cadastre later renumbered the land, and a later auxiliary map from the same find already shows that renumbering beginning. At the auction the house fetched 7,400 guilders. The buyer was W. Kraal senior; the deed of sale is recorded in the cadastre on 27 September 1916. What the street looked like before the villa park, Barend Kraal described in 1942 from memories of fifty years earlier: there was no Lindelaan yet; right next to Koker stood the small house of the retired Mr Wallenberg, and beside it Zomerlust, ‘the genteel guesthouse of Mrs Pronk (which had formerly been a boarding school)’."
+      },
+      {
+        "t": "p",
+        "text": "The name Kraal is well known in Driebergen. W. Kraal en Zonen published the local newspaper Het Nieuws, the paper from which a good share of the reports in this book come, as well as the address book and a guide to guesthouses. The new owner of Vredestein was presumably the publisher himself, or a relative; a deed that says so explicitly has not been seen. The house remained with the Kraals for more than thirty years. After the death of W. Kraal senior it passed in shares to his heirs: four of them each received a fifth, and the last fifth went to the Appels branch. One of those heirs is named B. Kraal in the cadastre. If that is Barend Kraal, then in 1942 he was writing down his memories of a street where his own family owned a house."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-07.jpg",
+        "w": 748,
+        "h": 231,
+        "alt": "The report as it appeared in the newspaper on 31 August 1916.",
+        "cap": "The report as it appeared in the newspaper on 31 August 1916. — Algemeen Handelsblad, 31 August 1916.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-08.jpg",
+        "w": 1000,
+        "h": 750,
+        "alt": "Auxiliary cadastral map of the plots on the high road, section B: on the left the large plot 2254, on the right plots 2255 and 2256 side by side, each with a house. Number 2256 is the plot auctioned in 1916 as the villa Vredestein. Date unknown.",
+        "cap": "Auxiliary cadastral map of the plots on the high road, section B: on the left the large plot 2254, on the right plots 2255 and 2256 side by side, each with a house. Number 2256 is the plot auctioned in 1916 as the villa Vredestein. Date unknown. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "The house Koker had built is still easy to recognise. A two-storey brick villa with a high roof, a bay window on the street with a balcony above it, and in the gable a round arch of red and black brick with the name in it. Wooden brackets carry the eaves, white bands of render break up the brickwork. It is the style used all along the Heuvelrug around 1905: a little Swiss chalet, a little English country house, meant for living in the country with the comforts of the town. A few hundred metres away, at Hoofdstraat 96, stands the villa Alkemade from the same years, with the same wooden gable and the same conservatory; a photograph of it shows how the whole street must have looked at the time."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-09.jpg",
+        "w": 1000,
+        "h": 639,
+        "alt": "Villa Alkemade, Hoofdstraat 96 in Driebergen, a villa from the same years and in the same style as Vredestein, with wooden gable, balcony and conservatory. Photo E. Sanders, Het Utrechts Archief.",
+        "cap": "Villa Alkemade, Hoofdstraat 96 in Driebergen, a villa from the same years and in the same style as Vredestein, with wooden gable, balcony and conservatory. Photo E. Sanders, Het Utrechts Archief.",
+        "soort": "Archive photo",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "One thing must be said about the name, because it later caused confusion. There was already a villa Vredestein in Driebergen. A Van Royen family was living in ‘Villa Vredestein’ on the Hoofdstraat as early as 1903 and advertised from there until 1926. That older villa probably lay further along towards Rijsenburg, because in 1941 ‘the villa Vredestein’ near the country estates Hoogerweerd and Benvenuta was demolished to make way for the new national road, later the A12; this house is still standing. Why Koker chose the same name for his new house, the sources do not say. The result, however, was that for more than thirty years there were two Vredesteins on the same street, and that a newspaper report about ‘villa Vredestein’ from those years is not always about this house."
+      },
+      {
+        "t": "p",
+        "text": "Who lived there in the first years is less certain. For a long time Manon and Maxim assumed that from 1906 the house was occupied by the Van den Bosch sisters, who turned it into a Protestant Christian lodging house. In the newspapers the ‘Ladies v.d. Bosch’ appear only in 1926, as keepers of ‘Pension Villa Vredestein, Hoofdstraat 83’, and again in 1934, by then at number 147. Whether they were already there before 1912 cannot be told from the newspapers; in any case, the owner in those years was Koker. What is certain is that from the summer of 1912 the house was given another, much livelier purpose."
+      },
+      {
+        "t": "bronnen",
+        "text": "Sources: Wikipedia; Gelders Archief via Open Archieven; Utrechtsch provinciaal en stedelijk dagblad, 23 September 1901; Utrechtsche courant, 28 September 1901; Het Utrechts Archief via Open Archieven; Heuvelrugtopografie.nl; Rotterdamsch nieuwsblad, 8 March 1915; Algemeen Handelsblad, 31 August 1916; Het Nieuws, 30 September 1916, 15 October 1926 and 21 March 1941; Website of the current residents; Personal recollections; Basisregistratie Adressen en Gebouwen (BAG); Supplied photo; Kadaster, research into former owners (2026); Het Nieuws, 18 June 1937; Kadaster via PDOK; Het nieuws van den dag, 21 February 1903; De Maasbode, 1 May 1926; De Telegraaf, 17 March 1934."
+      }
+    ]
+  },
+  {
+    "id": "hoofdstuk-3",
+    "kicker": "III",
+    "titel": "A rest home for the middle classes",
+    "groep": "The history",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "On 3 June 1912 the Rustoord Vredestein opened in the house, an initiative of the Vereeniging Christelijke Rustoorden voor den Burgerstand, the Association of Christian Rest Homes for the Middle Classes. The name needs explaining. Around 1900 there were hotels and spas for the rich, and hospitals and institutions for the poor. For the ‘burgerstand’, the schoolteacher, the bookkeeper, the small shopkeeper and their wives, there was nothing affordable if they suffered a breakdown or needed to recover after an illness. A Protestant association wanted to offer such people a few weeks' rest at a low price, in a house where the Bible was read in the mornings. That, at least, is how this book understands the ‘burgerstand’ of the advertisements. Driebergen, with its woods and its good train connections, was the ideal place for it. It was the association's first rest home. Its chairman, the Reverend W. Verhoef from Zeist, gave the opening speech; on the same occasion he was succeeded by the Reverend N. van Schouwenburg from Amsterdam. Het Nieuws was allowed a look inside and saw a simple but cosy drawing room, a spacious dining room and conservatories at the front and back."
+      },
+      {
+        "t": "p",
+        "text": "The management went to Willem Sluijter, who was secretary of the association and, as Het Nieuws wrote, also became director of the house for the time being. He lived there with his wife Gerritje Spruijt and their children; in September 1912 another daughter was born in Driebergen. The first summer was an immediate success. At the board meeting of September 1912 the secretary reported that between May and August ninety-seven applications for about a hundred and fifty people had come in, far more than the house could take. From 3 June to 31 August fifty-nine guests stayed there, forty-seven women and twelve men."
+      },
+      {
+        "t": "p",
+        "text": "The guests themselves filled the newspapers. One of them wrote in De Nederlander that he had spent a few months there, that the day began with a homely act of worship led by Sluijter, and that the care was ‘beyond all praise’. Anyone who wanted to know more could write to ‘Mr W. Sluijter, Hoofdstraat, Driebergen’. The advertisements from that winter say what it cost: one guilder twenty-five a day for members of the association, one guilder fifty for non-members, with ‘cosy rooms’ and a reading table, and the house was open summer and winter."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-10.jpg",
+        "w": 761,
+        "h": 1000,
+        "alt": "Rustoord Vredestein in its early years: the name board hangs on the gate, the climbing plants reach up to the arch in the gable. Photo from Manon and Maxim's collection.",
+        "cap": "Rustoord Vredestein in its early years: the name board hangs on the gate, the climbing plants reach up to the arch in the gable. Photo from Manon and Maxim's collection. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-11.jpg",
+        "w": 964,
+        "h": 333,
+        "alt": "The report as it appeared in the newspaper on 26 October 1912.",
+        "cap": "The report as it appeared in the newspaper on 26 October 1912. — De standaard, 26 October 1912.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-12.jpg",
+        "w": 969,
+        "h": 183,
+        "alt": "The report as it appeared in the newspaper on 28 December 1912.",
+        "cap": "The report as it appeared in the newspaper on 28 December 1912. — De Stichtsche courant, 28 December 1912.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "In the summer of 1913 the Pension- en Woningcourant, a little paper for spa visitors and holidaymakers, printed lists of guests by village. Under Driebergen, at ‘Pension Vredestein’, are a married couple from Rotterdam, a young lady from Amsterdam, a young lady from Groningen and a lady from Rotterdam; at the villa Irma on the corner of the Lindelaan, a family from Amsterdam. That is what a summer on the Hoofdstraat looked like: townspeople who walked in the woods for a few weeks and sat down together at table in the evening."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-13.jpg",
+        "w": 741,
+        "h": 192,
+        "alt": "The report as it appeared in the newspaper on 13 August 1913.",
+        "cap": "The report as it appeared in the newspaper on 13 August 1913. — Pension- en Woningcourant, 13 August 1913.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "In those years the house number was 83. That is stated in an advertisement of July 1913 in which Mrs Sluijter seeks a capable cook, ‘wages f 150 with f 26 laundry money’, to apply at Hoofdstraat 83. A key is needed here for the rest of this story: this house was number 83 and became number 147; the larger villa next door was 85 and became 149. This happened when the municipalities of Driebergen and Rijsenburg merged in 1931, as Manon and Maxim also understand it. The street was already called Hoofdstraat then: the advertisement of 1913 uses that name, although older postcards still say ‘Dorpstraat’. The local newspaper Het Nieuws wrote in July 1931 that the new address book could not be printed because the merger meant that streets first had to be renumbered: the Loolaan, for instance, had a number 1 on both the Driebergen side and the Rijsenburg side. In April 1932 the same paper reported that ‘the renumbering of the streets’ had been carried out. Which house received which new number is not in the newspaper; that 83 became 147 is inferred by this book from the advertisements: in 1930 Sluijter was still advertising from number 85, and in the summer of 1933 the guesthouse in this house was at number 147. The clearest proof is in Kraal's guesthouse guide: there, the same photograph of the house advertises the guesthouse of the Van den Bosch ladies, in one edition at number 83 and in another at number 147. In those years the newspapers also alternately write ‘Hoofdstraat’ and ‘Hoofdweg’ for the same street. In the village, work on the house went on in earnest: the annual report for 1912 stated that ‘the exterior of Vredestein has undergone noticeable improvements’, and that the management had again been entrusted to the Sluijter family."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-14.jpg",
+        "w": 612,
+        "h": 401,
+        "alt": "Postcard ‘Driebergen Hoofdstraat’, sent in 1916: left of centre the house with the gable arch, on the right the neighbouring villa with its arcade. Tram rails run along the street.",
+        "cap": "Postcard ‘Driebergen Hoofdstraat’, sent in 1916: left of centre the house with the gable arch, on the right the neighbouring villa with its arcade. Tram rails run along the street. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "The postcard Manon and Maxim found shows the street in those years. Left of centre, behind a young tree, stands the house with its gable arch and balcony; to the right of it a larger villa with an arcade of round arches, the later Hoofdstraat 149. Tram rails run along the street. On the back, postmarked in Driebergen on 30 May 1916, a guest writes to family in The Hague that she is ‘fortunately feeling rather better now’, but that the time is already passing quickly and that it is a pity there is a guest with measles. Whether she was staying at the rest home, the card does not say, but it is the tone of the guests who came there."
+      },
+      {
+        "t": "p",
+        "text": "The happiness was short-lived. In December 1914 Gerritje Spruijt died, aged forty-one, after a long illness. The death notice was signed by her husband, her two daughters and her brother, with the address given simply as ‘Vredestein’. And that same autumn the war had broken out. The Netherlands remained neutral, but mobilisation and rising prices meant that nobody thought of a rest cure any more. In January 1915 De Standaard carried a cry for help: ‘The disturbed peace has hit Vredestein in Driebergen hard. The Rest Home for the Middle Classes is threatened in its existence.’ Since the outbreak of war the house had been ‘almost deserted’. If every reader sent one guilder, the board wrote, Vredestein would be saved within eight days."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-15.jpg",
+        "w": 968,
+        "h": 343,
+        "alt": "The report as it appeared in the newspaper on 16 January 1915.",
+        "cap": "The report as it appeared in the newspaper on 16 January 1915. — De standaard, 16 January 1915.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-16.jpg",
+        "w": 612,
+        "h": 418,
+        "alt": "The back of the same card, postmarked in Driebergen on 30 May 1916: a guest writes to The Hague that she is already feeling somewhat better.",
+        "cap": "The back of the same card, postmarked in Driebergen on 30 May 1916: a guest writes to The Hague that she is already feeling somewhat better. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "The house survived. In 1916 a guest once again recommended the rest home in De Amsterdammer, stressing that Vredestein was not a sanatorium and not an institution but a friendly home, and that it was also open in winter for anyone seeking a cure in the ‘pure forest air’. The summer lists of 1916 again include guests from Rotterdam. And in September of that year, as mentioned, the whole Kokerpark was auctioned; W. Kraal senior bought the house. At that moment it was let until 1 May 1917, presumably to the rest home."
+      },
+      {
+        "t": "h2",
+        "text": "Two Vredesteins side by side"
+      },
+      {
+        "t": "p",
+        "text": "From the 1920s the picture becomes complicated, and it is only fair to say so. In 1926 Sluijter advertised ‘Vredestein, Chr. Rest Home and Family Guesthouse’ at Hoofdweg 85, the house next to number 83, with rooms ‘with and without balcony’, front and back gardens, a communal table and a library. In the same year the ‘Ladies v.d. Bosch’ advertised in De Maasbode for ‘Pension Villa Vredestein, Driebergen, Hoofdstraat 83’. The association's rest home, it seems, had moved to the neighbouring villa, and in the house with the name in its gable the Van den Bosch sisters ran a guesthouse of their own under the same name. When that move took place, between 1913 and 1926, is not known. A departure around 1 May 1917, when the lease under the new owner expired, seems obvious, but it is a supposition; the rest home's advertisements from 1917 to 1922 mention only ‘Vredestein at Driebergen’, without a house number, and an advertisement in the church weekly De Heraut of March 1920, for the Christian rest home Vredestein with W. Sluijter as director, also leaves out the number. In 1930 Sluijter gave his address as ‘Vredestein, founded 1912, Hoofdstraat 85’. Two postcards make the difference tangible. A card from 1928 inscribed ‘Pension Villa Vredestein, Driebergen’ shows this house, with the gable arch, the bay window and the balcony. A card posted in 1930 and titled ‘Rustoord Vredestein, Driebergen’ shows the neighbouring villa with its arcade of round arches: number 85, the later 149."
+      },
+      {
+        "t": "p",
+        "text": "After the renumbering it became 147 versus 149, and the confusion remained. In March 1934 De Telegraaf carried: ‘Summer and Winter Guesthouse Villa Vredestein, Ladies v.d. Bosch, Hoofdstr. 147’. In July of that year Sluijter placed a notice in the Nieuwe Leidsche Courant: ‘Please note the correct address: Hoofdweg 149, W. Sluijter.’ A year later he advertised, with a certain emphasis, as ‘Chr. Family Guesthouse Vredestein, Driebergen, 1912–1935, Hoofdweg 149’. Two guesthouses with the same name, side by side on the same road, each with its own guests: the village will have had its own thoughts about it. In June 1937 Het Nieuws recalled that it was twenty-five years since ‘the Chr. rest home Vredestein under the direction of Mr W. Sluijter was taken into use’."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-17.jpg",
+        "w": 964,
+        "h": 859,
+        "alt": "The report as it appeared in the newspaper on 28 August 1926.",
+        "cap": "The report as it appeared in the newspaper on 28 August 1926. — De Nederlander, 28 August 1926.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-18.jpg",
+        "w": 515,
+        "h": 154,
+        "alt": "The report as it appeared in the newspaper on 17 March 1934.",
+        "cap": "The report as it appeared in the newspaper on 17 March 1934. — De Telegraaf, 17 March 1934.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-19.jpg",
+        "w": 1000,
+        "h": 497,
+        "alt": "Advertisement in the Nieuwe Leidsche Courant of 28 July 1934: W. Sluijter warns readers to note ‘the correct address’, Hoofdweg 149.",
+        "cap": "Advertisement in the Nieuwe Leidsche Courant of 28 July 1934: W. Sluijter warns readers to note ‘the correct address’, Hoofdweg 149. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "The house itself, number 147, meanwhile remained a guesthouse. In August 1933 ‘a large suite with conservatory’ was offered for rent ‘with sound board, in the best position’, and in 1935 ‘Pension Vredestein, Hoofdstraat 147’ offered a hand-propelled invalid carriage for sale. The little sign on the gate on the postcard of those years says it briefly: Pension. From before the renumbering, and therefore older, is an advertisement from a local guide in which the Van der Zijden sisters recommend ‘Pension Vredestein, Hoofdstraat No. 83’, ‘in the best position, open summer and winter, spacious fresh rooms’, with a photograph of the house. According to Manon and Maxim's newspaper research, the Van der Zijden sisters ran the guesthouse from around 1923 to 1925, with ‘3 large sitting rooms with conservatory’ and ‘7 fresh bedrooms with balconies’, and the Van den Bosch ladies took it over in 1926. None of them was the owner: all those years the house belonged to Kraal or his heirs."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-20.jpg",
+        "w": 641,
+        "h": 1000,
+        "alt": "Advertisement for ‘Pension Vredestein, Hoofdstraat No. 83’ with a photograph of the house, recommended by the Van der Zijden sisters. From a local guide, probably around 1923–1925.",
+        "cap": "Advertisement for ‘Pension Vredestein, Hoofdstraat No. 83’ with a photograph of the house, recommended by the Van der Zijden sisters. From a local guide, probably around 1923–1925. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "A book of old postcards of Driebergen that came into Manon and Maxim's hands sums it up: Vredestein was ‘one of the larger guesthouses in Driebergen’, at first an emphatically Christian guesthouse run by a national foundation, in the 1930s a private guesthouse ‘where all denominations were welcome, provided their conduct was respectable’. The Hoofdstraat was still quiet enough to enjoy the rural calm on the terrace by the high road, with the occasional car or little tram. A night-time burglary at ‘the villa Vredestein on the Hoofdstraat’ in November 1928, in which a money box and some clothes disappeared, may belong to this house and may belong to its namesake further along; the newspaper mentions only a ‘Mr G.’ as the occupant."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-21.jpg",
+        "w": 594,
+        "h": 382,
+        "alt": "Postcard ‘Pension Villa Vredestein’: guests on the terrace behind the gate, the guesthouse sign on the street. Manon and Maxim's collection.",
+        "cap": "Postcard ‘Pension Villa Vredestein’: guests on the terrace behind the gate, the guesthouse sign on the street. Manon and Maxim's collection. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "bronnen",
+        "text": "Sources: De Nederlander, 6 items (1912–1930); Het Nieuws, 8 items (1912–1937); Kraal's guesthouse guide via Regionaal Archief Zuid-Utrecht; Kadaster, research into former owners (2026); Website of the current residents; De Stichtsche courant, 28 December 1912 and 7 December 1914; De Amsterdammer, 26 July 1913 and 28 October 1916; De standaard, 26 October 1912, 16 January 1915, 19 May 1917 and 14 June 1935; Het Utrechts Archief via Open Archieven; Pension- en Woningcourant, 13 August 1913; De courant, 16 May 1913; Supplied photo; De Maasbode, 1 May 1926; De Heraut via Digibron; Renk Knol via Flickr; House of Cards; De Telegraaf, 17 March 1934; Utrechtsche courant, 9 November 1928."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-22.jpg",
+        "w": 750,
+        "h": 1000,
+        "alt": "The house in a book about old Driebergen: the postcard of the guesthouse ‘Villa Vredestein’ and a short text about the guesthouse ‘close to the Lindelaan’.",
+        "cap": "The house in a book about old Driebergen: the postcard of the guesthouse ‘Villa Vredestein’ and a short text about the guesthouse ‘close to the Lindelaan’. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      }
+    ]
+  },
+  {
+    "id": "hoofdstuk-4",
+    "kicker": "IV",
+    "titel": "Office, war and a café",
+    "groep": "The history",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "In the autumn of 1938 the house changed function. An insurance agent moved his office from Amsterdam to ‘Driebergen, Hoofdstraat 147, telephone 363’, ‘in view of the desirability of a more central location’, as he advertised. In the column of newly registered residents in the Stichts Nieuws- en Handelsblad of October 1938 are two men who moved to Hoofdstraat 147: an inspector of a life insurance company from Koog aan de Zaan and an office clerk from Amsterdam. The guesthouse had made way for an insurance office; whether the two newcomers worked there, the sources do not say. The owner did not change: the house was and remained the property of Kraal or his heirs."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-23.jpg",
+        "w": 609,
+        "h": 181,
+        "alt": "The report as it appeared in the newspaper on 21 October 1938.",
+        "cap": "The report as it appeared in the newspaper on 21 October 1938. — Stichts Nieuws- en Handelsblad, 21 October 1938.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "Little has come down to us about the war, and what there is, is uncomfortable. The insurance office's advertisements appeared in Volk en Vaderland, the weekly of the NSB, the Dutch National Socialist Movement, and the insurance agent was himself active in that movement. Shortly after the German invasion, in June 1940, a Cologne insurance group announced in the Algemeen Handelsblad that its provisional branch office for the Netherlands, under his management, was at Hoofdstraat 147. The agent did not live in the house but elsewhere in Driebergen, and in 1943 the office moved to Utrecht. It was not the only user: according to Manon and Maxim's website, Maison Daman, a shop for better ladies' clothing, was also here in 1940 and 1941. Six years after the office arrived, in February 1944, the national NSB daily reported that the Nederlandsch Arbeidsfront, the occupier-controlled replacement for the trade unions, had appointed a new local leader for Driebergen, who would henceforth hold office hours every Tuesday evening ‘at his home, Hoofdstraat 147’. In the last years of the war the house was therefore the home address of the local leader of the Arbeidsfront. He was someone other than the insurance agent of 1938. This book leaves out their names."
+      },
+      {
+        "t": "p",
+        "text": "The occupation affected the street in another way too. In 1941 the Germans let the construction of the new national road between Utrecht and Arnhem go ahead. A small works railway brought sand from Maarn, and the old villa Vredestein further along the Hoofdstraat, this house's namesake, was demolished for it, together with the country estate Benvenuta. From that spring there was only one Vredestein left in Driebergen."
+      },
+      {
+        "t": "p",
+        "text": "After the liberation the house quickly came back to life. On 22 November 1945 Jacob Johannes Vierkant, ‘guesthouse keeper by profession’, applied to the municipality for permission to serve spirits in the ground-floor rooms of Hoofdstraat 147. In the spring of 1946 ‘Restaurant Royal, Hoofdstraat 147, tel. 8811’ advertised in the Stichtse Courant, and in 1947 Het Parool carried an advertisement for ‘guesthouse-café-restaurant Royal’ in Driebergen, ‘refined, good cuisine’. Vierkant was not the owner but the user: the house still belonged to the Kraal heirs. In January 1947 a licence for the ground-floor rooms was applied for again, possibly by the Wasterval family; the newspaper page is hard to read at that point. On 1 August 1949 the heirs sold the house to M.J. Wasterval, and with that the Kraal family's ownership came to an end. The old rest home, where the day once began with a Bible reading, was for a few years a café-restaurant with rooms."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-24.jpg",
+        "w": 529,
+        "h": 170,
+        "alt": "The report as it appeared in the newspaper on 30 November 1945.",
+        "cap": "The report as it appeared in the newspaper on 30 November 1945. — Stichtse Courant, 30 November 1945.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "bronnen",
+        "text": "Sources: Volk en vaderland, 30 September 1938; Stichts Nieuws- en Handelsblad, 21 October 1938; Het nationale dagblad, 22 February 1944; Het Nieuws, 21 March 1941; Stichtse Courant, 30 November 1945, 8 March 1946, 10 January 1947 and 26 May 1950; Het Parool, 3 June 1947; Algemeen Handelsblad, 4 June 1940; Jan M.R. Heemstra, article in the Historie column (May 2017); Kadaster, research into former owners (2026); Website of the current residents."
+      }
+    ]
+  },
+  {
+    "id": "hoofdstuk-5",
+    "kicker": "V",
+    "titel": "Guesthouse, rest home, care home",
+    "groep": "The history",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Around 1950 the house regained its old purpose, and for the first time it can be said of the people who ran a guesthouse there that the house was also their own. M.J. Wasterval bought it on 1 August 1949; in May 1950 ‘Mrs Wasterval, Hoofdstraat 147’ was looking for a respectable girl. On 25 November 1952 the house passed to C.L. Alderden. In June 1954 ‘Pension Vredestein, Hoofdstraat 147, tel. 8871, managed by C.L. Alderden’ offered a few nice rooms ‘with board or hot meal’, if desired with separate bedrooms for married couples: the manager in the advertisement was therefore also the owner. On 14 June 1957 G.H. van Dijk bought the house. Manon and Maxim's website mentions a Mrs Elings in these years, who is said to have had the guesthouse in her care from shortly after the liberation until 1963. The newspapers do not mention her name, and the cadastre shows that she was in any case not the owner until June 1957. That she worked there or ran the guesthouse for an owner is still possible."
+      },
+      {
+        "t": "p",
+        "text": "What kind of guesthouse it was gradually becomes clear from the advertisements. In 1957 ‘Pension Vredestein, Hoofdstraat 147, tel. 3154’ was looking for a live-in girl. In October 1959, after Van Dijk had bought the house, ‘Verzorgingshuis Vredestein’ (care home) advertised two vacant rooms in Trouw. In December 1964 ‘Rusthuis-Pension Vredestein’ asked, as far afield as the Nieuwsblad van het Noorden, for ‘a respectable girl, preferably able to cook’; care staff were scarce everywhere in those years. The house had become a small guesthouse for the elderly, a forerunner of the care home, of which there were dozens in Driebergen in the 1950s and 1960s."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-25.jpg",
+        "w": 957,
+        "h": 235,
+        "alt": "The report as it appeared in the newspaper on 15 October 1959.",
+        "cap": "The report as it appeared in the newspaper on 15 October 1959. — Trouw, 15 October 1959.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-26.jpg",
+        "w": 531,
+        "h": 222,
+        "alt": "The report as it appeared in the newspaper on 23 December 1964.",
+        "cap": "The report as it appeared in the newspaper on 23 December 1964. — Nieuwsblad van het Noorden, 23 December 1964.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "The residents were old people spending their last years here. In March 1967 a widow of almost ninety-five died in the house; her children and grandchildren placed the death notice with Hoofdstraat 147 as the address. In January 1969 the ‘small rest home’ at this address was looking for domestic help. The Roelofsen family, who according to Manon and Maxim's website lived in the house from 1964 to 1971, may have run the rest home themselves in those years: in the summer of 1971 the family placed an advertisement from Hoofdstraat 147 in the Stichtse Courant about a lost jacket, with the same telephone number 3154 that the guesthouse already had in 1957. Manon and Maxim later had contact with the family themselves and learned that the Roelofsens owned the house and still used it as a guesthouse. From whom they bought it, and whether that was Van Dijk, is not known. They sold it, according to Manon and Maxim, to the dental laboratory that moved into the house in 1972. No deed of this has been seen for this book."
+      },
+      {
+        "t": "p",
+        "text": "A photograph from Manon and Maxim's collection shows the house in those years: the climbing plants are gone, the brick front is bare and plain, the bay window and the balcony are exactly as before, and in front of the gate runs an asphalted road with a white line, the Hoofdstraat of the motor age. Another photograph, inside, shows two carers in uniform by a cradle in front of the bay window, with the street behind. When that photograph was taken and who is in it, Manon and Maxim do not know; on their website it is called ‘nurses of the guesthouse’."
+      },
+      {
+        "t": "bronnen",
+        "text": "Sources: Stichtse Courant, 5 items (1950–1971); Website of the current residents; Trouw, 15 October 1959; Nieuwsblad van het Noorden, 23 December 1964; De Kaap, 23 January 1969; Kadaster, research into former owners (2026); The current residents."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-27.jpg",
+        "w": 436,
+        "h": 455,
+        "alt": "The front in the 1960s or 1970s: the guesthouse has become a rest home, the climbing plants are gone, the street is asphalt with a white line.",
+        "cap": "The front in the 1960s or 1970s: the guesthouse has become a rest home, the climbing plants are gone, the street is asphalt with a white line. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-28.jpg",
+        "w": 354,
+        "h": 520,
+        "alt": "Two carers in uniform by a cradle in front of the bay window on the street side. Photo from Manon and Maxim's collection.",
+        "cap": "Two carers in uniform by a cradle in front of the bay window on the street side. Photo from Manon and Maxim's collection. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      }
+    ]
+  },
+  {
+    "id": "hoofdstuk-6",
+    "kicker": "VI",
+    "titel": "Dental technology and students",
+    "groep": "The history",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "After the Roelofsens left, a very different business moved into the house in 1972, and according to Manon and Maxim that business was also the buyer: the Roelofsen family sold the house to Ortholab. ‘Ortholab, Jan Hulsink, dental technology laboratory’ was looking for dental technicians in the Stichtse Courant in November 1972. The laboratory stayed here for about five years: until at least April 1977 Ortholab advertised from Hoofdstraat 147, nationally too, in De Telegraaf and Het Parool. That fits the next change of ownership, in February 1978. A deed in Ortholab's name has not been seen; that the company was the owner rests on what Manon and Maxim were told. A dental laboratory makes dentures, crowns and braces on behalf of dentists; it is fine handwork at workbenches, and such a business suits a spacious villa with high rooms. In 1977 Ortholab offered orthodontic technicians ‘accommodation if required’: part of the house was therefore open for staff to live in."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-29.jpg",
+        "w": 671,
+        "h": 207,
+        "alt": "The report as it appeared in the newspaper on 23 November 1972.",
+        "cap": "The report as it appeared in the newspaper on 23 November 1972. — Stichtse Courant, 23 November 1972.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "The municipal building file, kept in the Regionaal Archief Zuid-Utrecht, shows that the house was thoroughly worked on in these years. The file for Hoofdstraat 147 is titled: construction of a garage in 1967, construction of a canopy in 1976, ‘alteration of premises’ in 1977, enlargement of the dormer in 1978, and a pitched roof on the garage and shed in 1980. The canopy and the 1977 application therefore came before the arrival of the next owner, the dormer and the pitched roof after. The drawings are not online and have not been seen for this book, so what exactly changed in the 1977 alteration remains a question. Manon and Maxim tried to track down the drawings at the archive themselves, without result. It seems likely that the extension at the back and the rooms in the roof date from these years. Incidentally, the building register only knows the property from a document of December 1967, possibly the garage application of that year."
+      },
+      {
+        "t": "p",
+        "text": "On 28 February 1978 W. Blooij bought the house, through the notary Jongmans in Driebergen; the deed was registered in the cadastre the following day. Manon and Maxim previously assumed 1973, but a later deed names this date explicitly. The newspapers spell his name Blooi. The house remained his for more than forty years, until his death in September 2018, and then belonged to his heirs until 2020. From 1982 the family appears in the newspapers at this address. In January 1982, when martial law had been declared in Poland, a Driebergen committee organised a relief campaign; anyone wanting to bring parcels of warm clothing could go to ‘the Blooi family, Hoofdstraat 147’. In the 1990s ‘W. Blooi vof, plumbing and roofing business, sanitary installations, Hoofdstraat 147’ wished its customers a prosperous new year in the newspaper every year. The house was both home and business address, and at the end of 1982 a new year's greeting already gave a separate address, ‘Hoofdstraat 147 a’, suggesting separate occupancy. Today's building register no longer knows that second address: it lists the property under one address, and the figures at the back of this book concern that one building on its plot of six hundred and eighty square metres."
+      },
+      {
+        "t": "p",
+        "text": "The rooms went to students of the IVA, the Driebergen vocational school for the motor trade. That school already existed in the 1950s: a tyre factory in 1956 was looking for an assistant ‘preferably holding the diploma of the Autotechnische school in Apeldoorn or the I.V.A. in Driebergen’. Generations of future car dealers lived, studied and partied in this house. From exactly which year has not yet been established; for most of that time Blooij was their landlord. Manon and Maxim continue that tradition: IVA students still live in the house today."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-30.jpg",
+        "w": 570,
+        "h": 133,
+        "alt": "The report as it appeared in the newspaper on 14 January 1982.",
+        "cap": "The report as it appeared in the newspaper on 14 January 1982. — Stichtse Courant, 14 January 1982.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "bronnen",
+        "text": "Sources: Stichtse Courant, 23 November 1972, 14 January 1982 and 29 December 1992; De Telegraaf, 1 February 1975; Het Parool, 30 April 1977; The current residents; Regionaal Archief Zuid-Utrecht; Kadaster; Deed of division, 18 March 2004, and certificate of inheritance, 25 September 2018 (Kadaster, Hypotheken 4); Personal recollections; Website of the current residents; Nederlands dagblad, 31 December 1982; Kadaster via PDOK; Twentsch dagblad Tubantia, 11 August 1956."
+      }
+    ]
+  },
+  {
+    "id": "hoofdstuk-7",
+    "kicker": "VII",
+    "titel": "Back to 1900",
+    "groep": "The history",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "In 2020 life in this house began for Manon Keeman and Maxim Staal. Maxim bought it from the heirs of Mr Blooij, who had died in September 2018 after owning it for more than forty years; he received the keys in October 2020. Maxim is a pilot; he flies intercontinental routes and brings back parts from everywhere for the motorbike he is building in the workshop. In 2024 the Algemeen Dagblad wrote about that motorbike, with a saddle from Bogotá and a tank from Kuala Lumpur, and about his biggest repair project: ‘Together with his girlfriend he has bought an old guesthouse in Driebergen: the mansion Vredestein. They are going to renovate this whole house with their own hands and bring it back to the style of around 1900.’ They buy leftover lots of wood at auction and do the restoration work themselves; five to ten years, they estimate."
+      },
+      {
+        "t": "p",
+        "text": "Why this house? Maxim grew up in Driebergen and bought a property close to his parents' home; he saw the size, the space and the barn, and as a former IVA student he liked the idea of keeping the student house going. Manon swapped Amsterdam and the sea for the Heuvelrug. She also took on the research into the house: the postcards, the cadastral maps, the family records of the carpenter of 1832 and the contacts with former residents in this book come largely from her detective work, and what she finds she keeps up to date at www.villavredestein.com. This book is a continuation of that, and on some points a contradiction of it."
+      },
+      {
+        "t": "h2",
+        "text": "Inside"
+      },
+      {
+        "t": "p",
+        "text": "What they found in 2020 was, inside, a house from the 1970s. The floor plans from the sales brochure show it: on the first floor four bed-sitting rooms, a dining room and a storeroom around a narrow corridor, with a balcony at the front and one at the back; on the second floor another four bed-sitting rooms, each with a cupboard or kitchenette, eleven rooms in the whole house. That was the layout of the Blooij family's student house, and essentially still that of the guesthouse. There was flowery wallpaper on the walls, and the dark wood of the 1970s renovation in the frames and doors; on their website Manon and Maxim mention ‘cherry wood everywhere, cartwheels built into the walls and bronze door handles that fell off as soon as you opened them’. The ornamental plasterwork had disappeared. The ground floor was rotten; the crawl space was filled in for a poured concrete floor with underfloor heating, the walls were given fifteen centimetres of insulation, and eleven rooms became seven, with three bathrooms, two kitchens and a kitchenette. Digging revealed gas pipes in the garden and other home-made connections by the plumber. What remained is what the house of 1905 still held: the high ceilings, the staircase, and above the stairs the stained-glass window with its yellow and red panes and small flowers, which kept its colours during the renovation amid the stripped ceilings and the ladders."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-31.jpg",
+        "w": 422,
+        "h": 597,
+        "alt": "The Algemeen Dagblad on the new owner, 2024: a pilot who builds his motorbike from parts from all over the world, and who bought the old guesthouse Vredestein with his girlfriend.",
+        "cap": "The Algemeen Dagblad on the new owner, 2024: a pilot who builds his motorbike from parts from all over the world, and who bought the old guesthouse Vredestein with his girlfriend. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "Stripping the house also brought traces of former residents to light. Under the wallpaper, around a socket, was a wall full of lines and slogans written in pencil: loose words, a sigh, a date, sentences running over one another. Who wrote them, a guesthouse guest, a nurse or a student, is not known. The Roelofsen family's photographs, which Manon and Maxim were shown in 2022, show the house before the 1970s renovation, and on that visit they heard the family's childhood stories: sliding down the banister, the parties in the barn and the soup kitchen with the coal stove."
+      },
+      {
+        "t": "p",
+        "text": "The renovation is a ten-year plan, they write themselves at www.villavredestein.com, where they keep track of the progress. The house is being completely restored and modernised to today's standards, with insulation, underfloor heating and new wiring, but with an eye to how it used to look. The name in the gable arch has been repainted, the bay window and the balcony have been restored, the high ceilings and the stained-glass windows have been kept. At the back the extension and the roof terrace from the 1970s are still there, and the fire escape along the side wall recalls the years of renting out rooms."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-32.jpg",
+        "w": 750,
+        "h": 1000,
+        "alt": "Manon and Maxim in the doors of the conservatory at the back, during the renovation in 2023.",
+        "cap": "Manon and Maxim in the doors of the conservatory at the back, during the renovation in 2023. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "What is still to come is set out as a plan on the same website. Manon and Maxim live downstairs, the students upstairs. In the garden a sauna with a plunge pool is planned as a place to unwind, with a vegetable garden, and right at the back the barn of a hundred and ten square metres with a workshop for cars and other projects, a veranda and an outdoor kitchen, for themselves and for the students. The bathroom on the first floor is the next big job. The awnings, the French doors and the stained-glass windows from the old photographs are to come back. Step by step, the house is becoming the house of the postcards again, with the comforts of today."
+      },
+      {
+        "t": "p",
+        "text": "This is how the house stands now: a villa from around 1905 on a road that has linked Utrecht with Arnhem for centuries, almost certainly built for a mayor from elsewhere whose father was municipal secretary here, filled by the guests of a Christian association, overworked schoolteachers and bookkeepers, then by other guesthouse guests, an insurance office, a café, old people, dental technicians and students. The zoning plan today soberly calls it ‘Residential’. The name in the gable says more: Vredestein, a place to find peace. After a hundred and twenty years, with changing residents and changing noise, that is still what the house is for."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-33.jpg",
+        "w": 1000,
+        "h": 750,
+        "alt": "Floor plan of the first floor from the 2020 sales brochure, with bed-sitting rooms and two balconies; the layout has changed since.",
+        "cap": "Floor plan of the first floor from the 2020 sales brochure, with bed-sitting rooms and two balconies; the layout has changed since. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-34.jpg",
+        "w": 824,
+        "h": 1000,
+        "alt": "The name in the gable arch, laid in red and black brick above the balcony.",
+        "cap": "The name in the gable arch, laid in red and black brick above the balcony. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "bronnen",
+        "text": "Sources: Supplied photo; Website of the current residents; The current residents; Personal recollections; Certificate of inheritance, 25 September 2018 (Kadaster); Valuation report, 23 July 2020; Municipality of Utrechtse Heuvelrug via Ruimtelijkeplannen.nl; Heuvelrugtopografie.nl; Utrechtsch provinciaal en stedelijk dagblad, 23 September 1901."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-35.jpg",
+        "w": 750,
+        "h": 1000,
+        "alt": "Under the wallpaper, around a socket: lines and slogans written in pencil by former residents, uncovered during the renovation.",
+        "cap": "Under the wallpaper, around a socket: lines and slogans written in pencil by former residents, uncovered during the renovation. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-36.jpg",
+        "w": 750,
+        "h": 1000,
+        "alt": "The stained-glass window above the stairs during the renovation: the ceiling has been stripped, the banister and the window remain.",
+        "cap": "The stained-glass window above the stairs during the renovation: the ceiling has been stripped, the banister and the window remain. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-37.jpg",
+        "w": 763,
+        "h": 1000,
+        "alt": "The back of the house with the extension and the roof terrace, seen from the garden; above the roof a hot-air balloon drifts over Driebergen.",
+        "cap": "The back of the house with the extension and the roof terrace, seen from the garden; above the roof a hot-air balloon drifts over Driebergen. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-38.jpg",
+        "w": 750,
+        "h": 1000,
+        "alt": "The house on an evening in the 2020s: the name is back on the gable arch, the bay window and the balcony have been restored.",
+        "cap": "The house on an evening in the 2020s: the name is back on the gable arch, the bay window and the balcony have been restored. — photo supplied for this book.",
+        "soort": "Photo",
+        "jaar": ""
+      }
+    ]
+  },
+  {
+    "id": "hoofdstuk-8",
+    "kicker": "VIII",
+    "titel": "Owners and occupants",
+    "groep": "The history",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "For each period, the list below gives first who owned the house and then who used it. The owners between 1905 and 1957 come from research by the Kadaster in the public registers, those from 1978 onwards from deeds. ‘Unknown’ means that no source for this book says; what comes only from Manon and Maxim is marked as such."
+      },
+      {
+        "t": "h2",
+        "text": "1832–1834"
+      },
+      {
+        "t": "p",
+        "text": "Owner: Gerrit Fukkink, carpenter, according to the cadastre of 1832. In the house: presumably the carpenter himself, with his workshop."
+      },
+      {
+        "t": "h2",
+        "text": "1834–1843"
+      },
+      {
+        "t": "p",
+        "text": "Owner: presumably his widow Elizabeth van Lutzenburg, who died in 1843; no deed has been seen. In the house: unknown."
+      },
+      {
+        "t": "h2",
+        "text": "1843–1905"
+      },
+      {
+        "t": "p",
+        "text": "Owner: unknown. In the house: unknown. Around 1892 the small house of the retired Mr Wallenberg stood here or next door, beside the house of municipal secretary Jan Koker, according to Barend Kraal's recollection."
+      },
+      {
+        "t": "h2",
+        "text": "1905–1916"
+      },
+      {
+        "t": "p",
+        "text": "Owner: Baltus Koker, mayor of Krimpen aan den IJssel. The plots B 880, 393 and 392 were registered in his name on 31 December 1905; he almost certainly also had the house built. In the house: unknown until 1912. From 3 June 1912 the Rustoord Vredestein of the Vereeniging Christelijke Rustoorden voor den Burgerstand, with Willem Sluijter as director, as tenant."
+      },
+      {
+        "t": "h2",
+        "text": "1916–1949"
+      },
+      {
+        "t": "p",
+        "text": "Owner: W. Kraal senior, who bought the house at the auction of September 1916, and after him his heirs Kraal and Appels. In which year the house passed to them is not known."
+      },
+      {
+        "t": "p",
+        "text": "In the house: the rest home, which had rented the house until 1 May 1917 and in 1926 was at number 85, the neighbouring villa. Around 1923–1925 the guesthouse of the Van der Zijden sisters. From 1926 Pension Villa Vredestein of the Van den Bosch ladies, first at number 83 and after the renumbering at 147. From 1938 to 1943 an insurance office from Amsterdam, in 1940 and 1941 also Maison Daman, and in 1944 the local leader of the Nederlandsch Arbeidsfront. From 1945 into 1947 guesthouse keeper Jacob Johannes Vierkant with the guesthouse-café-restaurant Royal."
+      },
+      {
+        "t": "h2",
+        "text": "1949–1952"
+      },
+      {
+        "t": "p",
+        "text": "Owner: M.J. Wasterval, from 1 August 1949. In the house: Mrs Wasterval, who was looking for staff in 1950 and 1951."
+      },
+      {
+        "t": "h2",
+        "text": "1952–1957"
+      },
+      {
+        "t": "p",
+        "text": "Owner: C.L. Alderden, from 25 November 1952. In the house: Pension Vredestein, managed by the same C.L. Alderden."
+      },
+      {
+        "t": "h2",
+        "text": "1957–c. 1964"
+      },
+      {
+        "t": "p",
+        "text": "Owner: G.H. van Dijk, from 14 June 1957; until when is not known. In the house: Pension Vredestein, in 1959 ‘Verzorgingshuis Vredestein’ (care home). According to Manon and Maxim's website, a Mrs Elings had the guesthouse in her care until 1963."
+      },
+      {
+        "t": "h2",
+        "text": "c. 1964–c. 1972"
+      },
+      {
+        "t": "p",
+        "text": "Owner: the Roelofsen family, according to what Manon and Maxim heard from that family; no deed has been seen. In the house: the same family, who continued the rest home and guesthouse; the newspapers mention them here in 1971."
+      },
+      {
+        "t": "h2",
+        "text": "c. 1972–1978"
+      },
+      {
+        "t": "p",
+        "text": "Owner: Ortholab, dental technology laboratory, according to Manon and Maxim; no deed has been seen. In the house: the laboratory, which advertised here until at least 1977."
+      },
+      {
+        "t": "h2",
+        "text": "1978–2018"
+      },
+      {
+        "t": "p",
+        "text": "Owner: W. Blooij, from 28 February 1978. In the house: the Blooij family with their plumbing business, and rooms for IVA students."
+      },
+      {
+        "t": "h2",
+        "text": "2018–2020"
+      },
+      {
+        "t": "p",
+        "text": "Owner: his two heirs, each holding half."
+      },
+      {
+        "t": "h2",
+        "text": "2020–present"
+      },
+      {
+        "t": "p",
+        "text": "Owner: Maxim Staal. In the house: Manon Keeman and Maxim Staal, downstairs, and IVA students on the upper floors."
+      },
+      {
+        "t": "bronnen",
+        "text": "Sources: Kadaster, research into former owners of plot Driebergen-Rijsenburg B 4712 (2026); Deed of division, 18 March 2004, and certificate of inheritance, 25 September 2018 (Kadaster, Hypotheken 4); Valuation report, 23 July 2020; Kadaster 1832, owners' register Driebergen, section B, plot 205 (HisGIS); Het Utrechts Archief via Open Archieven; Personal recollections; Heuvelrugtopografie.nl; Het Nieuws, 30 September 1916; Website of the current residents; De Nederlander, 14 September 1912 and 28 August 1926; Algemeen Handelsblad, 31 August 1916; De Maasbode, 1 May 1926; De Telegraaf, 17 March 1934; Supplied photo; Volk en vaderland, 30 September 1938; Het nationale dagblad, 22 February 1944; Stichtse Courant, 7 items (1945–1992); Het Parool, 3 June 1947 and 30 April 1977; Trouw, 15 October 1959; The current residents."
+      }
+    ]
+  },
+  {
+    "id": "hoofdstuk-9",
+    "kicker": "IX",
+    "titel": "What this book does not know",
+    "groep": "The history",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Who built the house? The year of construction, 1905, is certain: the building register and Dick Steenwijk's Heg en Steg both give it. Steenwijk names B.J. Koker as the client for the house opposite the Meenkselaan, the auction of the ‘Kokerpark’ in 1916 supports this, and the Kadaster confirms that the land was his at the end of 1905. The building application itself has not been found, and it is not entirely certain whether Steenwijk means this house or one of the other villas in the park. Nor is a carpenter or builder known; that the Fukkinks, the family of the owner of 1832, were building in Driebergen in these years is a lead and no more than that. Where to look: the archive of the municipality of Driebergen from before 1931 in the Regionaal Archief Zuid-Utrecht (building permits) and the cadastral ledgers, which should also show how Koker came by the land, when plot 2256 of 1916 received today's number 4712, and who owned Gerrit Fukkink's plot 205 between 1843 and 1905; the Oorspronkelijke Aanwijzende Tafel of 1832 gives Fukkink's article number, with which the ledgers can be followed."
+      },
+      {
+        "t": "p",
+        "text": "Who lived there between 1906 and 1912? The house then belonged to Koker, but he was mayor in Krimpen. That the Van den Bosch sisters were the first residents has not been confirmed: the newspapers show the ‘Ladies v.d. Bosch’ as guesthouse keepers in this house only in 1926 and 1934. Where to look: the population register of Driebergen 1900–1939 at Het Utrechts Archief or the Regionaal Archief Zuid-Utrecht, which can be searched by address."
+      },
+      {
+        "t": "p",
+        "text": "When did Sluijter's rest home move from number 83 to number 85, the later 149? In 1913 Mrs Sluijter wrote from number 83, in 1926 Sluijter advertised from number 85; the advertisements from the years in between, up to and including the one in De Heraut of 1920, give no house number. That his rest home was in the neighbouring villa around 1930 is established by the postcard ‘Rustoord Vredestein’ from that year, which shows the villa with the arcade, and by his own advertisements with ‘Hoofdweg 149’. Manon and Maxim know that neighbouring villa as a luxury villa and know nothing of a move; they suspect that the confusion only arose with the renumbering of 1931–1932. The advertisements do not allow for that: as early as 1926 the two guesthouses stood side by side at 83 and 85. One possibility is that the move is connected with the auction of 1916: this house then got a new owner, W. Kraal senior, and was let until 1 May 1917; after that date the rest home's advertisements no longer give a number. Whether the neighbouring villa was the villa Irma from that auction has not been established; Irma lay ‘on the Rijksstraatweg, corner of the Lindenlaan’ and was sold again in November 1931. Where to look: the population register of Driebergen from 1915–1925, and the address book of Driebergen-Rijsenburg and Doorn published by W. Kraal en Zonen in 1932, which also lists the names of the villas; older editions of that address book may date the move."
+      },
+      {
+        "t": "p",
+        "text": "Who owned the house between 1957 and 1978, and who was Mrs Elings? G.H. van Dijk bought the house in June 1957; W. Blooij bought it in February 1978. In between, Manon and Maxim name the Roelofsen family, whom they spoke to themselves, and Ortholab, but no deed in their names has been seen. Mrs Elings, who according to the website had the guesthouse from 1945 to 1963, was certainly not the owner until June 1957: in those years the cadastre names the Kraal heirs, Wasterval and Alderden. There is one trace of her: in the summer of 1961 the guesthouse and rest home Nuova, Hoofdstraat 135, a few houses along, was looking for a nursing assistant for a ‘small home with 22 able-bodied elderly people’, applications to ‘the matron, Sister J. Elings’. Whether that is the same Mrs Elings, and whether she also worked in this house, is not known. Where to look: the deed of 28 February 1978 at the Kadaster (volume 3548, number 91), which should name from whom Blooij bought, and the population register of Driebergen-Rijsenburg."
+      },
+      {
+        "t": "p",
+        "text": "What happened in the house during the occupation, and what did the Nederlandsch Arbeidsfront do here? It is known that the insurance office left for Utrecht in 1943 and that in 1944 someone else, the local leader of the Arbeidsfront, lived at this address. When he came and went, and whether there were still guesthouse guests in those years, has not been found. Where to look: the municipal archive of Driebergen-Rijsenburg 1940–1945 in the Regionaal Archief Zuid-Utrecht; this book deliberately leaves out their names."
+      },
+      {
+        "t": "p",
+        "text": "Was the owner W. Kraal senior the publisher of Het Nieuws, and was his heir B. Kraal the Barend Kraal who wrote down his memories of this street in 1942? The names and the place fit; the proof is still missing. Where to look: the civil registry at Het Utrechts Archief and the deed of sale at auction of 27 September 1916 (Kadaster, volume 494, number 26)."
+      },
+      {
+        "t": "p",
+        "text": "What did the house look like inside before the alterations of 1967–1980? The building file with the drawings is in the Regionaal Archief Zuid-Utrecht, but it is not online; Manon and Maxim could not get the drawings out of the archive. Where to look: ask in the archive's reading room whether file 2035 is still complete."
+      },
+      {
+        "t": "p",
+        "text": "Does the burglary of November 1928 ‘in the villa Vredestein of Mr G.’ concern this house or its namesake further along? Manon and Maxim believe that Mr G. lived here, but have no document to show it. Where to look: the police register or the official reports of the municipality of Driebergen in the Regionaal Archief Zuid-Utrecht."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-39.jpg",
+        "w": 939,
+        "h": 354,
+        "alt": "The report as it appeared in the newspaper on 9 November 1928.",
+        "cap": "The report as it appeared in the newspaper on 9 November 1928. — Utrechtsche courant, 9 November 1928.",
+        "soort": "Newspaper clipping",
+        "jaar": ""
+      },
+      {
+        "t": "p",
+        "text": "Do you know more about one of these questions, as a former resident, a former IVA student, a neighbour or a descendant of one of the families in this book? Perhaps you remember the guesthouse of the Van den Bosch ladies, the café Royal just after the war, the rest home of the 1960s or one of the student rooms after that; perhaps there is still a photograph, a letter or a bill with this address on it at home. Manon and Maxim keep the history of the house up to date at www.villavredestein.com; every addition is welcome there, and that is where the answers still missing from this book will end up. A book like this is never finished: it is the state of what could be found about the house now, in newspapers, registers and the residents' collection. Whoever writes the next page, a guest from back then, a child of the rest home or a student of today, at least knows where that page can go."
+      },
+      {
+        "t": "bronnen",
+        "text": "Sources: Basisregistratie Adressen en Gebouwen (BAG); Heuvelrugtopografie.nl; Website of the current residents; Het Nieuws, 30 September 1916 and 22 April 1932; Supplied photo; Kadaster, research into former owners (2026); Deed of division, 18 March 2004 (Kadaster, Hypotheken 4); Jan M.R. Heemstra, article in the Historie column (May 2017); Kadaster via PDOK; Wikipedia; De Maasbode, 1 May 1926; De Telegraaf, 17 March 1934; De Amsterdammer, 26 July 1913; De Nederlander, 12 July 1922 and 28 August 1926; De standaard, 19 May 1917 and 14 June 1935; De Heraut via Digibron; House of Cards; The current residents; Algemeen Handelsblad, 31 August 1916; De Banier, 11 November 1931; Nieuwe Utrechtsche courant, 24 September 1932; Stichtse Courant, 30 November 1945, 26 May 1950 and 11 June 1954; Leeuwarder courant, 15 July 1961; Het nationale dagblad, 22 February 1944; Regionaal Archief Zuid-Utrecht; Utrechtsche courant, 9 November 1928."
+      }
+    ]
+  },
+  {
+    "id": "tijdlijn",
+    "kicker": "",
+    "titel": "Timeline",
+    "groep": "Reference",
+    "blocks": [
+      {
+        "t": "event",
+        "jaar": "1832",
+        "text": "The plot is a ‘house, barn and yard’ belonging to the carpenter Gerrit Fukkink; he dies in 1834, his widow in 1843.",
+        "bron": "Kadaster 1832, owners' register Driebergen, section B, plot 205 (HisGIS); Het Utrechts Archief via Open Archieven"
+      },
+      {
+        "t": "event",
+        "jaar": "1901",
+        "text": "Municipal secretary Jan Koker, the mayor's father, dies in Driebergen.",
+        "bron": "Utrechtsch provinciaal en stedelijk dagblad, 23 September 1901; Het Utrechts Archief via Open Archieven"
+      },
+      {
+        "t": "event",
+        "jaar": "1903",
+        "text": "An older villa Vredestein, further along the Hoofdstraat, is occupied by the Van Royen family.",
+        "bron": "Het nieuws van den dag, 21 February 1903"
+      },
+      {
+        "t": "event",
+        "jaar": "1905",
+        "text": "Year of construction of the present house according to the building register and Dick Steenwijk's Heg en Steg: almost certainly built for B.J. Koker, mayor of Krimpen aan den IJssel and son of the Driebergen municipal secretary. On 31 December the land is registered in his name.",
+        "bron": "Kadaster, research into former owners (2026); Basisregistratie Adressen en Gebouwen (BAG); Heuvelrugtopografie.nl; Utrechtsch provinciaal en stedelijk dagblad, 23 September 1901; The current residents"
+      },
+      {
+        "t": "event",
+        "jaar": "1912",
+        "text": "On 3 June the Rustoord Vredestein of the Vereeniging Christelijke Rustoorden voor den Burgerstand opens, managed by Willem Sluijter. The Reverend W. Verhoef from Zeist gives the opening speech.",
+        "bron": "Het Nieuws, 8 June 1912; De Nederlander, 14 September 1912; Het Nieuws, 18 June 1937"
+      },
+      {
+        "t": "event",
+        "jaar": "1913",
+        "text": "Mrs Sluijter seeks a cook at Hoofdstraat 83.",
+        "bron": "De Amsterdammer, 26 July 1913"
+      },
+      {
+        "t": "event",
+        "jaar": "1914",
+        "text": "Gerritje Spruijt, Sluijter's wife, dies at Vredestein.",
+        "bron": "De Stichtsche courant, 7 December 1914; Het Utrechts Archief via Open Archieven"
+      },
+      {
+        "t": "event",
+        "jaar": "1915",
+        "text": "The war leaves the rest home ‘almost deserted’; the board asks every reader for one guilder.",
+        "bron": "De standaard, 16 January 1915"
+      },
+      {
+        "t": "event",
+        "jaar": "1916",
+        "text": "The ‘Kokerpark’ is auctioned: Vredestein, Irma and the town houses on the Lindelaan. Vredestein fetches 7,400 guilders; the buyer is W. Kraal senior.",
+        "bron": "Algemeen Handelsblad, 31 August 1916; Het Nieuws, 30 September 1916; Kadaster, research into former owners (2026)"
+      },
+      {
+        "t": "event",
+        "jaar": "1923",
+        "text": "From around this year until 1925 the Van der Zijden sisters run ‘Pension Villa Vredestein’.",
+        "bron": "Website of the current residents"
+      },
+      {
+        "t": "event",
+        "jaar": "1926",
+        "text": "The Van den Bosch sisters run ‘Pension Villa Vredestein’ at number 83; Sluijter's rest home is at number 85.",
+        "bron": "De Maasbode, 1 May 1926; De Nederlander, 28 August 1926"
+      },
+      {
+        "t": "event",
+        "jaar": "1928",
+        "text": "A postcard ‘Pension Villa Vredestein’ shows this house; a card ‘Rustoord Vredestein’, posted in 1930, shows the neighbouring villa with the arcade.",
+        "bron": "Renk Knol via Flickr; House of Cards"
+      },
+      {
+        "t": "event",
+        "jaar": "1931",
+        "text": "Driebergen and Rijsenburg merge; the streets are then renumbered (completed in April 1932). The advertisements show that 83 became number 147 and 85 became 149.",
+        "bron": "Het Nieuws, 24 July 1931; Het Nieuws, 22 April 1932; De Nederlander, 26 March 1930; Het Nieuws, 4 August 1933; De Telegraaf, 17 March 1934"
+      },
+      {
+        "t": "event",
+        "jaar": "1934",
+        "text": "‘Pension Villa Vredestein, Ladies v.d. Bosch, Hoofdstr. 147’; Sluijter warns: ‘please note the correct address, Hoofdweg 149’.",
+        "bron": "De Telegraaf, 17 March 1934; Supplied photo"
+      },
+      {
+        "t": "event",
+        "jaar": "1938",
+        "text": "An insurance office moves from Amsterdam to Hoofdstraat 147. It stays until 1943.",
+        "bron": "Volk en vaderland, 30 September 1938; Stichts Nieuws- en Handelsblad, 21 October 1938; Jan M.R. Heemstra (2017)"
+      },
+      {
+        "t": "event",
+        "jaar": "1940",
+        "text": "A Cologne insurance group sets up its provisional Dutch branch office at Hoofdstraat 147. In 1940 and 1941 Maison Daman, a ladies' clothing shop, is also here.",
+        "bron": "Algemeen Handelsblad, 4 June 1940; Website of the current residents"
+      },
+      {
+        "t": "event",
+        "jaar": "1941",
+        "text": "The older villa Vredestein, further along the Hoofdstraat, is demolished for the new national road.",
+        "bron": "Het Nieuws, 21 March 1941"
+      },
+      {
+        "t": "event",
+        "jaar": "1944",
+        "text": "The local leader of the Nederlandsch Arbeidsfront holds office hours at his home, Hoofdstraat 147.",
+        "bron": "Het nationale dagblad, 22 February 1944"
+      },
+      {
+        "t": "event",
+        "jaar": "1945",
+        "text": "Guesthouse keeper Jacob Johannes Vierkant applies for a drinks licence for the ground-floor rooms; the house becomes the guesthouse-café-restaurant Royal.",
+        "bron": "Stichtse Courant, 30 November 1945; Het Parool, 3 June 1947"
+      },
+      {
+        "t": "event",
+        "jaar": "1949",
+        "text": "On 1 August the Kraal heirs sell the house to M.J. Wasterval.",
+        "bron": "Kadaster, research into former owners (2026)"
+      },
+      {
+        "t": "event",
+        "jaar": "1952",
+        "text": "On 25 November the house passes to C.L. Alderden.",
+        "bron": "Kadaster, research into former owners (2026)"
+      },
+      {
+        "t": "event",
+        "jaar": "1954",
+        "text": "‘Pension Vredestein, managed by C.L. Alderden’, offers rooms; Alderden has also been the owner since 1952.",
+        "bron": "Stichtse Courant, 11 June 1954; Kadaster, research into former owners (2026)"
+      },
+      {
+        "t": "event",
+        "jaar": "1957",
+        "text": "On 14 June G.H. van Dijk buys the house.",
+        "bron": "Kadaster, research into former owners (2026)"
+      },
+      {
+        "t": "event",
+        "jaar": "1959",
+        "text": "‘Verzorgingshuis Vredestein’ (care home) has two rooms available.",
+        "bron": "Trouw, 15 October 1959"
+      },
+      {
+        "t": "event",
+        "jaar": "1964",
+        "text": "‘Rusthuis-Pension Vredestein’ seeks a girl who can cook; according to Manon and Maxim, the Roelofsen family lives in the house from 1964 to 1971 and continues the guesthouse as owner.",
+        "bron": "Nieuwsblad van het Noorden, 23 December 1964; Website of the current residents; Stichtse Courant, 26 August 1971; The current residents"
+      },
+      {
+        "t": "event",
+        "jaar": "1967",
+        "text": "Building application for a garage; first registration of the property in the building register.",
+        "bron": "Regionaal Archief Zuid-Utrecht; Kadaster"
+      },
+      {
+        "t": "event",
+        "jaar": "1972",
+        "text": "Ortholab, a dental technology laboratory, moves into the house and advertises here until at least 1977; according to Manon and Maxim, the company bought the house from the Roelofsen family.",
+        "bron": "Stichtse Courant, 23 November 1972; Het Parool, 30 April 1977; The current residents"
+      },
+      {
+        "t": "event",
+        "jaar": "1978",
+        "text": "On 28 February W. Blooij buys the house. Alterations in 1976 and 1977, before his arrival, and in 1978 and 1980; rooms for IVA students.",
+        "bron": "Deed of division, 18 March 2004 (Kadaster, Hypotheken 4); Regionaal Archief Zuid-Utrecht; Website of the current residents"
+      },
+      {
+        "t": "event",
+        "jaar": "1982",
+        "text": "The Blooij family is the collection point for the Driebergen relief campaign for Poland.",
+        "bron": "Stichtse Courant, 14 January 1982"
+      },
+      {
+        "t": "event",
+        "jaar": "2018",
+        "text": "In September W. Blooij dies; the house passes to his two heirs.",
+        "bron": "Certificate of inheritance, 25 September 2018 (Kadaster)"
+      },
+      {
+        "t": "event",
+        "jaar": "2020",
+        "text": "Maxim Staal buys the house from the heirs. Together with Manon Keeman he begins a ten-year plan to restore it to its former glory. Progress is tracked at www.villavredestein.com.",
+        "bron": "Valuation report, 23 July 2020; Personal recollections; Website of the current residents; The current residents"
+      }
+    ]
+  },
+  {
+    "id": "het-huis-in-het-kort",
+    "kicker": "",
+    "titel": "The house in brief",
+    "groep": "Reference",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "This house in Driebergen-Rijsenburg was built in 1905. What the registers record about it fits on this page. Everything else is on the next."
+      },
+      {
+        "t": "fact",
+        "getal": "283 m²",
+        "label": "Living area",
+        "sub": "according to the BAG"
+      },
+      {
+        "t": "fact",
+        "getal": "1905",
+        "label": "Year built",
+        "sub": "of the building, not of the dwelling"
+      },
+      {
+        "t": "fact",
+        "getal": "5.3 m",
+        "label": "Above NAP",
+        "sub": "the height of the ground level (Amsterdam Ordnance Datum)"
+      },
+      {
+        "t": "fact",
+        "getal": "399",
+        "label": "Addresses in the street",
+        "sub": ""
+      },
+      {
+        "t": "fact",
+        "getal": "B 4712",
+        "label": "Cadastral plot",
+        "sub": "680 m² of land under the whole building"
+      },
+      {
+        "t": "bron",
+        "text": "Basisregistratie Adressen en Gebouwen, Kadaster via PDOK and the Actueel Hoogtebestand Nederland.",
+        "url": ""
+      },
+      {
+        "t": "h2",
+        "text": "What those figures mean"
+      },
+      {
+        "t": "p",
+        "text": "Living area and plot are listed one below the other, but they do not measure the same thing. The 283 square metres is the floor inside the walls of this dwelling. The 680 square metres of plot B 4712 is the land beneath it, and that land belongs to the building as a whole."
+      },
+      {
+        "t": "p",
+        "text": "The year of construction is less precise than it seems: it comes with no month and no day, only 1905. In which season the first residents got their key is therefore recorded nowhere."
+      },
+      {
+        "t": "p",
+        "text": "The light, on the other hand, can be calculated exactly. On 21 June the sun rises here at around twenty to six and sets at around five past ten in the evening, and at midday it stands 61 degrees above the horizon. On 21 December the day lasts less than eight hours and the sun gets no higher than 14 degrees: a difference of more than nine hours of light, at the same address."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-40.jpg",
+        "w": 1000,
+        "h": 500,
+        "alt": "The path of the sun on the longest and the shortest day of the year.",
+        "cap": "The golden arc is 21 June: 16.7 hours of light, and the sun rises to 61 degrees above the horizon. The grey one is 21 December: 7.7 hours of light, up to 14 degrees.",
+        "soort": "Diagram",
+        "jaar": ""
+      }
+    ]
+  },
+  {
+    "id": "de-grond-in-1832",
+    "kicker": "",
+    "titel": "The land in 1832",
+    "groep": "Reference",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "The first cadastral map of the Netherlands, drawn between 1811 and 1832 for the land tax. The section shows the surroundings of the plot under this address; the numbers are the plot numbers of the time."
+      },
+      {
+        "t": "img",
+        "src": "/boek-lezen/img-41.jpg",
+        "w": 1000,
+        "h": 1000,
+        "alt": "Section of the 1832 cadastral plan around Hoofdstraat 147",
+        "cap": "The cadastral plan of Driebergen around plot Driebergen section B no. 205, surveyed between 1811 and 1832. The crosshair marks the present location of the house on the old map. — HisGIS (https://hisgis.nl), cadastre 1832 · free to use with attribution",
+        "soort": "Cadastral map 1832",
+        "jaar": ""
+      },
+      {
+        "t": "h2",
+        "text": "Who owned the land"
+      },
+      {
+        "t": "p",
+        "text": "In 1832 the land under Hoofdstraat 147 belonged to plot Driebergen section B no. 205: house, barn and yard, 750 m². The owner was Gerrit Fukkink (carpenter, Driebergen). Ownership is not occupancy: the register says who paid tax on the land, not who slept there."
+      },
+      {
+        "t": "fact",
+        "getal": "Driebergen section B no. 205",
+        "label": "Plot",
+        "sub": "cadastral municipality, section and number from the 1832 cadastre"
+      },
+      {
+        "t": "fact",
+        "getal": "house, barn and yard",
+        "label": "Use in 1832",
+        "sub": "as the 1832 cadastre describes it"
+      },
+      {
+        "t": "fact",
+        "getal": "750 m²",
+        "label": "Area",
+        "sub": "the plot of that time, not today's lot"
+      },
+      {
+        "t": "fact",
+        "getal": "Gerrit Fukkink, carpenter",
+        "label": "Owner",
+        "sub": "as registered in 1832; ownership is not occupancy"
+      },
+      {
+        "t": "bron",
+        "text": "Kadaster 1832, owners' register Driebergen, section B, plot 205, article 26 — via HisGIS (https://hisgis.nl), cadastre 1832",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "het-weer",
+    "kicker": "",
+    "titel": "The weather since the house was built",
+    "groep": "Reference",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Measured in De Bilt, 9.0 km from here, from 1905 to 2025. The weather at the front door differs slightly from that; the extreme days and seasons not by much."
+      },
+      {
+        "t": "fact",
+        "getal": "1962/1963",
+        "label": "Harshest winter",
+        "sub": "an average of −3.0 °C from December to February in De Bilt; on 42 days it stayed below freezing all day, down to −18.2 °C on 18 January 1963."
+      },
+      {
+        "t": "fact",
+        "getal": "2018",
+        "label": "Hottest summer",
+        "sub": "an average of 18.9 °C from June to August in De Bilt; 8 tropical days, the hottest on 26 July 2018: 35.7 °C."
+      },
+      {
+        "t": "fact",
+        "getal": "August 1912",
+        "label": "Wettest month",
+        "sub": "220 mm of rain in De Bilt, with at least a millimetre on 17 days."
+      },
+      {
+        "t": "fact",
+        "getal": "27 January 1942",
+        "label": "Coldest night",
+        "sub": "−24.8 °C in De Bilt."
+      },
+      {
+        "t": "fact",
+        "getal": "25 July 2019",
+        "label": "Warmest day",
+        "sub": "37.5 °C in De Bilt."
+      },
+      {
+        "t": "fact",
+        "getal": "13 October 2013",
+        "label": "Wettest day",
+        "sub": "64 mm in De Bilt."
+      },
+      {
+        "t": "bron",
+        "text": "KNMI, daily values for station De Bilt (260), from 1905 to 2025. Non-homogenised series; free to use with attribution.",
+        "url": ""
+      }
+    ]
+  },
+  {
+    "id": "bronnen",
+    "kicker": "",
+    "titel": "Sources",
+    "groep": "Reference",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "This book was researched from public sources, supplemented with material supplied for it. Every newspaper report can be traced by newspaper and date; the registers and maps were retrieved at the time this book was made."
+      },
+      {
+        "t": "p",
+        "text": "This book was written from open sources: Delpher, the newspaper archive of the Royal Library; the regional newspaper archive of the Regionaal Archief Zuid-Utrecht; the registers of the Kadaster and the BAG; HisGIS for the cadastre of 1832; Open Archieven for the civil registry; the image banks of Het Utrechts Archief via Europeana; and Dick Steenwijk's village history Heg en Steg (2000), as reproduced on heuvelrugtopografie.nl. For this revised text they were joined by the Kadaster's research into the owners between 1905 and 1957, and by the deeds attached to the 2020 valuation."
+      },
+      {
+        "t": "p",
+        "text": "Manon Keeman and Maxim Staal, who have lived in the house since 2020, supplied photographs, postcards, scans, family records, their comments on the proofs and their own research at www.villavredestein.com. These contributions have been treated as a source: what comes only from them is marked as such in the book. Where the book says ‘Manon and Maxim’, they are meant."
+      },
+      {
+        "t": "p",
+        "text": "Until the renumbering after the merger of Driebergen and Rijsenburg (1931–1932) the house was Hoofdstraat 83, and after that 147; the neighbouring villa was 85 and later 149. A second villa Vredestein further along the Hoofdstraat, demolished in 1941, means that not every newspaper report about ‘villa Vredestein’ concerns this house. Where that is uncertain, the text says so."
+      },
+      {
+        "t": "p",
+        "text": "Residents' names have been used only where a public source makes their role in the house clear. Names of children, of the 2018 heirs and of users from the occupation years have been left out."
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Collection of the residents"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Screenshot from the cadastral archive, taken by the current residents; date of the auxiliary map unknown"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Photo from the collection of the current residents; date unknown, probably 1910s or 1920s"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Postcard from the collection of the current residents, postmarked 1916"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Postcard from the collection of the current residents"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Newspaper clipping, Nieuwe Leidsche Courant 28 July 1934, via Erfgoed Leiden en Omstreken; supplied by the current residents"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Postcard from the collection of the current residents; date unknown, probably 1920s or 1930s"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Scan from the collection of the current residents; origin of the guide unknown, probably around 1923–1925"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Photo of a book page, taken by the current residents; title of the book not known"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Photo from the collection of the current residents; date unknown"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Photo from the collection of the current residents; date and names unknown"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Screenshot of the Algemeen Dagblad, supplied by the current residents"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Photo by the residents, 2023"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Sales brochure 2020, screenshot by the residents"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Photo by the residents, taken during the renovation"
+      },
+      {
+        "t": "p",
+        "text": "Supplied image: Photo by the current residents"
+      },
+      {
+        "t": "h3",
+        "text": "Newspapers"
+      },
+      {
+        "t": "bron",
+        "text": "Utrechtsch provinciaal en stedelijk dagblad, 23 September 1901 — „Familiebericht Jan Koker Bz., gemeentesecretaris van Driebergen en Rij” (family notice)",
+        "url": "resolver.kb.nl/resolve?urn=MMUTRA04:253167176:mpeg21:a00019"
+      },
+      {
+        "t": "bron",
+        "text": "Utrechtsche courant, 28 September 1901 — „Begrafenis van J. Koker Bz., gemeentesecretaris” (funeral)",
+        "url": "resolver.kb.nl/resolve?urn=MMUTRA04:253280390:mpeg21:a00012"
+      },
+      {
+        "t": "bron",
+        "text": "Het nieuws van den dag, 21 February 1903 — „Familiebericht” (family notice)",
+        "url": "resolver.kb.nl/resolve?urn=ddd:010128509:mpeg21:a0125"
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 8 June 1912 — opening of the rest home",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "De Nederlander, 14 September 1912 — „Zending en Philanthropie. Vredestein te Driebergen”",
+        "url": "resolver.kb.nl/resolve?urn=MMKB15:000658075:mpeg21:a00022"
+      },
+      {
+        "t": "bron",
+        "text": "De Nederlander, 19 October 1912 — „Ingezonden stukken: Rustoord Vredestein, Driebergen” (letters to the editor)",
+        "url": "resolver.kb.nl/resolve?urn=MMKB15:000658110:mpeg21:a00046"
+      },
+      {
+        "t": "bron",
+        "text": "De standaard, 26 October 1912 — „Rustoord Vredestein. Driebergen. Geachte Redactie!”",
+        "url": "resolver.kb.nl/resolve?urn=MMKB23:001847102:mpeg21:a00064"
+      },
+      {
+        "t": "bron",
+        "text": "De Stichtsche courant, 28 December 1912 — Advertisement of the Vereeniging Christelijke Rustoorden voor den Burgerstand",
+        "url": "resolver.kb.nl/resolve?urn=MMUTRA04:253370075:mpeg21:a00053"
+      },
+      {
+        "t": "bron",
+        "text": "De courant, 16 May 1913 — „Christelijke rust- en herstellingsoorden” (Christian rest and recovery homes)",
+        "url": "resolver.kb.nl/resolve?urn=MMKB19:003533112:mpeg21:a00027"
+      },
+      {
+        "t": "bron",
+        "text": "De Amsterdammer, 26 July 1913 — Advertisement: cook wanted",
+        "url": "resolver.kb.nl/resolve?urn=MMKB19:000072011:mpeg21:a00032"
+      },
+      {
+        "t": "bron",
+        "text": "Pension- en Woningcourant, 13 August 1913 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-1208582%25236"
+      },
+      {
+        "t": "bron",
+        "text": "De Nederlander, 20 August 1914 — Advertisement Vredestein, Christian rest and recovery home",
+        "url": "resolver.kb.nl/resolve?urn=MMKB15:000669223:mpeg21:a00027"
+      },
+      {
+        "t": "bron",
+        "text": "De Stichtsche courant, 7 December 1914 — Family notice Gerritje Spruijt",
+        "url": "resolver.kb.nl/resolve?urn=MMUTRA04:253372062:mpeg21:a00038"
+      },
+      {
+        "t": "bron",
+        "text": "De standaard, 16 January 1915 — „Geachte Redactie! De verstoorde vrede heeft Vredestein zwaar getroffen” (The disturbed peace has hit Vredestein hard)",
+        "url": "resolver.kb.nl/resolve?urn=MMKB23:001836013:mpeg21:a00032"
+      },
+      {
+        "t": "bron",
+        "text": "Rotterdamsch nieuwsblad, 8 March 1915 — Domestic news: honourable discharge of B. Koker Jz. as mayor",
+        "url": "resolver.kb.nl/resolve?urn=KBDDD02:000203126:mpeg21:a0146"
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 1 July 1916 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-607127%25231"
+      },
+      {
+        "t": "bron",
+        "text": "Algemeen Handelsblad, 31 August 1916 — „Driebergen. Belangrijke veiling van heerenhuizen en bouwterrein” (important auction of town houses and building land)",
+        "url": "resolver.kb.nl/resolve?urn=ddd:010652227:mpeg21:a0072"
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 30 September 1916 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-607151%25231"
+      },
+      {
+        "t": "bron",
+        "text": "De Amsterdammer, 28 October 1916 — „Ingezonden: Naar Vredestein, 'n Christelijk Rustoord te Driebergen” (To Vredestein, a Christian rest home in Driebergen)",
+        "url": "resolver.kb.nl/resolve?urn=MMKB19:000070251:mpeg21:a00066"
+      },
+      {
+        "t": "bron",
+        "text": "De standaard, 19 May 1917 — Advertisement Vredestein at Driebergen, without house number",
+        "url": "resolver.kb.nl/resolve?urn=MMKB23:001842116:mpeg21:a00081"
+      },
+      {
+        "t": "bron",
+        "text": "De Nederlander, 28 January 1919 — Advertisement Vredestein at Driebergen",
+        "url": "resolver.kb.nl/resolve?urn=MMKB15:000671023:mpeg21:a00034"
+      },
+      {
+        "t": "bron",
+        "text": "De Nederlander, 12 July 1922 — Advertisement Christ. Rustoord Vredestein, without house number",
+        "url": "resolver.kb.nl/resolve?urn=MMKB15:000756010:mpeg21:a00032"
+      },
+      {
+        "t": "bron",
+        "text": "De Maasbode, 1 May 1926 — Advertisement Pension Villa Vredestein, Ladies v.d. Bosch",
+        "url": "resolver.kb.nl/resolve?urn=MMKB04:000195759:mpeg21:a0029"
+      },
+      {
+        "t": "bron",
+        "text": "De Nederlander, 28 August 1926 — Advertisement Vredestein, Hoofdweg 85",
+        "url": "resolver.kb.nl/resolve?urn=MMKB15:000676051:mpeg21:a00020"
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 15 October 1926 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-608162%252313"
+      },
+      {
+        "t": "bron",
+        "text": "Utrechtsche courant, 9 November 1928 — „Inbraak in Driebergen” (burglary in Driebergen)",
+        "url": "resolver.kb.nl/resolve?urn=MMUTRA04:253328113:mpeg21:a00051"
+      },
+      {
+        "t": "bron",
+        "text": "De Nederlander, 26 March 1930 — Advertisement Vredestein, founded 1912, Hoofdstraat 85",
+        "url": "resolver.kb.nl/resolve?urn=MMKB15:000681072:mpeg21:a00036"
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 24 July 1931 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-608571%25231"
+      },
+      {
+        "t": "bron",
+        "text": "De Banier, 11 November 1931 — Driebergen: sale of villa Irma, Rijksstraatweg corner of Lindelaan",
+        "url": "resolver.kb.nl/resolve?urn=ddd:010854646:mpeg21:a0126"
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 22 April 1932 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-608647%25231"
+      },
+      {
+        "t": "bron",
+        "text": "Nieuwe Utrechtsche courant, 24 September 1932 — „Adresboek van Driebergen-Rijsenburg en Doorn” (address book)",
+        "url": "resolver.kb.nl/resolve?urn=MMUTRA04:253389150:mpeg21:a00058"
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 4 August 1933 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-608775%25234"
+      },
+      {
+        "t": "bron",
+        "text": "De Telegraaf, 17 March 1934 — Advertisement Zomer- en Winter-Pension Villa Vredestein",
+        "url": "resolver.kb.nl/resolve?urn=ddd:110572034:mpeg21:a0145"
+      },
+      {
+        "t": "bron",
+        "text": "Nieuwe Utrechtsche courant, 28 July 1934 — Advertisement Chr. Rustoord en Fam. Pension Vredestein",
+        "url": "resolver.kb.nl/resolve?urn=MMUTRA04:253393102:mpeg21:a00021"
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 14 May 1935 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-608951%252311"
+      },
+      {
+        "t": "bron",
+        "text": "De standaard, 14 June 1935 — Advertisement Chr. Familiepension Vredestein 1912–1935",
+        "url": "resolver.kb.nl/resolve?urn=MMKB23:001903061:mpeg21:a00288"
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 18 June 1937 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-609154%25231"
+      },
+      {
+        "t": "bron",
+        "text": "Volk en vaderland, 30 September 1938 — Advertisement: insurance office moved to Hoofdstraat 147",
+        "url": "resolver.kb.nl/resolve?urn=ddd:011190004:mpeg21:a0002"
+      },
+      {
+        "t": "bron",
+        "text": "Stichts Nieuws- en Handelsblad, 21 October 1938 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-717458%25231"
+      },
+      {
+        "t": "bron",
+        "text": "Algemeen Handelsblad, 4 June 1940 — „Agrippina Verzekeringsgroep, Keulen” (Cologne)",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "Het Nieuws, 21 March 1941 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-609533%25231"
+      },
+      {
+        "t": "bron",
+        "text": "Het nationale dagblad, 22 February 1944 — „Plaatselijk leider N.A.F.” (local leader of the N.A.F.)",
+        "url": "resolver.kb.nl/resolve?urn=ddd:011129313:mpeg21:a0085"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 30 November 1945 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-32509%25231"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 8 March 1946 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-32523%25234"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 10 January 1947 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-32567%25231"
+      },
+      {
+        "t": "bron",
+        "text": "Het Parool, 3 June 1947 — Advertisement pension-café-restaurant Royal",
+        "url": "resolver.kb.nl/resolve?urn=ABCDDD:010830565:mpeg21:a0021"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 26 May 1950 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-32741%25233"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 11 June 1954 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-32951%25233"
+      },
+      {
+        "t": "bron",
+        "text": "Twentsch dagblad Tubantia, 11 August 1956 — Advertisement: diploma I.V.A. in Driebergen",
+        "url": "resolver.kb.nl/resolve?urn=MMHCO02:163758011:mpeg21:a00152"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 1 February 1957 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-33085%25233"
+      },
+      {
+        "t": "bron",
+        "text": "Trouw, 15 October 1959 — Advertisement Verzorgingshuis Vredestein",
+        "url": "resolver.kb.nl/resolve?urn=ABCDDD:010816837:mpeg21:a0044"
+      },
+      {
+        "t": "bron",
+        "text": "Leeuwarder courant, 15 July 1961 — Advertisement Pension-Rusthuis Nuova, Hoofdstraat 135: matron Sister J.",
+        "url": "resolver.kb.nl/resolve?urn=ddd:010615983:mpeg21:a0198"
+      },
+      {
+        "t": "bron",
+        "text": "Nieuwsblad van het Noorden, 23 December 1964 — Advertisement Rusthuis-Pension Vredestein: respectable girl wanted",
+        "url": "resolver.kb.nl/resolve?urn=ddd:010678812:mpeg21:a0127"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 22 July 1965 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-33450%252398"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 16 March 1967 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-33527%252310"
+      },
+      {
+        "t": "bron",
+        "text": "De Kaap, 23 January 1969 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-284382%25239"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 26 August 1971 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-33751%25239"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 23 November 1972 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-33806%25237"
+      },
+      {
+        "t": "bron",
+        "text": "De Telegraaf, 1 February 1975 — Advertisement Ortholab B.V. Jan H. Hulsink",
+        "url": "resolver.kb.nl/resolve?urn=ddd:011198710:mpeg21:a0277"
+      },
+      {
+        "t": "bron",
+        "text": "Het Parool, 30 April 1977 — Advertisement Ortholab: orthodontic technicians, accommodation if required",
+        "url": "resolver.kb.nl/resolve?urn=ABCDDD:010839831:mpeg21:a0032"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 21 August 1980 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-34198%252314"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 14 January 1982 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-34286%25231"
+      },
+      {
+        "t": "bron",
+        "text": "Nederlands dagblad, 31 December 1982 — New year's greetings, Hoofdstraat 147 a",
+        "url": "resolver.kb.nl/resolve?urn=ddd:010627958:mpeg21:a2587"
+      },
+      {
+        "t": "bron",
+        "text": "Stichtse Courant, 29 December 1992 — Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "viewer.razu.nl/details/https%3A%2F%2Fdata.razu.nl%2Fid%2Fobject%2Fnl-wbdrazu-k50907905-689-34803%25232"
+      },
+      {
+        "t": "h3",
+        "text": "Registers and maps"
+      },
+      {
+        "t": "bron",
+        "text": "Basisregistratie Adressen en Gebouwen (BAG), Kadaster via PDOK",
+        "url": "bagviewer.kadaster.nl"
+      },
+      {
+        "t": "bron",
+        "text": "Kadaster Topotijdreis, historical map sheets",
+        "url": "topotijdreis.nl"
+      },
+      {
+        "t": "bron",
+        "text": "BAG and cadastral map, Kadaster via PDOK",
+        "url": "pdok.nl"
+      },
+      {
+        "t": "bron",
+        "text": "BGT and TOP10NL, today's maps, Kadaster via PDOK",
+        "url": "pdok.nl"
+      },
+      {
+        "t": "bron",
+        "text": "KNMI, daily values from the nearest station",
+        "url": "knmi.nl"
+      },
+      {
+        "t": "bron",
+        "text": "„Kadaster 1832, owners' register Driebergen, section B, plot 205 (HisGIS)”",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "Kadaster, „Resultaat van onderzoek: overzicht van eigenaren, perceel Driebergen-Rijsenburg B 4712” (result of research: overview of owners), 1905–1957 (deeds 494/26, 1021/41, 1085/12 and 1187/62), 2026",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "Kadaster, Hypotheken 4, deed of division of 18 March 2004 (volume 13112, number 174), referring to the deed of purchase of 28 February 1978 (volume 3548, number 91)",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "Kadaster, Hypotheken 4, certificate of inheritance of 25 September 2018 (volume 74040, number 177)",
+        "url": ""
+      },
+      {
+        "t": "h3",
+        "text": "Studies, archives and websites"
+      },
+      {
+        "t": "bron",
+        "text": "BRO Geomorphological map, „BRO Geomorphological map, via PDOK: complex of belt cover-sand ridges at the address point”",
+        "url": "service.pdok.nl/tno/bro-geomorfologische-kaart/wms/v2_0?service=WMS&version=1.3.0&request=GetFeatureInfo&layers=geomorph"
+      },
+      {
+        "t": "bron",
+        "text": "De Heraut via Digibron, „Advertisement Chr. Rustoord Vredestein at Driebergen, W. Sluijter, director”",
+        "url": "geheugenvandevu.digibron.nl/viewer/collectie/VU/offset/8/id/tag:Heraut,19200321:newsml_0d9b0d75a87b6c20ed7e4b0b5b1f222c"
+      },
+      {
+        "t": "bron",
+        "text": "The current residents, „Comments on the proof of this book”",
+        "url": "leesproef november 2026"
+      },
+      {
+        "t": "bron",
+        "text": "The current residents, „Comments by the current residents on the second proof of this book, November 2026”",
+        "url": "leeskamer:opmerkingen-huidige-bewoners:2026-11-05"
+      },
+      {
+        "t": "bron",
+        "text": "Gelders Archief via Open Archieven, „Birth certificate Baltus Koker, Lochem, 5 December 1869, son of Jan Koker (municipal secretary) and Margaretha Geertruida van Setten”",
+        "url": "openarchieven.nl/gld:CB655E46-5552-41B8-83A5-ED027C1B0DC7"
+      },
+      {
+        "t": "bron",
+        "text": "Municipality of Utrechtse Heuvelrug via Ruimtelijkeplannen.nl, „Zoning plan Driebergen Centrum (2017), designation Residential - S1”",
+        "url": "ruimtelijkeplannen.nl/viewer/view?planidn=NL.IMRO.1581.DBGcentrum-VA01"
+      },
+      {
+        "t": "bron",
+        "text": "Het Utrechts Archief via Open Archieven, „Death certificate Gerritje Spruijt, Driebergen, 3 December 1914”",
+        "url": "openarchieven.nl/hua:19363462-EB6A-4303-B8DD-9A3BBCCDE1DB"
+      },
+      {
+        "t": "bron",
+        "text": "Het Utrechts Archief via Open Archieven, „Birth certificate Driebergen, 5 September 1912, parents Willem Sluijter and Gerritje Spruijt”",
+        "url": "openarchieven.nl/hua:F79DE649-FBEC-CEE3-E043-4701000AEA30"
+      },
+      {
+        "t": "bron",
+        "text": "Het Utrechts Archief via Open Archieven, „Death certificate Jan Koker, Driebergen, 22 September 1901, aged 68, son of Baltus Koker and Hillegonda Bakker”",
+        "url": "openarchieven.nl/hua:DA5C45CC-58EA-4E8A-AFC3-5920500E9987"
+      },
+      {
+        "t": "bron",
+        "text": "Het Utrechts Archief via Open Archieven, „Death certificate Gerrit Fukkink, Driebergen, 20 April 1834, aged 83, partner Elizabeth van Lutzenburg”",
+        "url": "openarchieven.nl/hua:19120FD1-684B-4846-AD18-D0F0CD92958C"
+      },
+      {
+        "t": "bron",
+        "text": "Het Utrechts Archief via Open Archieven, „Death certificate Elizabeth van Lutzenburg, widow of Gerrit Fukkink, Driebergen, 6 December 1843”",
+        "url": "openarchieven.nl/hua:ADF919CF-11E3-4A25-9BB9-0DB9F40C87B8"
+      },
+      {
+        "t": "bron",
+        "text": "Het Utrechts Archief via Open Archieven, „Marriage certificate Driebergen, 6 May 1820: Elisabeth Fukkink, aged 17, daughter of Gerrit Fukkink and Elisabeth van Lutzenburgh”",
+        "url": "openarchieven.nl/hua:08BCF34A-0BAF-4D3C-BDCF-16B28601F03B"
+      },
+      {
+        "t": "bron",
+        "text": "Heuvelrugtopografie.nl, „Lindelaan (Driebergen), taken from ‘Heg en Steg’ by Dick Steenwijk (Stichting Kleine Geschiedenis van de Heuvelrug, 2000)”",
+        "url": "heuvelrugtopografie.nl/lindelaan"
+      },
+      {
+        "t": "bron",
+        "text": "House of Cards, „Postcard ‘Driebergen Rustoord Vredestein 1930’ (HC18804): the villa with the arcade”",
+        "url": "house-of-cards.nl/product/driebergen-rustoord-vredestein-1930-hc18804/"
+      },
+      {
+        "t": "bron",
+        "text": "Jan M.R. Heemstra, article in the Historie column about the insurance office at Hoofdstraat 147, May 2017",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "Kadaster, „BAG, life cycle of the building: first registration document DR.002035 of 31 December 1967”",
+        "url": "api.bag.kadaster.nl/lvbag/viewerbevragingen/v2/panden/1581100000032641/lvc"
+      },
+      {
+        "t": "bron",
+        "text": "Kadaster via PDOK, „BAG address identity Hoofdstraat 147 with linked plot Driebergen-Rijsenburg B 4712”",
+        "url": "api.pdok.nl/bzk/locatieserver/search/v3_1/free"
+      },
+      {
+        "t": "bron",
+        "text": "Regionaal Archief Zuid-Utrecht, „Building permits Driebergen-Rijsenburg, file 2035, Hoofdstraat 147, 1967-1980”",
+        "url": "proxy.archieven.nl/0/A2DCEE94241C4119A64B4535B60D9387"
+      },
+      {
+        "t": "bron",
+        "text": "Regionaal Archief Zuid-Utrecht, Kraal's guesthouse guide, two editions, undated",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "Renk Knol via Flickr, „Postcard ‘Pension Villa Vredestein, Driebergen’, 1928, Ed Tiele collection, posted by Renk Knol as Hoofdstraat 147”",
+        "url": "flickr.com/photos/heuvelrug/3323068793"
+      },
+      {
+        "t": "bron",
+        "text": "Rijksdienst voor het Cultureel Erfgoed, „Protected Areas Cultural History, RCE via PDOK: protected village view Rijsenburg at 709 m”",
+        "url": "api.pdok.nl/rce/beschermde-gebieden-cultuurhistorie/ogc/v1/collections/rce_inspire_polygons/items?f=json&bbox=146520.299"
+      },
+      {
+        "t": "bron",
+        "text": "Website of the current residents, „Tijdlijn, Villa Vredestein” (timeline)",
+        "url": "villavredestein.com/tijdlijn"
+      },
+      {
+        "t": "bron",
+        "text": "Website of the current residents, „Villa Vredestein, Driebergen-Rijsenburg”",
+        "url": "villavredestein.com/"
+      },
+      {
+        "t": "bron",
+        "text": "Wikipedia, „Lijst van burgemeesters van Krimpen aan den IJssel” (list of mayors)",
+        "url": "nl.wikipedia.org/wiki/Lijst_van_burgemeesters_van_Krimpen_aan_den_IJssel"
+      },
+      {
+        "t": "bron",
+        "text": "Wikipedia, „Baltus Koker (1869-1929)”",
+        "url": "nl.wikipedia.org/wiki/Baltus_Koker_(1869-1929)"
+      },
+      {
+        "t": "bron",
+        "text": "Wikipedia, „Schaapskooi Heidestein (national monument 509780), designed by the Fukkink brothers”",
+        "url": "nl.wikipedia.org/wiki/Schaapskooi_Heidestein"
+      },
+      {
+        "t": "h3",
+        "text": "Supplied for this book"
+      },
+      {
+        "t": "bron",
+        "text": "Personal recollections, addition to the reading version",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "Supplied photo",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "Valuation report Hoofdstraat 147, 23 July 2020",
+        "url": ""
+      },
+      {
+        "t": "bron",
+        "text": "Personal recollections",
+        "url": ""
+      },
+      {
+        "t": "h3",
+        "text": "Images"
+      },
+      {
+        "t": "bron",
+        "text": "Het Utrechts Archief, via Europeana (public domain)",
+        "url": "Bladzijde 12"
+      },
+      {
+        "t": "bron",
+        "text": "Newspaper clippings, via Delpher, Royal Library",
+        "url": "Bladzijde 14, 20, 23, 26, 27, 36 en 59"
+      },
+      {
+        "t": "bron",
+        "text": "Sanders, E., photographer, Het Utrechts Archief, via Europeana (public domain)",
+        "url": "Bladzijde 16"
+      },
+      {
+        "t": "bron",
+        "text": "Newspaper clippings, via Regionaal Archief Zuid-Utrecht (RAZU)",
+        "url": "Bladzijde 21, 32, 34, 40 en 42"
+      }
+    ]
+  }
+]

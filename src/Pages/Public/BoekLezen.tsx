@@ -1,3 +1,4 @@
+import { useEffect, useState } from "react";
 import { Helmet } from "react-helmet-async";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
@@ -6,7 +7,10 @@ import chaptersData from "../../Data/boekTekst.json";
 import "./BoekLezen.css";
 import Breadcrumbs from "../../Components/Seo/Breadcrumbs";
 
-// De boektekst (Nederlands) staat in src/Data/boekTekst.json; de pagina zelf is vertaald.
+// De boektekst staat in src/Data/boekTekst.json (Nederlands, origineel) en
+// src/Data/boekTekst.en.json (Engelse vertaling, zelfde structuur). Alle andere
+// talen dan Nederlands krijgen de Engelse vertaling; die wordt pas geladen als
+// hij nodig is, zodat de Nederlandse pagina niet zwaarder wordt.
 type Block =
     | { t: "p" | "bronnen"; text: string }
     | { t: "h2" | "h3"; text: string }
@@ -15,8 +19,9 @@ type Block =
     | { t: "fact"; getal: string; label: string; sub?: string }
     | { t: "img"; src: string; w: number; h: number; alt: string; cap: string; soort?: string; jaar?: string };
 type Chapter = { id: string; kicker: string; titel: string; groep: string; blocks: Block[] };
-const CHAPTERS = chaptersData as Chapter[];
-const GROEPEN = ["Vooraf", "De geschiedenis", "Naslag"];
+const CHAPTERS_NL = chaptersData as Chapter[];
+const GROEPEN_NL = ["Vooraf", "De geschiedenis", "Naslag"];
+const GROEPEN_EN = ["Preface", "The history", "Reference"];
 
 function renderBlocks(blocks: Block[]) {
     const out: React.ReactNode[] = [];
@@ -85,6 +90,16 @@ const BoekLezen = () => {
     const tc = useContent();
     const { i18n } = useTranslation();
     const langCode = i18n.language?.split("-")[0] || "nl";
+    const engels = langCode !== "nl";
+    const [enChapters, setEnChapters] = useState<Chapter[] | null>(null);
+    useEffect(() => {
+        if (engels && !enChapters) {
+            import("../../Data/boekTekst.en.json").then((m) => setEnChapters(m.default as Chapter[]));
+        }
+    }, [engels, enChapters]);
+    const toonEngels = engels && enChapters !== null;
+    const CHAPTERS = toonEngels ? enChapters : CHAPTERS_NL;
+    const GROEPEN = toonEngels ? GROEPEN_EN : GROEPEN_NL;
     const titel = tc("Lees het boek Hoofdstraat 147 | Villa Vredestein");
     const omschrijving = tc("Lees het hele boek Hoofdstraat 147 online: negen hoofdstukken over Villa Vredestein, met tijdlijn, kaarten en bronnen.");
 
@@ -113,14 +128,16 @@ const BoekLezen = () => {
                 <p className="bl-eyebrow">{tc("Het boek")}</p>
                 <h1>Hoofdstraat 147</h1>
                 <p className="bl-sub">{tc("Het verhaal van één adres in Driebergen-Rijsenburg.")}</p>
-                <p className="bl-note">{tc("Het boek is in het Nederlands geschreven en wordt hier in zijn geheel getoond.")}</p>
+                <p className="bl-note">{engels
+                    ? tc("Het boek is in het Nederlands geschreven; hieronder lees je de volledige Engelse vertaling.")
+                    : tc("Het boek is in het Nederlands geschreven en wordt hier in zijn geheel getoond.")}</p>
             </header>
 
             <nav className="bl-toc" aria-label={tc("Inhoud")} id="inhoud">
                 <h2>{tc("Inhoud")}</h2>
                 {GROEPEN.map((g) => (
                     <div key={g} className="bl-toc-groep">
-                        <h3>{tc(g)}</h3>
+                        <h3>{g}</h3>
                         <ol>
                             {CHAPTERS.filter((c) => c.groep === g).map((c) => (
                                 <li key={c.id}>
@@ -132,7 +149,7 @@ const BoekLezen = () => {
                 ))}
             </nav>
 
-            <article className="bl-text" lang="nl" data-no-reveal>
+            <article className="bl-text" lang={toonEngels ? "en" : "nl"} data-no-reveal>
                 {CHAPTERS.map((c, i) => (
                     <section key={c.id} id={c.id} className="bl-chapter" aria-labelledby={`${c.id}-kop`}>
                         <p className="bl-kicker">{c.kicker ? `${c.kicker} · ` : ""}{c.groep}</p>
