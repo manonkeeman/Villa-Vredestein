@@ -1,17 +1,23 @@
 import IntWoonkamer        from "../Assets/Images/int-woonkamer.jpg";
-import RestGietvloer       from "../Assets/Images/rest-gietvloer.jpg";
-import LifeKokenNieuw      from "../Assets/Images/life-koken-nieuwe-keuken.jpg";
-import LifeKokenVredestein from "../Assets/Images/life-koken-vredestein.jpg";
 import LifeBuitenEten      from "../Assets/Images/life-buiten-eten.jpg";
 import LifeAvondsfeer      from "../Assets/Images/life-avondsfeer.jpg";
 import TuinTerras          from "../Assets/Images/tuin-terras.jpg";
 import ExtHoogte           from "../Assets/Images/ext-hoogte.jpg";
-import ExtVillaBloei       from "../Assets/Images/ext-villa-bloei.jpg";
 import ExtVredesteinBord   from "../Assets/Images/ext-vredestein-bord.jpg";
 import FotoSchuurdeur      from "../Assets/Images/fotoproductie-schuurdeur.jpg";
 import FotoOprijlaan       from "../Assets/Images/fotoproductie-oprijlaan.jpg";
 import PlattegrondKamers   from "../Assets/Images/plattegrond-tweede-verd-kamers.jpg";
 import FotoBackstage1      from "../Assets/Images/fotoproductie-backstage-1.jpg";
+import VillaVredestein2024 from "../Assets/Images/VillaVredestein2024.jpg";
+import IntWijnkamer        from "../Assets/Images/int-wijnkamer.jpg";
+import ExtVillaNacht       from "../Assets/Images/ext-villa-night-2.jpg";
+import IntKroonluchter     from "../Assets/Images/int-kroonluchter.jpg";
+import VredesteinByNight   from "../Assets/Images/VredesteineByNight.jpg";
+import ExtTuinfeest        from "../Assets/Images/ext-tuinfeest.jpg";
+import PannenkoekenAvond   from "../Assets/Images/PannenkoekenAvondVillaVredestein.jpg";
+import LifePannenkoekenGroep from "../Assets/Images/life-pannenkoeken-groep.jpg";
+import LifeRommertBram     from "../Assets/Images/life-rommert-bram.jpg";
+import LifeTerrasfeest     from "../Assets/Images/life-terrasfeest.jpg";
 import ExtLuchtballon      from "../Assets/Images/ext-luchtballon.jpg";
 
 // fit: "contain" toont de hele afbeelding (bv. een plattegrond) i.p.v. bij te snijden.
@@ -69,9 +75,12 @@ export const OPTIES: VerblijfOptie[] = [
         kenmerken: ["7 slaapkamers", "Volledige woonkamer", "3 keukens (2 in aanbouw)", "3 badkamers (1 in aanbouw)", "Grote tuin & terras", "Oprit met parkeerplaats"],
         afbeeldingen: [
             { src: IntWoonkamer, alt: "Woonkamer van Villa Vredestein met erker" },
-            { src: RestGietvloer, alt: "Eetruimte met gietvloer en houtkachel" },
-            { src: LifeKokenNieuw, alt: "Samen koken in de keuken van Villa Vredestein" },
-            { src: ExtVillaBloei, alt: "Villa Vredestein met de tuin in bloei" },
+            { src: VillaVredestein2024, alt: "De voorgevel van Villa Vredestein met de naam in de gevelboog", pos: "center 35%" },
+            { src: IntWijnkamer, alt: "De wijnkamer met kroonluchter en gordijnen" },
+            { src: ExtVillaNacht, alt: "Villa Vredestein op een avond, met licht achter de ramen", pos: "center 55%" },
+            { src: IntKroonluchter, alt: "Kristallen kroonluchter in Villa Vredestein" },
+            { src: VredesteinByNight, alt: "De villa bij nacht, met de hortensia's in de voortuin" },
+            { src: TuinTerras, alt: "Tuin en terras van Villa Vredestein" },
         ],
     },
     {
@@ -90,10 +99,13 @@ export const OPTIES: VerblijfOptie[] = [
         kenmerken: ["Flexibele duur", "Gemeubileerd", "Inclusief internet", "Digitaal rooster & huisregels via app", "Gedeelde badkamer, keuken en zitruimte", "Parkeerplaats"],
         featured: true,
         afbeeldingen: [
-            { src: TuinTerras, alt: "Tuin en terras van Villa Vredestein" },
+            { src: ExtTuinfeest, alt: "Tuinfeest op het erf van Villa Vredestein" },
             { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de logeerkamer Japan, de studentenkamers Argentinië en Thailand, keuken en zitkamer, badkamer en berging", fit: "contain" },
+            { src: PannenkoekenAvond, alt: "Pannenkoekenavond met de studenten" },
+            { src: LifePannenkoekenGroep, alt: "Samen aan de lange tafel op het erf" },
+            { src: LifeRommertBram, alt: "Samen eten in de serre" },
             { src: LifeBuitenEten, alt: "Samen buiten eten op het terras" },
-            { src: LifeKokenVredestein, alt: "Gedeelde keuken in Villa Vredestein" },
+            { src: LifeTerrasfeest, alt: "Feest op het terras met vlaggetjes", pos: "center 30%" },
         ],
     },
     {
@@ -120,9 +132,9 @@ export const OPTIES: VerblijfOptie[] = [
         ],
         afbeeldingen: [
             { src: FotoSchuurdeur, alt: "Fotoshoot bij de rustieke schuurdeur van Villa Vredestein", pos: "center 15%" },
-            { src: FotoOprijlaan, alt: "Fotoshoot op de oprijlaan van Villa Vredestein" },
-            { src: FotoBackstage1, alt: "Achter de schermen bij een professionele fotoshoot in Villa Vredestein" },
-            { src: ExtVredesteinBord, alt: "De historische gevel met het Vredestein-opschrift" },
+            { src: FotoOprijlaan, alt: "Fotoshoot op de oprijlaan van Villa Vredestein", pos: "center 20%" },
+            { src: FotoBackstage1, alt: "Achter de schermen bij een professionele fotoshoot in Villa Vredestein", pos: "center 15%" },
+            { src: ExtVredesteinBord, alt: "De historische gevel met het Vredestein-opschrift", pos: "center 20%" },
         ],
     },
 ];
