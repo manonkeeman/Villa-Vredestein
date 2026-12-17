@@ -45,7 +45,7 @@ export const OPTIES: VerblijfOptie[] = [
         kenmerken: ["Vanaf één nacht", "Eigen kamer", "Gedeelde badkamer & keuken", "Gedeelde zitruimte", "Tuin & terras", "Parkeerplaats"],
         afbeeldingen: [
             { src: ExtHoogte, alt: "Villa Vredestein aan de Hoofdstraat, met de kamers op de bovenste verdieping" },
-            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de zit-slaapkamers, badkamer en gang", cap: "Indeling uit 2020. Inmiddels zijn hier drie studentenkamers met een gedeelde keuken, badkamer en zitruimte." },
+            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de logeerkamer Japan, de studentenkamers Argentinië en Thailand, keuken en zitkamer, badkamer en berging", cap: "De tweede verdieping nu: logeerkamer Japan, twee studentenkamers (Argentinië en Thailand), een gedeelde keuken met zitkamer en eettafel, een badkamer en een berging." },
             { src: IntKroonluchterAvond, alt: "Het erker raam van Villa Vredestein op een warme avond" },
             { src: LifeAvondsfeer, alt: "Het erf van Villa Vredestein in de avond" },
         ],
@@ -87,7 +87,7 @@ export const OPTIES: VerblijfOptie[] = [
         featured: true,
         afbeeldingen: [
             { src: TuinTerras, alt: "Tuin en terras van Villa Vredestein" },
-            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de zit-slaapkamers, badkamer en gang", cap: "Indeling uit 2020. Inmiddels zijn hier drie studentenkamers met een gedeelde keuken, badkamer en zitruimte." },
+            { src: PlattegrondKamers, alt: "Plattegrond van de tweede verdieping met de logeerkamer Japan, de studentenkamers Argentinië en Thailand, keuken en zitkamer, badkamer en berging", cap: "De tweede verdieping nu: logeerkamer Japan, twee studentenkamers (Argentinië en Thailand), een gedeelde keuken met zitkamer en eettafel, een badkamer en een berging." },
             { src: LifeBuitenEten, alt: "Samen buiten eten op het terras" },
             { src: LifeKokenVredestein, alt: "Gedeelde keuken in Villa Vredestein" },
         ],

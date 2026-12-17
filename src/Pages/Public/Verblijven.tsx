@@ -141,6 +141,10 @@ const Verblijven = () => {
                     { num: "1905", label: "Gebouwd" },
                     { num: "292 m²", label: "Woonoppervlak" },
                     { num: "7", label: "Slaapkamers" },
+                    { num: "3", label: "Badkamers" },
+                    { num: "2", label: "Keukens" },
+                    { num: "1", label: "Sportkamer" },
+                    { num: "1", label: "Sauna" },
                     { num: "680 m²", label: "Perceel" },
                     { num: "3", label: "Verdiepingen" },
                 ].map((s) => (
@@ -150,6 +154,29 @@ const Verblijven = () => {
                     </div>
                 ))}
             </div>
+
+            {/* Altijd inbegrepen */}
+            <section className="verb-inbegrepen-section reveal-section" ref={addRef}>
+                <div className="verb-inner">
+                    <h3 className="verb-inbegrepen-titel">{tc("Altijd inbegrepen")}</h3>
+                    <div className="verb-chips">
+                        {[
+                            { icon: "📶", label: "Snel internet" },
+                            { icon: "🚗", label: "Parkeerplaats" },
+                            { icon: "🌳", label: "Tuin & terras" },
+                            { icon: "🌿", label: "Moestuin" },
+                            { icon: "🏛️", label: "Historisch pand (1905)" },
+                            { icon: "🔑", label: "Eigen sleutel" },
+                            { icon: "🤝", label: "Persoonlijk contact" },
+                        ].map((c) => (
+                            <div key={c.label} className="verb-chip">
+                                <span aria-hidden="true">{tc(c.icon)}</span>
+                                {tc(c.label)}
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
 
             {/* Opties */}
             <section id="verblijf-opties" className="verb-opties reveal-section" ref={addRef}>
@@ -184,28 +211,6 @@ const Verblijven = () => {
                 </div>
             </section>
 
-            {/* Altijd inbegrepen */}
-            <section className="verb-inbegrepen-section reveal-section" ref={addRef}>
-                <div className="verb-inner">
-                    <h3 className="verb-inbegrepen-titel">{tc("Altijd inbegrepen")}</h3>
-                    <div className="verb-chips">
-                        {[
-                            { icon: "📶", label: "Snel internet" },
-                            { icon: "🚗", label: "Parkeerplaats" },
-                            { icon: "🌳", label: "Tuin & terras" },
-                            { icon: "🌿", label: "Moestuin" },
-                            { icon: "🏛️", label: "Historisch pand (1905)" },
-                            { icon: "🔑", label: "Eigen sleutel" },
-                            { icon: "🤝", label: "Persoonlijk contact" },
-                        ].map((c) => (
-                            <div key={c.label} className="verb-chip">
-                                <span aria-hidden="true">{tc(c.icon)}</span>
-                                {tc(c.label)}
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </section>
 
             <GoogleReviews />
 
