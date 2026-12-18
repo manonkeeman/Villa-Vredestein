@@ -119,7 +119,7 @@ const VerblijfDetail = () => {
                                 <figure key={img.src} className="vd-galerij-fig">
                                     <button
                                         type="button"
-                                        className={`vd-galerij-item${img.fit === "contain" ? " vd-galerij-contain" : ""}`}
+                                        className={`vd-galerij-item${img.fit === "contain" ? " vd-galerij-contain" : img.fit === "hele" ? " vd-galerij-hele" : ""}`}
                                         onClick={() => setGroot(i)}
                                         aria-label={`${tc("Vergroot foto")}: ${tc(img.alt)}`}
                                     >

@@ -18,10 +18,13 @@ import PannenkoekenAvond   from "../Assets/Images/PannenkoekenAvondVillaVredeste
 import LifePannenkoekenGroep from "../Assets/Images/life-pannenkoeken-groep.jpg";
 import LifeRommertBram     from "../Assets/Images/life-rommert-bram.jpg";
 import LifeTerrasfeest     from "../Assets/Images/life-terrasfeest.jpg";
+import FotoRadarCover     from "../Assets/Images/fotoproductie-radar-cover.jpg";
+import FotoSchuurdeur2    from "../Assets/Images/fotoproductie-schuurdeur-2.jpg";
+import FotoBackstage2     from "../Assets/Images/fotoproductie-backstage-2.jpg";
 import ExtLuchtballon      from "../Assets/Images/ext-luchtballon.jpg";
 
-// fit: "contain" toont de hele afbeelding (bv. een plattegrond) i.p.v. bij te snijden.
-export type VerblijfAfbeelding = { src: string; alt: string; pos?: string; cap?: string; fit?: "contain" };
+// fit: "contain" toont de hele afbeelding op wit (plattegrond); "hele" toont hem helemaal op donker (bv. een tijdschriftcover).
+export type VerblijfAfbeelding = { src: string; alt: string; pos?: string; cap?: string; fit?: "contain" | "hele" };
 
 export type VerblijfOptie = {
     id: string;
@@ -132,8 +135,11 @@ export const OPTIES: VerblijfOptie[] = [
         ],
         afbeeldingen: [
             { src: FotoSchuurdeur, alt: "Fotoshoot bij de rustieke schuurdeur van Villa Vredestein", pos: "center 15%" },
+            { src: FotoRadarCover, alt: "Cover van het tijdschrift Radar+ Gezond (2023), met een foto van onze fotoshoot bij de schuurdeur van Villa Vredestein", fit: "hele" },
             { src: FotoOprijlaan, alt: "Fotoshoot op de oprijlaan van Villa Vredestein", pos: "center 20%" },
             { src: FotoBackstage1, alt: "Achter de schermen bij een professionele fotoshoot in Villa Vredestein", pos: "center 15%" },
+            { src: FotoSchuurdeur2, alt: "Fotoshoot bij de schuurdeur van Villa Vredestein", pos: "center 25%" },
+            { src: FotoBackstage2, alt: "Fotograaf aan het werk tijdens een shoot in Villa Vredestein", pos: "center 15%" },
             { src: ExtVredesteinBord, alt: "De historische gevel met het Vredestein-opschrift", pos: "center 20%" },
         ],
     },
