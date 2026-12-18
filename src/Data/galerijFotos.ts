@@ -35,8 +35,10 @@ import ImgBouwreg2            from "../Assets/Images/archief-bouwregister-2.jpg"
 // Plattegronden
 import ImgPlattBG   from "../Assets/Images/plattegrond-begane-grond.jpg";
 import ImgPlattE1   from "../Assets/Images/plattegrond-eerste-verd.jpg";
-import ImgPlattE1b  from "../Assets/Images/plattegrond-eerste-verd-optie.jpg";
 import ImgPlattE2   from "../Assets/Images/plattegrond-tweede-verd.jpg";
+import ImgPlattBGNieuw from "../Assets/Images/plattegrond-begane-grond-nieuw.png";
+import ImgPlattE1Nieuw from "../Assets/Images/plattegrond-eerste-verdieping-nieuw.png";
+import ImgPlattE2Nieuw from "../Assets/Images/plattegrond-tweede-verdieping-nieuw.png";
 
 // Restauratie
 import ImgWijnkamer         from "../Assets/Images/int-wijnkamer.jpg";
@@ -60,7 +62,7 @@ export type GalerijCategorie = {
 export const CATEGORIEEN: GalerijCategorie[] = [
     { slug: "ansichtkaarten", label: "Ansichtkaarten", cover: ImgAnsichtVredesteinP, intro: "Ansichtkaarten van de villa en Driebergen uit het begin van de twintigste eeuw." },
     { slug: "geschiedenis",   label: "Geschiedenis",   cover: ImgVilla1910, intro: "Foto's, archiefstukken en kadasterdocumenten die het verhaal van het pand door de decennia heen vertellen." },
-    { slug: "plattegrond",    label: "Plattegrond",    cover: ImgPlattBG, intro: "De indeling van de villa per verdieping, zoals die was bij aankoop in 2020." },
+    { slug: "plattegrond",    label: "Plattegrond",    cover: ImgPlattBG, intro: "De indeling van de villa per verdieping: zoals die was bij aankoop in 2020, en de nieuwe indeling." },
     { slug: "de-verbouwing",  label: "De Verbouwing",  cover: ImgGlasLood2, intro: "Van sloop tot restauratie: de transformatie van Villa Vredestein, stap voor stap." },
 ];
 
@@ -133,12 +135,16 @@ export const FOTOS: GalerijFoto[] = [
     // ── Plattegrond ────────────────────────────────────────────────────────
     { src: ImgPlattBG,  cat: "Plattegrond", caption: "Begane grond",               sub: "Zo zag het eruitzag toen we kochten, 2020",
       verhaal: "De begane grond van Villa Vredestein in 2020: woonkamer, keuken, hal en twee slaapkamers. Inmiddels is er flink geschoven. De openslaande deuren aan de achterkant zijn weer in ere hersteld. De keuken wordt onze slaapkamer, de slaapkamer een badkamer, de badkamer een technische ruimte voor waterpomp en cv. De twee slaapkamers zijn bij de woonkamer getrokken, die nu L-vormig is, en het achterste gedeelte is een open keuken met een eiland geworden." },
+    { src: ImgPlattBGNieuw, cat: "Plattegrond", caption: "Begane grond, nieuwe indeling", sub: "Zo wordt het: open keuken, woonkamer en onze slaapkamer",
+      verhaal: "De nieuwe indeling van de begane grond. De oude keuken wordt onze slaapkamer met een sauna in de hoek, de slaapkamer ernaast een badkamer met bad en de oude badkamer een technische ruimte voor warmtepomp, cv, wasmachine en droger. De slaapkamer aan de achterkant wordt een open keuken met eiland en openslaande deuren naar de tuin. Zitkamer, woonkamer en eetgedeelte worden met schuifdeuren één grote, open ruimte." },
     { src: ImgPlattE1,  cat: "Plattegrond", caption: "Eerste verdieping",          sub: "De middenverdieping, anno 2020",
       verhaal: "Zo zag de plattegrond eruit in 2020. De eerste verdieping telt vier zit-slaapkamers, een eetkamer, een gang en balkon aan de voorkant. Dit is de middenverdieping waar nu onze kinderen verblijven. De berging en eetkamer zijn de laatste plekken van Vredestein die nog geïsoleerd moeten worden. De berging wordt een sportkamer met een kitchenette, en de eetkamer een luxe badkamer met bad." },
-    { src: ImgPlattE1b, cat: "Plattegrond", caption: "Eerste verdieping, optie B", sub: "Zo kochten we het huis, met extra badkamer",
-      verhaal: "Zo kochten we het huis in 2020, met een extra badkamer. Die studentenbadkamer bevatte 3.000 kg aan gewapend beton en was volledig beschimmeld. We hebben hem er als eerste uitgesloopt." },
+    { src: ImgPlattE1Nieuw, cat: "Plattegrond", caption: "Eerste verdieping, nieuwe indeling", sub: "Zo wordt het: badkamer met bad en een sportruimte",
+      verhaal: "De nieuwe indeling van de middenverdieping. De eetkamer wordt een badkamer met bad. Douche, wc en berging worden samen één open sportruimte met kitchenette. De zit-slaapkamers heten Italië, Frankrijk en Oekraïne; uit Frankrijk is de wenteltrap verwijderd, zodat het een volle rechthoek wordt. Achter de middelste trap komt een berging." },
     { src: ImgPlattE2,  cat: "Plattegrond", caption: "Tweede verdieping",           sub: "De bovenste verdieping, anno 2020",
       verhaal: "De bovenste verdieping anno 2020: vier zit-slaapkamers, een gang, badkamer en berging. Dit is de verdieping waar de studenten wonen, elk met een eigen kamer. Van de zit-slaapkamer-hal hebben wij een gedeelde keuken en woonkamer gemaakt. De wc en berging zijn een gedeelde badkamer met toilet geworden. Op termijn willen we graag een eigen opgang naar deze verdieping creëren. Het balkon wordt nu gebruikt als nooduitgang." },
+    { src: ImgPlattE2Nieuw, cat: "Plattegrond", caption: "Tweede verdieping, nieuwe indeling", sub: "Zo is het nu: logeerkamer, twee studentenkamers en een gedeelde keuken",
+      verhaal: "De nieuwe indeling van de bovenste verdieping. Keuken en zitkamer zijn één ruimte geworden, open naar de gang. De oude wc en berging zijn samen een badkamer met wc. De trap rechts aan de gang is weggehaald; op die plek zit nu een berging. Er zijn drie kamers: logeerkamer Japan en de studentenkamers Argentinië en Thailand, elk voor één persoon." },
 
     // ── Restauratie ────────────────────────────────────────────────────────
     { src: ImgWijnkamer,         cat: "De Verbouwing", caption: "Vóór de restauratie",         sub: "De woonkamer zoals die er uitzag vóór de werkzaamheden",
