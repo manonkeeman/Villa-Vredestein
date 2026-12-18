@@ -62,7 +62,7 @@ export type GalerijCategorie = {
 export const CATEGORIEEN: GalerijCategorie[] = [
     { slug: "ansichtkaarten", label: "Ansichtkaarten", cover: ImgAnsichtVredesteinP, intro: "Ansichtkaarten van de villa en Driebergen uit het begin van de twintigste eeuw." },
     { slug: "geschiedenis",   label: "Geschiedenis",   cover: ImgVilla1910, intro: "Foto's, archiefstukken en kadasterdocumenten die het verhaal van het pand door de decennia heen vertellen." },
-    { slug: "plattegrond",    label: "Plattegrond",    cover: ImgPlattBG, intro: "De indeling van de villa per verdieping: zoals die was bij aankoop in 2020, en de nieuwe indeling." },
+    { slug: "plattegrond",    label: "Plattegrond",    cover: ImgPlattBG, intro: "Per verdieping twee plattegronden: de indeling bij aankoop in 2020 én de vernieuwde indeling van nu." },
     { slug: "de-verbouwing",  label: "De Verbouwing",  cover: ImgGlasLood2, intro: "Van sloop tot restauratie: de transformatie van Villa Vredestein, stap voor stap." },
 ];
 
