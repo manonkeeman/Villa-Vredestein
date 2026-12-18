@@ -283,3 +283,8 @@
     .gvlb-caption { font-size: 0.9rem; }
     .gvlb-verhaal { font-size: 0.78rem; }
 }
+
+/* Weinig foto's (zoals de plattegronden): de kolommen niet uitrekken maar in het midden zetten */
+.gv-grid--klein { max-width: 1100px; columns: 3; }
+@media (max-width: 720px) { .gv-grid--klein { columns: 2; } }
+@media (max-width: 420px) { .gv-grid--klein { columns: 1; } }

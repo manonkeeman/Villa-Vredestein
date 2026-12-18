@@ -6,7 +6,6 @@ import ImgKrant1937 from "../Assets/Images/hist-krant-1937-rusthuis.jpg";
 import ImgKrant1941 from "../Assets/Images/hist-krant-1941-sloop-hoofdstraat.jpg";
 import ImgOverzichtBewoners from "../Assets/Images/hist-overzicht-bewoners.jpg";
 import ImgAnsicht1940 from "../Assets/Images/hist-ansichtkaart-pension-1940.jpg";
-import ImgAnsichtPension         from "../Assets/Images/hist-ansichtkaart-pension.jpg";
 import ImgAnsichtHfdstr          from "../Assets/Images/hist-ansichtkaart-hfdstr.jpg";
 import ImgAnsichtDorpsstraat     from "../Assets/Images/hist-ansicht-dorpsstraat.jpg";
 import ImgAnsichtHoofdweg        from "../Assets/Images/hist-ansicht-hoofdweg.jpeg";
@@ -79,8 +78,6 @@ export const FOTOS: GalerijFoto[] = [
       verhaal: "Onze oude Bruynzeel-keuken bewijst zich op de drukke dagen, wanneer iedereen hard aan het werk is en Manon voor veel monden tegelijk kookt. Sinds 1905 is dit altijd de keuken geweest, ooit nog op kolen. Binnenkort verandert die geschiedenis: deze ruimte wordt een slaapkamer.\n\nVoor nu kun je nog gewoon aanschuiven voor een lekkere maaltijd." },
 
     // ── Ansichtkaarten ────────────────────────────────────────────────────
-    { src: ImgAnsichtPension,      cat: "Ansichtkaarten", caption: "Pension Villa Vredestein",            sub: "Het pension zoals het begin 1900 werd geadverteerd",
-      verhaal: "Een ansichtkaart uit het begin van de twintigste eeuw, waarop Vredestein als pension werd aangeprezen. 'Rustig gelegen, christelijk pension', dat was de boodschap. Toeristen kwamen van ver voor de lucht van de Heuvelrug." },
     { src: ImgAnsicht1940, cat: "Ansichtkaarten", caption: "Pension Villa Vredestein, rond 1940", sub: "Ansichtkaart met gasten in de tuin voor de gevel",
       verhaal: "Ansichtkaart uit het boek, rond 1940: gasten in de tuin voor het huis en het bord Pension aan het hek." },
     { src: ImgAnsichtHfdstr,       cat: "Ansichtkaarten", caption: "Ansichtkaart Hoofdstraat",            sub: "Historische ansichtkaart van de Hoofdstraat in Driebergen",

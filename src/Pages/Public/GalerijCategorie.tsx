@@ -116,7 +116,7 @@ const GalerijCategorie = () => {
                 />
             )}
 
-            <div className="gv-grid" role="list">
+            <div className={`gv-grid${fotos.length <= 6 ? " gv-grid--klein" : ""}`} role="list">
                 {fotos.map((f, i) => (
                     <article
                         key={`${f.src}-${i}`}
