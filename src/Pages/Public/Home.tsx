@@ -1,12 +1,8 @@
-import { useEffect, useRef, useState } from "react";
+import { Suspense, lazy, useEffect, useRef, useState } from "react";
 import { useNavigate } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import { Helmet } from "../../Components/Seo/Head";
 import "./Home.css";
-
-import { MapContainer, TileLayer, Marker } from "react-leaflet";
-import "leaflet/dist/leaflet.css";
-import L from "leaflet";
 
 import CinematicHero from "../../Components/Experience/CinematicHero";
 import { GEVEL_SIZES, GEVEL_SRC, GEVEL_SRCSET } from "../../Components/Experience/heroImage";
@@ -15,14 +11,8 @@ import VerbouwingVid from "../../Assets/Videos/home-verbouwing.mp4";
 import ImgGlasLood2 from "../../Assets/Images/rest-glas-lood-2-900.webp";
 import { useContent } from "../../i18n/content";
 
-const VILLA_POS: [number, number] = [52.0431, 5.287];
-
-const villaCardIcon = L.divIcon({
-    className: "",
-    html: `<div style="background:#FCBC2D;border-radius:50%;width:22px;height:22px;border:3px solid rgba(255,255,255,0.75);box-shadow:0 2px 14px rgba(252,188,45,0.75);"></div>`,
-    iconSize: [22, 22],
-    iconAnchor: [11, 11],
-});
+// Kaartsoftware apart laden, zodat telefoons die niet meteen hoeven op te halen
+const VillaKaart = lazy(() => import("./VillaKaart"));
 
 // Telt het getal in een kenmerk (bijv. "680 m²") op zodra het in beeld komt.
 function CountUp({ text }: { text: string }) {
@@ -218,22 +208,7 @@ const Home = () => {
                         >
                             <div className="hl-img-wrap">
                                 {h.map ? (
-                                    <MapContainer
-                                        center={VILLA_POS}
-                                        zoom={13}
-                                        zoomControl={false}
-                                        dragging={false}
-                                        scrollWheelZoom={false}
-                                        doubleClickZoom={false}
-                                        touchZoom={false}
-                                        keyboard={false}
-                                        style={{ width: "100%", height: "100%" }}
-                                        attributionControl={false}
-                                        aria-label={tc("Kaart omgeving Villa Vredestein")}
-                                    >
-                                        <TileLayer url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png" />
-                                        <Marker position={VILLA_POS} icon={villaCardIcon} />
-                                    </MapContainer>
+                                    <Suspense fallback={null}><VillaKaart label={tc("Kaart omgeving Villa Vredestein")} /></Suspense>
                                 ) : (
                                     <img src={h.img} alt={tc(h.titel)} loading="lazy" style={h.imgPosition ? { objectPosition: h.imgPosition } : undefined} />
                                 )}

@@ -1,3 +1,4 @@
+import Logo from "../../Assets/Images/vv-logo-220.webp";
 import React, { useEffect, useRef, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import { NavLink } from "../Lang/LocalLink";
@@ -82,7 +83,7 @@ const Nav = () => {
             <div className="logo">
                 <NavLink to="/" className="logo-link" onClick={handleLogoClick}>
                     <img
-                        src="/VVLogo.png"
+                        src={Logo}
                         alt={tc("Villa Vredestein Logo")}
                         className={`logo-img ${logoClicked ? "clicked" : ""}`}
                         width="100"

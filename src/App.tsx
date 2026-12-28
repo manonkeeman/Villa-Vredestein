@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React, { Suspense, lazy, useEffect } from "react";
 import { BrowserRouter, Routes, Route, useLocation, useNavigate } from "react-router-dom";
 import i18n from "./i18n";
 import { OTHER_LANGS, getChosenLang, langFromPath, localizePath } from "./Helpers/lang";
@@ -16,15 +16,17 @@ import Tijdlijn from "./Pages/Public/Tijdlijn";
 import OverOns from "./Pages/Public/OverOns";
 import GalerijVilla from "./Pages/Public/GalerijVilla";
 import GalerijCategorie from "./Pages/Public/GalerijCategorie";
-import Omgeving from "./Pages/Public/Omgeving";
 import Verblijven from "./Pages/Public/Verblijven";
 import VerblijfDetail from "./Pages/Public/VerblijfDetail";
 import Plattegrond from "./Pages/Public/Plattegrond";
 import InDePers from "./Pages/Public/InDePers";
 import Boek from "./Pages/Public/Boek";
-import BoekLezen from "./Pages/Public/BoekLezen";
 import Privacy from "./Pages/Public/Privacy";
 import Faq from "./Pages/Public/Faq";
+
+// Zware pagina's (kaarten, volledige boektekst) pas ophalen als iemand ze opent
+const Omgeving = lazy(() => import("./Pages/Public/Omgeving"));
+const BoekLezen = lazy(() => import("./Pages/Public/BoekLezen"));
 
 function ScrollToTop() {
     const { pathname } = useLocation();
@@ -130,6 +132,7 @@ function App() {
             <Experience />
             <Nav />
 
+            <Suspense fallback={<main style={{ minHeight: "100vh" }} />}>
             <Routes>
                 {PREFIXEN.flatMap((prefix) =>
                     ROUTES.map((r) => (
@@ -143,6 +146,7 @@ function App() {
 
                 <Route path="*" element={<NotFound />} />
             </Routes>
+            </Suspense>
 
             <Footer />
             <CookieConsent />
