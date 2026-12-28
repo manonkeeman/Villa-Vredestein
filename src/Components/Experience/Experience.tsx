@@ -3,7 +3,7 @@ import { useLocation } from "react-router-dom";
 import "./Experience.css";
 
 // Beleving over de hele site (geïnspireerd op Aalto Digital Atelier):
-//  1. laadscherm met percentage (eenmaal per sessie, alleen op de homepage)
+//  1. laadscherm met percentage (eenmaal per sessie, alleen op de homepage, niet op telefoons)
 //  2. scrollvoortgang (balk + percentage) op elke pagina
 //  3. zachte reveal van koppen, tekst en blokken op elke pagina
 // Alles wordt pas na de eerste render door JS toegevoegd, zodat de geprerenderde
@@ -13,6 +13,11 @@ const KEY = "vv-preloader-seen";
 
 const reduceMotion = () =>
     typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// Op telefoons geen laadscherm: het hield de pagina ruim 2 seconden dicht en
+// drukte de mobiele snelheidsscore van Google.
+const isMobile = () =>
+    typeof window !== "undefined" && window.matchMedia("(max-width: 768px)").matches;
 
 function Preloader() {
     const { pathname } = useLocation();
@@ -26,7 +31,7 @@ function Preloader() {
         if (pathname !== "/") return;
         let seen = false;
         try { seen = sessionStorage.getItem(KEY) === "1"; } catch { /* privémodus */ }
-        if (seen || reduceMotion()) return;
+        if (seen || reduceMotion() || isMobile()) return;
 
         setState("show");
         document.documentElement.style.overflow = "hidden";

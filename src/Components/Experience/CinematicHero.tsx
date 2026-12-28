@@ -3,9 +3,9 @@ import { useNavigate } from "../Lang/LocalLink";
 import { useContent } from "../../i18n/content";
 import "./CinematicHero.css";
 
-import Gevel from "../../Assets/Images/ext-villa-voorkant.jpg";
-import Woonkamer from "../../Assets/Images/int-woonkamer.jpg";
-import WoonkamerMobiel from "../../Assets/Images/int-woonkamer-mobiel.jpg";
+import { GEVEL_SIZES, GEVEL_SRC, GEVEL_SRCSET } from "./heroImage";
+import Woonkamer from "../../Assets/Images/int-woonkamer.webp";
+import WoonkamerMobiel from "../../Assets/Images/int-woonkamer-mobiel.webp";
 
 // Scrollgestuurde opening: de scène blijft vastgepind terwijl je scrolt en de gevel van de villa
 // gaat open als een deur en onthult het interieur. --p (0 → 1) stuurt alles aan.
@@ -56,7 +56,7 @@ function CinematicHero() {
             style={{ "--p": 0, "--o": 0.012, "--a": 1, "--b": 0, "--img-int": `url(${Woonkamer})`, "--img-int-m": `url(${WoonkamerMobiel})` } as React.CSSProperties}
         >
             <div className="vv-cine-stage">
-                <img className="vv-cine-ext" src={Gevel} alt={tc("Villa Vredestein, historische villa uit 1905 in Driebergen-Rijsenburg")} fetchPriority="high" />
+                <img className="vv-cine-ext" src={GEVEL_SRC} srcSet={GEVEL_SRCSET} sizes={GEVEL_SIZES} width={1191} height={1600} alt={tc("Villa Vredestein, historische villa uit 1905 in Driebergen-Rijsenburg")} fetchPriority="high" />
                 <div className="vv-cine-int" role="img" aria-label={tc("Woonkamer Villa Vredestein")} />
                 <div className="vv-cine-seam" aria-hidden="true" />
                 <div className="vv-cine-dim" aria-hidden="true" />

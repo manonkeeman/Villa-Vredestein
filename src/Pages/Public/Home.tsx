@@ -8,11 +8,11 @@ import { MapContainer, TileLayer, Marker } from "react-leaflet";
 import "leaflet/dist/leaflet.css";
 import L from "leaflet";
 
-import HeroImg from "../../Assets/Images/ext-villa-voorkant.jpg";
 import CinematicHero from "../../Components/Experience/CinematicHero";
-import VillaImg from "../../Assets/Images/ext-villa-voorkant.jpg";
+import { GEVEL_SIZES, GEVEL_SRC, GEVEL_SRCSET } from "../../Components/Experience/heroImage";
+import VillaImg from "../../Assets/Images/ext-villa-voorkant-828.webp";
 import VerbouwingVid from "../../Assets/Videos/home-verbouwing.mp4";
-import ImgGlasLood2 from "../../Assets/Images/rest-glas-lood-2.jpg";
+import ImgGlasLood2 from "../../Assets/Images/rest-glas-lood-2-900.webp";
 import { useContent } from "../../i18n/content";
 
 const VILLA_POS: [number, number] = [52.0431, 5.287];
@@ -142,7 +142,7 @@ const Home = () => {
                 <title>{tc("Villa Vredestein, Driebergen-Rijsenburg")}</title>
                 <meta name="description" content={tc("Villa Vredestein is een historische villa uit 1905 in het hart van Driebergen-Rijsenburg. Verblijf in een bijzonder pand op de Utrechtse Heuvelrug.")} />
                 <link rel="canonical" href="https://villavredestein.com/" />
-                <link rel="preload" as="image" href={HeroImg} {...{ fetchpriority: "high" }} />
+                <link rel="preload" as="image" href={GEVEL_SRC} imageSrcSet={GEVEL_SRCSET} imageSizes={GEVEL_SIZES} {...{ fetchpriority: "high" }} />
                 <meta property="og:type" content="website" />
                 <meta property="og:url" content="https://villavredestein.com/" />
                 <meta property="og:title" content={tc("Villa Vredestein, Driebergen-Rijsenburg")} />
