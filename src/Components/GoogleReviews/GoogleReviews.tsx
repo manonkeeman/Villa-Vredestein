@@ -129,7 +129,7 @@ export default function GoogleReviews() {
                 )}
 
                 <div className="gr-cta">
-                    <a href={writeReviewUrl} target="_blank" rel="noreferrer" className="gr-cta-btn gr-cta-btn--primary">
+                    <a href={writeReviewUrl} target="_blank" rel="noreferrer nofollow" className="gr-cta-btn gr-cta-btn--primary">
                         {tc("Schrijf een review")}
                     </a>
                     {place?.url && (

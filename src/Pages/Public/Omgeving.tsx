@@ -233,8 +233,8 @@ const KASTELEN: Venue[] = [
 ];
 
 const ACTIVITEITEN: BzItem[] = [
-    { emoji: "🏎️", naam: "Kartcircuit Driebergen", desc: "Uniek kartcircuit van 750 meter lang. Prijzen vanaf €15.",                                                                    adres: "De Woerd 7, Driebergen",        web: "kartbaan.com",       photo: ImgKartbaan      },
-    { emoji: "📚", naam: "Bibliotheek Driebergen", desc: "Ma–vr 10:00–17:00, zaterdag 10:00–13:00.",                                                                                    adres: "Hoofdstraat 164, Driebergen",   web: "bibliotheekzout.nl", photo: ImgBibliotheek   },
+    { emoji: "🏎️", naam: "Kartcircuit Driebergen", desc: "Uniek kartcircuit van 750 meter lang. Prijzen vanaf €15.",                                                                    adres: "De Woerd 7, Driebergen",        web: "https://www.kartbaan.com/",       photo: ImgKartbaan      },
+    { emoji: "📚", naam: "Bibliotheek Driebergen", desc: "Ma–vr 10:00–17:00, zaterdag 10:00–13:00.",                                                                                    adres: "Hoofdstraat 164, Driebergen",   web: "https://www.bibliotheekzout.nl/", photo: ImgBibliotheek   },
     { emoji: "💪", naam: "Sport & Fitness",         desc: "Fitline (Hoofdstraat 166) · Health Center Hoenderdaal (De Hoendersteeg 7) · Laco Sportcentrum De Zwoer (Schellingerlaan 20).", adres: "Driebergen",                   web: null,                 photo: ImgSportFitness  },
     { emoji: "🎬", naam: "Pathé Cinema",            desc: "Meerdere locaties in de regio: Utrecht Leidsche Rijn, Utrecht centrum, Amersfoort en Ede.",                                  adres: "o.a. Berlijnplein 100, Utrecht",web: null,                 photo: ImgPatheCinema   },
     { emoji: "🎭", naam: "Restaurant Theater Figi", desc: "Iconisch theater en restaurant in het hart van Zeist. Uitstekende keuken, grandioze zalen en een gevarieerd cultureel programma het hele jaar door.", adres: "Canadaplein 1, Zeist", web: "https://www.figi.nl/", photo: ImgFigi },

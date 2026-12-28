@@ -89,7 +89,7 @@ const Footer = () => {
                         <a
                             href="/review"
                             target="_blank"
-                            rel="noreferrer"
+                            rel="noreferrer nofollow"
                             className="footer-address-row footer-review-link"
                         >
                             <FaStar aria-hidden="true" />
