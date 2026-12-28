@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link } from "../Lang/LocalLink";
 import { getStoredConsent, storeConsent, loadGoogleAnalytics } from "../../Helpers/analytics";
 import "./CookieConsent.css";
 import { useContent } from "../../i18n/content";

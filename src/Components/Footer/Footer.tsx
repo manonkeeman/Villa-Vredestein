@@ -1,5 +1,5 @@
 import React from "react";
-import { NavLink } from "react-router-dom";
+import { NavLink } from "../Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import { FaInstagram, FaWhatsapp, FaStar } from "react-icons/fa";
 import { FiMapPin } from "react-icons/fi";

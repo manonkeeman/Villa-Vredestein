@@ -178,3 +178,11 @@ button.vd-galerij-item:focus-visible .vd-galerij-zoom { opacity: 1; }
 .vd-galerij-item img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; border-radius: 0; }
 .vd-galerij-item.vd-galerij-contain img { object-fit: contain; }
 .vd-galerij-item.vd-galerij-hele img { object-fit: contain; padding: .5rem; box-sizing: border-box; }
+
+/* Publieke Google-review van een bewoner */
+.vd-review { margin: 2rem 0 0; padding: 1.4rem 1.5rem; border-left: 3px solid #FCBC2D; background: rgba(252, 188, 45, 0.06); border-radius: 0 10px 10px 0; }
+.vd-review-sterren { color: #FCBC2D; letter-spacing: 0.15em; font-size: 0.95rem; margin-bottom: 0.6rem; }
+.vd-review blockquote { margin: 0; font-size: 0.95rem; line-height: 1.75; color: #d8cbb8; font-style: italic; }
+.vd-review figcaption { margin-top: 0.9rem; font-size: 0.8rem; color: #988068; }
+.vd-review figcaption a { color: #FCBC2D; text-decoration: none; }
+.vd-review figcaption a:hover { text-decoration: underline; }

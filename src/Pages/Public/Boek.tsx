@@ -1,8 +1,9 @@
 import { useRef, useState, type FormEvent } from "react";
-import { Helmet } from "react-helmet-async";
-import { Link } from "react-router-dom";
+import { Helmet } from "../../Components/Seo/Head";
+import { Link } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import { useContent } from "../../i18n/content";
+import { trackForm } from "../../Helpers/analytics";
 import "./Boek.css";
 
 import Omslag from "../../Assets/Images/boek-omslag.jpg";
@@ -35,8 +36,9 @@ const Boek = () => {
         try {
             const data = new URLSearchParams(form as unknown as Record<string, string>);
             const res = await fetch("/bestel-form.html", { method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: data.toString() });
+            trackForm(res.ok, "boek-bestelling");
             setStatus(res.ok ? "ok" : "fout");
-        } catch { setStatus("fout"); }
+        } catch { trackForm(false, "boek-bestelling"); setStatus("fout"); }
     };
     const { i18n } = useTranslation();
     const langCode = i18n.language?.split("-")[0] || "nl";

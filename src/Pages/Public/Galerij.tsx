@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback, useRef } from "react";
-import { Helmet } from "react-helmet-async";
+import { Helmet } from "../../Components/Seo/Head";
 import { useTranslation } from "react-i18next";
 import "./Galerij.css";
 

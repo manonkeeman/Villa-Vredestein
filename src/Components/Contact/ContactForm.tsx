@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import { FiMail, FiUser, FiMessageCircle } from "react-icons/fi";
 import Button from "../Buttons/Button";
 import { useContent } from "../../i18n/content";
+import { trackForm } from "../../Helpers/analytics";
 
 const ContactForm = ({ onSuccess }) => {
     const tc = useContent();
@@ -22,11 +23,13 @@ const ContactForm = ({ onSuccess }) => {
             headers: { "Content-Type": "application/x-www-form-urlencoded" },
             body: new URLSearchParams(data as unknown as Record<string, string>).toString(),
         })
-            .then(() => {
+            .then((res) => {
+                trackForm(res.ok, "contact");
                 form.reset();
                 onSuccess();
             })
             .catch(() => {
+                trackForm(false, "contact");
                 setError(t("contact.form.error"));
             })
             .finally(() => setLoading(false));

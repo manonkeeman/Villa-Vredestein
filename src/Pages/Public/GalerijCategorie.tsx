@@ -1,6 +1,7 @@
 import { useState, useEffect, useCallback, useRef } from "react";
-import { Helmet } from "react-helmet-async";
-import { Link, useParams } from "react-router-dom";
+import { Helmet } from "../../Components/Seo/Head";
+import { useParams } from "react-router-dom";
+import { Link } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import { CATEGORIEEN, FOTOS } from "../../Data/galerijFotos";
 import BeforeAfter from "../../Components/BeforeAfter/BeforeAfter";

@@ -1,5 +1,5 @@
 import { memo, useEffect, useRef } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "../Lang/LocalLink";
 import { useContent } from "../../i18n/content";
 import "./CinematicHero.css";
 

@@ -1,6 +1,6 @@
 import React from "react";
-import { Helmet } from "react-helmet-async";
-import { Link } from "react-router-dom";
+import { Helmet } from "../../Components/Seo/Head";
+import { Link } from "../../Components/Lang/LocalLink";
 import { clearConsent } from "../../Helpers/analytics";
 import "./Privacy.css";
 

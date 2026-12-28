@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState, useCallback } from "react";
-import { Helmet } from "react-helmet-async";
-import { useNavigate } from "react-router-dom";
+import { Helmet } from "../../Components/Seo/Head";
+import { useNavigate } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import "./InDePers.css";
 

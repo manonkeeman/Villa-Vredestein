@@ -1,6 +1,6 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
-import LanguageDetector from "i18next-browser-languagedetector";
+import { langFromPath } from "../Helpers/lang";
 
 import nl from "./locales/nl.json";
 import en from "./locales/en.json";
@@ -10,7 +10,6 @@ import es from "./locales/es.json";
 import it from "./locales/it.json";
 
 i18n
-    .use(LanguageDetector)
     .use(initReactI18next)
     .init({
         resources: {
@@ -21,12 +20,10 @@ i18n
             es: { translation: es },
             it: { translation: it },
         },
+        // de taal komt uit de URL (/en/..., /de/...); zonder prefix is het Nederlands
+        lng: typeof window !== "undefined" ? langFromPath(window.location.pathname) : "nl",
         fallbackLng: "nl",
         supportedLngs: ["nl", "en", "fr", "de", "es", "it"],
-        detection: {
-            order: ["localStorage", "navigator"],
-            caches: ["localStorage"],
-        },
         interpolation: {
             escapeValue: false,
         },

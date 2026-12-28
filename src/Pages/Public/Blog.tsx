@@ -1,7 +1,8 @@
 import React from "react";
-import { useParams, useNavigate, Link } from "react-router-dom";
+import { useParams } from "react-router-dom";
+import { useNavigate, Link } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
-import { Helmet } from "react-helmet-async";
+import { Helmet } from "../../Components/Seo/Head";
 import Button from "../../Components/Buttons/Button";
 import NotFound from "./NotFound";
 import "./Blog.css";

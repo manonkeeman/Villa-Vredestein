@@ -1,6 +1,6 @@
 import React from "react";
-import { Helmet } from "react-helmet-async";
-import { Link } from "react-router-dom";
+import { Helmet } from "../../Components/Seo/Head";
+import { Link } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import { useContent } from "../../i18n/content";
 import Breadcrumbs from "../../Components/Seo/Breadcrumbs";
@@ -28,6 +28,10 @@ const VRAGEN: Vraag[] = [
     {
         v: "Kan ik parkeren bij de villa?",
         a: "Ja. Bij de logeerkamer, het tijdelijk verblijf en de hele villa hoort een parkeerplaats op de oprit.",
+    },
+    {
+        v: "Mogen huisdieren mee?",
+        a: "Nee, huisdieren zijn niet toegestaan in Villa Vredestein.",
     },
     {
         v: "Wie kan een kamer voor tijdelijk verblijf huren?",
@@ -81,12 +85,12 @@ const Faq = () => {
             <Helmet>
                 <html lang={langCode} />
                 <title>{tc("Veelgestelde vragen, Villa Vredestein")}</title>
-                <meta name="description" content={tc("Antwoorden over prijs, duur, parkeren en de afstand tot de IVA: veelgestelde vragen over een kamer huren in Villa Vredestein in Driebergen.")} />
+                <meta name="description" content={tc("Antwoorden over prijs, duur, parkeren, huisdieren en de afstand tot de IVA: veelgestelde vragen over een kamer huren in Villa Vredestein in Driebergen.")} />
                 <link rel="canonical" href={url} />
                 <meta property="og:type" content="website" />
                 <meta property="og:url" content={url} />
                 <meta property="og:title" content={tc("Veelgestelde vragen, Villa Vredestein")} />
-                <meta property="og:description" content={tc("Antwoorden over prijs, duur, parkeren en de afstand tot de IVA: veelgestelde vragen over een kamer huren in Villa Vredestein in Driebergen.")} />
+                <meta property="og:description" content={tc("Antwoorden over prijs, duur, parkeren, huisdieren en de afstand tot de IVA: veelgestelde vragen over een kamer huren in Villa Vredestein in Driebergen.")} />
                 <meta property="og:image" content="https://villavredestein.com/og-image.jpg" />
                 <meta property="og:site_name" content="Villa Vredestein" />
                 <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -97,7 +101,7 @@ const Faq = () => {
                 <div className="faq-hero-inner">
                     <span className="faq-eyebrow">{tc("Verblijven")}</span>
                     <h1>{tc("Veelgestelde vragen")}</h1>
-                    <p>{tc("Prijs, duur, parkeren en de afstand tot de IVA: de antwoorden op een rij.")}</p>
+                    <p>{tc("Prijs, duur, parkeren, huisdieren en de afstand tot de IVA: de antwoorden op een rij.")}</p>
                 </div>
             </header>
 

@@ -1,6 +1,7 @@
 import React, { useEffect, useRef, useState } from "react";
-import { Helmet } from "react-helmet-async";
-import { useParams, useNavigate, Link } from "react-router-dom";
+import { Helmet } from "../../Components/Seo/Head";
+import { useParams } from "react-router-dom";
+import { useNavigate, Link } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import { OPTIES } from "../../Data/verblijfOpties";
 import NotFound from "./NotFound";
@@ -94,6 +95,18 @@ const VerblijfDetail = () => {
                                 </li>
                             ))}
                         </ul>
+
+                        {optie.review && (
+                        <figure className="vd-review">
+                            <div className="vd-review-sterren" role="img" aria-label={`${optie.review.sterren} / 5`}>
+                                {"★".repeat(optie.review.sterren)}
+                            </div>
+                            <blockquote lang="nl">{optie.review.tekst}</blockquote>
+                            <figcaption>
+                                {optie.review.naam}, {tc("oud-bewoner")} · <a href={optie.review.url} target="_blank" rel="noreferrer nofollow">{tc(optie.review.bron)}</a>
+                            </figcaption>
+                        </figure>
+                    )}
                     </div>
 
                     <aside className="vd-sidebar">

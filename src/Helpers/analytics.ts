@@ -38,3 +38,23 @@ export function loadGoogleAnalytics() {
     // worden door TrackPageView (App.tsx) verstuurd
     window.gtag("config", GA_MEASUREMENT_ID);
 }
+
+/**
+ * Meet een formulierinzending in Google Analytics. Doet niets zolang er geen
+ * toestemming is gegeven (dan is gtag niet geladen). Stuurt nooit
+ * persoonsgegevens mee: alleen welk formulier en welke optie.
+ * - generate_lead: aanvraag gelukt (contact, verblijven)
+ * - form_error: versturen mislukt
+ */
+export function trackForm(
+    gelukt: boolean,
+    formulier: "contact" | "verblijven" | "boek-bestelling",
+    extra: Record<string, string> = {}
+) {
+    if (typeof window.gtag !== "function") return;
+    window.gtag("event", gelukt ? "generate_lead" : "form_error", {
+        form_name: formulier,
+        page_path: window.location.pathname,
+        ...extra,
+    });
+}

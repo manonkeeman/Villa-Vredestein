@@ -1,8 +1,10 @@
 import React, { useEffect, useRef, useState } from "react";
-import { NavLink, useLocation } from "react-router-dom";
+import { useLocation, useNavigate } from "react-router-dom";
+import { NavLink } from "../Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import "./Nav.css";
 import { useContent } from "../../i18n/content";
+import { langFromPath, localizePath, setChosenLang, stripLang } from "../../Helpers/lang";
 
 const LANGUAGES = [
     { code: "nl", label: "NL" },
@@ -16,7 +18,8 @@ const LANGUAGES = [
 const Nav = () => {
     const tc = useContent();
     const location = useLocation();
-    const { t, i18n } = useTranslation();
+    const navigate = useNavigate(); // bewust de gewone: het doelpad is al in de juiste taal
+    const { t } = useTranslation();
 
     const [langOpen, setLangOpen] = useState(false);
     const [menuOpen, setMenuOpen] = useState(false);
@@ -33,7 +36,7 @@ const Nav = () => {
     const langRef = useRef(null);
     const navLinksId = "nav-links-menu";
 
-    const currentLang = i18n.language?.split("-")[0] || "nl";
+    const currentLang = langFromPath(location.pathname);
 
     // Close dropdown on outside click
     useEffect(() => {
@@ -60,7 +63,9 @@ const Nav = () => {
     useEffect(() => { setMenuOpen(false); }, [location.pathname]);
 
     const handleLangChange = (code) => {
-        i18n.changeLanguage(code);
+        // de taal zit in de URL: ga naar dezelfde pagina in de gekozen taal
+        setChosenLang(code);
+        navigate(localizePath(stripLang(location.pathname), code) + location.search + location.hash);
         setLangOpen(false);
     };
 

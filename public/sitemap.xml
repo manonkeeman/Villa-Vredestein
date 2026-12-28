@@ -3,11 +3,11 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <!--
-    Deze site heeft geen taalspecifieke URL's (geen /en/, geen ?lang=).
-    De taalkiezer is client-side (i18next, localStorage) en wisselt
-    tekst op dezelfde URL. hreflang-alternates die naar dezelfde URL
-    verwijzen voor 6 talen zijn daarom feitelijk onjuist: elke URL
-    heeft precies één crawlbare versie. Vandaar alleen "nl" + "x-default".
+    BRONBESTAND: alleen de Nederlandse URL's. Bij het bouwen (scripts/prerender.mjs)
+    schrijft het prerender-script daaruit dist/sitemap.xml met alle taalversies:
+    Nederlands op de gewone URL, de andere talen onder /en, /de, /fr, /it en /es,
+    elk met hreflang-verwijzingen naar alle versies en x-default naar het Nederlands.
+    Een nieuwe pagina hoef je dus maar één keer (in het Nederlands) toe te voegen.
   -->
 
   <!-- Home -->

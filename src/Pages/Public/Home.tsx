@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
-import { Helmet } from "react-helmet-async";
+import { Helmet } from "../../Components/Seo/Head";
 import "./Home.css";
 
 import { MapContainer, TileLayer, Marker } from "react-leaflet";

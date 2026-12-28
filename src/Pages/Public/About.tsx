@@ -1,7 +1,7 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
-import { Helmet } from "react-helmet-async";
+import { Helmet } from "../../Components/Seo/Head";
 import "./About.css";
 
 import Villa1 from "../../Assets/Images/VillaVredestein2024.jpg";

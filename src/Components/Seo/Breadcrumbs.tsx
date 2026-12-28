@@ -1,4 +1,4 @@
-import { Helmet } from "react-helmet-async";
+import { Helmet } from "../Seo/Head";
 
 // Kruimelpad als structured data (BreadcrumbList) voor Google en AI-zoekmachines.
 // Alleen voor onderliggende pagina's; de url's zijn absoluut.

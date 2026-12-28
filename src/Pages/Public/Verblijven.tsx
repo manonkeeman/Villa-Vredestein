@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect } from "react";
-import { Helmet } from "react-helmet-async";
-import { Link, useNavigate, useLocation } from "react-router-dom";
+import { Helmet } from "../../Components/Seo/Head";
+import { useLocation } from "react-router-dom";
+import { Link, useNavigate } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import GoogleReviews from "../../Components/GoogleReviews/GoogleReviews";
 import { OPTIES } from "../../Data/verblijfOpties";
@@ -9,6 +10,7 @@ import "./Verblijven.css";
 import VillaVoorImg   from "../../Assets/Images/ext-villa-voorkant.jpg";
 import VillaBloeiImg  from "../../Assets/Images/ext-villa-bloei.jpg";
 import { useContent } from "../../i18n/content";
+import { trackForm } from "../../Helpers/analytics";
 
 const Verblijven = () => {
     const tc = useContent();
@@ -68,10 +70,12 @@ const Verblijven = () => {
             headers: { "Content-Type": "application/x-www-form-urlencoded" },
             body: new URLSearchParams(data as unknown as Record<string, string>).toString(),
         })
-            .then(() => {
+            .then((res) => {
+                trackForm(res.ok, "verblijven", { optie: String(form.optie || "") });
                 setSent(true);
             })
             .catch(() => {
+                trackForm(false, "verblijven", { optie: String(form.optie || "") });
                 setError("Er ging iets mis bij het versturen. Probeer het later opnieuw of neem direct contact op.");
             })
             .finally(() => setSending(false));

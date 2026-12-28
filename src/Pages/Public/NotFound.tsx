@@ -1,6 +1,6 @@
 import React from "react";
-import { Link } from "react-router-dom";
-import { Helmet } from "react-helmet-async";
+import { Link } from "../../Components/Lang/LocalLink";
+import { Helmet } from "../../Components/Seo/Head";
 import "./NotFound.css";
 import { useContent } from "../../i18n/content";
 

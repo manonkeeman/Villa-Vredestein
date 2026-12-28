@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Helmet } from "react-helmet-async";
+import { Helmet } from "../../Components/Seo/Head";
 import { FaInstagram, FaWhatsapp } from "react-icons/fa";
 import { FiMapPin } from "react-icons/fi";
 import ContactForm from "../../Components/Contact/ContactForm";

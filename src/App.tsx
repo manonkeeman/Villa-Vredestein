@@ -1,5 +1,7 @@
 import React, { useEffect } from "react";
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation, useNavigate } from "react-router-dom";
+import i18n from "./i18n";
+import { OTHER_LANGS, getChosenLang, langFromPath, localizePath } from "./Helpers/lang";
 import Nav from "./Components/Nav/Nav";
 import Footer from "./Components/Footer/Footer";
 import { useContent } from "./i18n/content";
@@ -43,6 +45,60 @@ function TrackPageView() {
     return null;
 }
 
+// De URL bepaalt de taal: /en/... is Engels, al het andere Nederlands.
+function LanguageSync() {
+    const { pathname } = useLocation();
+    const lang = langFromPath(pathname);
+    useEffect(() => {
+        if ((i18n.language || "nl").split("-")[0] !== lang) i18n.changeLanguage(lang);
+        document.documentElement.lang = lang;
+    }, [lang]);
+    return null;
+}
+
+// Wie eerder zelf een andere taal koos (taalkiezer) en nu op een Nederlandse
+// URL binnenkomt, gaat naar dezelfde pagina in die taal. Alleen een expliciete
+// keuze telt; de browsertaal niet, zodat zoekmachines en bezoekers op
+// een Nederlandse URL ook Nederlands zien.
+function GekozenTaal() {
+    const navigate = useNavigate();
+    const location = useLocation();
+    useEffect(() => {
+        const gekozen = getChosenLang();
+        if (gekozen && gekozen !== "nl" && langFromPath(location.pathname) === "nl") {
+            navigate(localizePath(location.pathname, gekozen) + location.search + location.hash, { replace: true });
+        }
+        // alleen bij het eerste laden
+        // eslint-disable-next-line react-hooks/exhaustive-deps
+    }, []);
+    return null;
+}
+
+const ROUTES: { path: string; element: React.ReactElement }[] = [
+    { path: "/", element: <Home /> },
+    { path: "/contact", element: <Contact /> },
+    { path: "/about", element: <About /> },
+    { path: "/blog/:slug", element: <Blog /> },
+    { path: "/tijdlijn", element: <Tijdlijn /> },
+    { path: "/over-ons", element: <OverOns /> },
+    { path: "/verhaal", element: <OverOns /> },
+    { path: "/in-de-pers", element: <InDePers /> },
+    { path: "/boek", element: <Boek /> },
+    { path: "/boek/lezen", element: <BoekLezen /> },
+    { path: "/galerij", element: <GalerijVilla /> },
+    { path: "/galerij-villa", element: <GalerijVilla /> },
+    { path: "/galerij/:categorie", element: <GalerijCategorie /> },
+    { path: "/omgeving", element: <Omgeving /> },
+    { path: "/verblijven", element: <Verblijven /> },
+    { path: "/verblijven/:id", element: <VerblijfDetail /> },
+    { path: "/ruimtes", element: <Plattegrond /> },
+    { path: "/privacy", element: <Privacy /> },
+    { path: "/faq", element: <Faq /> },
+];
+
+// Elke pagina bestaat op de gewone URL (Nederlands) en onder /en, /de, /fr, /it, /es.
+const PREFIXEN = ["", ...OTHER_LANGS.map((l) => `/${l}`)];
+
 function BackToTopBtn() {
     const tc = useContent();
     const [visible, setVisible] = React.useState(false);
@@ -66,6 +122,8 @@ function BackToTopBtn() {
 function App() {
     return (
         <BrowserRouter>
+            <LanguageSync />
+            <GekozenTaal />
             <ScrollToTop />
             <TrackPageView />
             <BackToTopBtn />
@@ -73,25 +131,15 @@ function App() {
             <Nav />
 
             <Routes>
-                <Route path="/" element={<Home />} />
-                <Route path="/contact" element={<Contact />} />
-                <Route path="/about" element={<About />} />
-                <Route path="/blog/:slug" element={<Blog />} />
-                <Route path="/tijdlijn" element={<Tijdlijn />} />
-                <Route path="/over-ons" element={<OverOns />} />
-                <Route path="/verhaal" element={<OverOns />} />
-                <Route path="/in-de-pers" element={<InDePers />} />
-                <Route path="/boek" element={<Boek />} />
-                <Route path="/boek/lezen" element={<BoekLezen />} />
-                <Route path="/galerij" element={<GalerijVilla />} />
-                <Route path="/galerij-villa" element={<GalerijVilla />} />
-                <Route path="/galerij/:categorie" element={<GalerijCategorie />} />
-                <Route path="/omgeving" element={<Omgeving />} />
-                <Route path="/verblijven" element={<Verblijven />} />
-                <Route path="/verblijven/:id" element={<VerblijfDetail />} />
-                <Route path="/ruimtes" element={<Plattegrond />} />
-                <Route path="/privacy" element={<Privacy />} />
-                <Route path="/faq" element={<Faq />} />
+                {PREFIXEN.flatMap((prefix) =>
+                    ROUTES.map((r) => (
+                        <Route
+                            key={prefix + r.path}
+                            path={r.path === "/" ? prefix || "/" : prefix + r.path}
+                            element={r.element}
+                        />
+                    ))
+                )}
 
                 <Route path="*" element={<NotFound />} />
             </Routes>
