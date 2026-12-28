@@ -71,7 +71,9 @@ const Verblijven = () => {
             body: new URLSearchParams(data as unknown as Record<string, string>).toString(),
         })
             .then((res) => {
-                trackForm(res.ok, "verblijven", { optie: String(form.optie || "") });
+                // Netlify antwoordt ook bij een fout (404/500): dan geen bedankmelding tonen
+                if (!res.ok) throw new Error(`Formulier niet verstuurd: ${res.status}`);
+                trackForm(true, "verblijven", { optie: String(form.optie || "") });
                 setSent(true);
             })
             .catch(() => {

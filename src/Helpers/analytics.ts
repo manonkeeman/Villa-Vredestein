@@ -16,10 +16,23 @@ export function clearConsent() {
     localStorage.removeItem(CONSENT_KEY);
 }
 
+const OWN_VISIT_KEY = "eigen-bezoek";
+
+/**
+ * Eigen bezoeken niet meetellen in Google Analytics. Open de site een keer per
+ * apparaat en browser met ?eigen-bezoek=aan; met ?eigen-bezoek=uit telt het weer mee.
+ */
+export function isOwnVisit(): boolean {
+    const keuze = new URLSearchParams(window.location.search).get(OWN_VISIT_KEY);
+    if (keuze === "aan") localStorage.setItem(OWN_VISIT_KEY, "aan");
+    if (keuze === "uit") localStorage.removeItem(OWN_VISIT_KEY);
+    return localStorage.getItem(OWN_VISIT_KEY) === "aan";
+}
+
 let gaLoaded = false;
 
 export function loadGoogleAnalytics() {
-    if (gaLoaded) return;
+    if (gaLoaded || isOwnVisit()) return;
     gaLoaded = true;
 
     const script = document.createElement("script");

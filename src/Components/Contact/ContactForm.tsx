@@ -24,7 +24,9 @@ const ContactForm = ({ onSuccess }) => {
             body: new URLSearchParams(data as unknown as Record<string, string>).toString(),
         })
             .then((res) => {
-                trackForm(res.ok, "contact");
+                // Netlify antwoordt ook bij een fout (404/500): dan geen bedankmelding tonen
+                if (!res.ok) throw new Error(`Formulier niet verstuurd: ${res.status}`);
+                trackForm(true, "contact");
                 form.reset();
                 onSuccess();
             })
