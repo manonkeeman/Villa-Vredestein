@@ -20,6 +20,9 @@ const THEMAS = [
 ];
 const NASLAG = ["Tijdlijn", "Het huis in het kort", "De grond in 1832", "Het weer sinds de bouw", "Bronnen"];
 
+// Netlify Forms-attribuut; staat als spread omdat React het niet als bekende property kent
+const NETLIFY_HONEYPOT = { "netlify-honeypot": "bot-field" };
+
 const Boek = () => {
     const tc = useContent();
     const [status, setStatus] = useState<"idle" | "bezig" | "ok" | "fout">("idle");
@@ -138,7 +141,7 @@ const Boek = () => {
                 {status === "ok" ? (
                     <p className="boek-form-ok" role="status">{tc("Bedankt! Je bestelaanvraag is ontvangen. Je krijgt een bevestiging per e-mail en we nemen snel contact met je op.")}</p>
                 ) : (
-                    <form className="boek-form" name="boek-bestelling" method="POST" data-netlify="true" netlify-honeypot="bot-field" onSubmit={verstuur}>
+                    <form className="boek-form" name="boek-bestelling" method="POST" data-netlify="true" {...NETLIFY_HONEYPOT} onSubmit={verstuur}>
                         <input type="hidden" name="form-name" value="boek-bestelling" />
                         <input type="hidden" name="_t" value={geopend.current} />
                         <input type="hidden" name="taal" value={langCode} />

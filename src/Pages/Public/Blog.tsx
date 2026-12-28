@@ -34,6 +34,7 @@ const imageMap = {
     "carpe-diem-design": Villa7,
     "over-ons": LuchtballonImg,
     "bezoek-inspiratie": Villa9,
+    "kamer-huren-driebergen-iva": Villa7,
 };
 
 const videoMap: Record<string, string> = {

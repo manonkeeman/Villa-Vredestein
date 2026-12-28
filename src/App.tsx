@@ -22,6 +22,7 @@ import InDePers from "./Pages/Public/InDePers";
 import Boek from "./Pages/Public/Boek";
 import BoekLezen from "./Pages/Public/BoekLezen";
 import Privacy from "./Pages/Public/Privacy";
+import Faq from "./Pages/Public/Faq";
 
 function ScrollToTop() {
     const { pathname } = useLocation();
@@ -90,6 +91,7 @@ function App() {
                 <Route path="/verblijven/:id" element={<VerblijfDetail />} />
                 <Route path="/ruimtes" element={<Plattegrond />} />
                 <Route path="/privacy" element={<Privacy />} />
+                <Route path="/faq" element={<Faq />} />
 
                 <Route path="*" element={<NotFound />} />
             </Routes>

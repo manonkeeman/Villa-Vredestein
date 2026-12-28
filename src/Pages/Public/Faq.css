@@ -1,0 +1,102 @@
+.faq-page {
+    background: #0c0a07;
+    color: #fff;
+    overflow-x: clip;
+    min-height: 100vh;
+}
+
+.faq-hero {
+    padding: 7rem 2rem 3rem;
+    border-bottom: 1px solid #1e1812;
+    background: linear-gradient(to bottom, #120e08, #0c0a07);
+}
+
+.faq-hero-inner,
+.faq-body {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.faq-eyebrow {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    color: #FCBC2D;
+    margin-bottom: 1rem;
+}
+
+.faq-hero h1 {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+    font-weight: 700;
+    margin: 0 0 0.75rem;
+}
+
+.faq-hero p {
+    font-size: 0.95rem;
+    color: #b8a58c;
+    margin: 0;
+}
+
+.faq-body {
+    padding: 2.5rem 2rem 5rem;
+}
+
+.faq-item {
+    border-bottom: 1px solid #1e1812;
+    padding: 1.1rem 0;
+}
+
+.faq-item summary {
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.05rem;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    color: #FCBC2D;
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+.faq-item[open] summary::after {
+    content: "\2212";
+}
+
+.faq-item summary:focus-visible {
+    outline: 2px solid #FCBC2D;
+    outline-offset: 4px;
+}
+
+.faq-item p {
+    margin: 0.85rem 0 0.6rem;
+    color: #d8cbb8;
+    line-height: 1.7;
+}
+
+.faq-link,
+.faq-footer a {
+    color: #FCBC2D;
+    font-size: 0.9rem;
+    text-decoration: none;
+}
+
+.faq-link:hover,
+.faq-footer a:hover {
+    text-decoration: underline;
+}
+
+.faq-footer {
+    margin-top: 2rem;
+    color: #988068;
+}

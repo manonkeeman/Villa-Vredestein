@@ -104,6 +104,8 @@ const Footer = () => {
             <div className="footer-bottom">
                 <p>© {tc(year)} {tc("Villa Vredestein,")} {t("footer.copyright")}</p>
                 <p>
+                    <NavLink to="/faq" className="footer-privacy-link">{tc("Veelgestelde vragen")}</NavLink>
+                    {" · "}
                     <NavLink to="/privacy" className="footer-privacy-link">{tc("Privacybeleid")}</NavLink>
                     {" · "}
                     {t("footer.madeBy")}{" "}

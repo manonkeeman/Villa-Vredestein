@@ -28,3 +28,4 @@ build/
 *.sln
 *.sw?
 .cache/
+node_modules.nosync
