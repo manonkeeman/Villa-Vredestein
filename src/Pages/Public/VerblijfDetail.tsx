@@ -96,17 +96,22 @@ const VerblijfDetail = () => {
                             ))}
                         </ul>
 
-                        {optie.review && (
-                        <figure className="vd-review">
-                            <div className="vd-review-sterren" role="img" aria-label={`${optie.review.sterren} / 5`}>
-                                {"★".repeat(optie.review.sterren)}
-                            </div>
-                            <blockquote lang="nl">{optie.review.tekst}</blockquote>
-                            <figcaption>
-                                {optie.review.naam}, {tc("oud-bewoner")} · <a href={optie.review.url} target="_blank" rel="noreferrer nofollow">{tc(optie.review.bron)}</a>
-                            </figcaption>
-                        </figure>
-                    )}
+                        {optie.reviews && optie.reviews.length > 0 && (
+                            <section className="vd-reviews" aria-label={tc("Reviews van bewoners")}>
+                                <h3 className="vd-kenmerken-titel">{tc("Wat bewoners zeggen")}</h3>
+                                {optie.reviews.map((r) => (
+                                    <figure className="vd-review" key={r.naam}>
+                                        <div className="vd-review-sterren" role="img" aria-label={`${r.sterren} / 5`}>
+                                            {"★".repeat(r.sterren)}
+                                        </div>
+                                        <blockquote lang="nl">{r.tekst}</blockquote>
+                                        <figcaption>
+                                            {r.naam}, {tc("oud-bewoner")} · <a href={r.url} target="_blank" rel="noreferrer nofollow">{tc(r.bron)}</a>
+                                        </figcaption>
+                                    </figure>
+                                ))}
+                            </section>
+                        )}
                     </div>
 
                     <aside className="vd-sidebar">

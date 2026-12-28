@@ -186,3 +186,5 @@ button.vd-galerij-item:focus-visible .vd-galerij-zoom { opacity: 1; }
 .vd-review figcaption { margin-top: 0.9rem; font-size: 0.8rem; color: #988068; }
 .vd-review figcaption a { color: #FCBC2D; text-decoration: none; }
 .vd-review figcaption a:hover { text-decoration: underline; }
+.vd-reviews { margin-top: 2.2rem; }
+.vd-reviews .vd-review { margin-top: 1rem; }

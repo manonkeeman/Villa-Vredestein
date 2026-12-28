@@ -39,8 +39,8 @@ export type VerblijfOptie = {
     // true: galerijfoto's zijn staand en worden als gelijke staande tegels getoond
     galerijStaand?: boolean;
     featured?: boolean;
-    // Publieke Google-review, letterlijk overgenomen (met naam en bron)
-    review?: { naam: string; sterren: number; tekst: string; bron: string; url: string };
+    // Publieke Google-reviews, letterlijk overgenomen (met naam en bron)
+    reviews?: { naam: string; sterren: number; tekst: string; bron: string; url: string }[];
 };
 
 export const OPTIES: VerblijfOptie[] = [
@@ -105,13 +105,29 @@ export const OPTIES: VerblijfOptie[] = [
             "Wonen tussen studenten: je woont op de bovenste verdieping tussen de andere IVA-studenten en deelt de badkamer, keuken en zitruimte. Af en toe organiseren we een pannenkoekenavond, waar studenten iemand mogen meenemen.",
         ],
         vanaf: "Op aanvraag",
-        review: {
-            naam: "Simon Talsma",
-            sterren: 5,
-            bron: "Google-review",
-            url: "https://www.google.com/maps/place/Villa+Vredestein/@52.0511192,5.2854153,17z/data=!3m1!4b1!4m6!3m5!1s0x47c65d188db8fa77:0xa508e7feff219607",
-            tekst: "Een super leuke en gezellige periode gehad in villa vredestein. Ik was opzoek naar een kamer in Driebergen en kwam via via bij Maxim hij was nog volop in verbouwing met het huis maar ondanks dat nam hij me toch in huis wat erg gewaardeerd werd. Beter kon ik het niet treffen want wat een leuke liefe mensen zijn Maxim en Manon altijd in voor een praatje en een paar keer een hele leuke pannenkoeken avond met ze gehad:) midden in het 2e jaar was de verbouwing af en wat is het mooi geworden een luxe keuken met een luxe badkamer jammer genoeg niet lang van kunnen genieten maar de volgende studenten gaan het er net zo fijn hebben als dat ik er had dat weet ik zeker. Ik zou het huis, Maxim en Manon een 10 geven voor de gastvrijheid en het woongedeelte en zou het absoluut aanraden want beter kan je het niet treffen als je het vergelijkt met andere studenten huizen!",
-        },
+        reviews: [
+            {
+                naam: "Simon Talsma",
+                sterren: 5,
+                bron: "Google-review",
+                url: "https://www.google.com/maps/place/Villa+Vredestein/@52.0511192,5.2854153,17z/data=!3m1!4b1!4m6!3m5!1s0x47c65d188db8fa77:0xa508e7feff219607",
+                tekst: "Een super leuke en gezellige periode gehad in villa vredestein. Ik was opzoek naar een kamer in Driebergen en kwam via via bij Maxim hij was nog volop in verbouwing met het huis maar ondanks dat nam hij me toch in huis wat erg gewaardeerd werd. Beter kon ik het niet treffen want wat een leuke liefe mensen zijn Maxim en Manon altijd in voor een praatje en een paar keer een hele leuke pannenkoeken avond met ze gehad:) midden in het 2e jaar was de verbouwing af en wat is het mooi geworden een luxe keuken met een luxe badkamer jammer genoeg niet lang van kunnen genieten maar de volgende studenten gaan het er net zo fijn hebben als dat ik er had dat weet ik zeker. Ik zou het huis, Maxim en Manon een 10 geven voor de gastvrijheid en het woongedeelte en zou het absoluut aanraden want beter kan je het niet treffen als je het vergelijkt met andere studenten huizen!",
+            },
+            {
+                naam: "Bram Hoeve",
+                sterren: 5,
+                bron: "Google-review",
+                url: "https://www.google.com/maps/place/Villa+Vredestein/@52.0511192,5.2854153,17z/data=!3m1!4b1!4m6!3m5!1s0x47c65d188db8fa77:0xa508e7feff219607",
+                tekst: "Na bijna 2 jaar hier met veel plezier gewoond te hebben kan ik Villa Vredestein erg aanraden! Het huis ligt top gelegen in het hartje van Driebergen waardoor alles bereikbaar is (zelfs te voet). Het huis is ruim en de kamers zijn mooi afgewerkt. Maxim en Manon zijn open en vriendelijke mensen. Het contact met hen is één van de redenen dat ik het wonen hier zo prettig heb ervaren.",
+            },
+            {
+                naam: "Rommert Beenen",
+                sterren: 5,
+                bron: "Google-review",
+                url: "https://www.google.com/maps/place/Villa+Vredestein/@52.0511192,5.2854153,17z/data=!3m1!4b1!4m6!3m5!1s0x47c65d188db8fa77:0xa508e7feff219607",
+                tekst: "Heb hier tijdens mijn studie verbleven en is een prima plek voor tijdens mijn studie geweest",
+            },
+        ],
         kenmerken: ["260 meter van de IVA: 4 minuten lopen", "Flexibele duur, voor de duur van je studie", "Gemeubileerd", "Inclusief internet", "Digitaal rooster & huisregels via app", "Gedeelde badkamer, keuken en zitruimte", "Tuin & terras", "Parkeerplaats"],
         featured: true,
         afbeeldingen: [
