@@ -5,6 +5,7 @@ import { Link } from "../../Components/Lang/LocalLink";
 import { useTranslation } from "react-i18next";
 import { CATEGORIEEN, FOTOS } from "../../Data/galerijFotos";
 import BeforeAfter from "../../Components/BeforeAfter/BeforeAfter";
+import Verbouwing3D from "../../Components/Verbouwing3D/Verbouwing3D";
 import ImgWoonkamerSlopen from "../../Assets/Images/rest-woonkamer-vloer-slopen.jpg";
 import ImgWoonkamerNu from "../../Assets/Images/int-woonkamer.jpg";
 import NotFound from "./NotFound";
@@ -104,6 +105,8 @@ const GalerijCategorie = () => {
                     </Link>
                 ))}
             </nav>
+
+            {cat.slug === "de-verbouwing" && <Verbouwing3D />}
 
             {cat.slug === "de-verbouwing" && (
                 <BeforeAfter
