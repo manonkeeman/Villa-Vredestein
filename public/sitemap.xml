@@ -258,6 +258,15 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://villavredestein.com/blog/carpe-diem-design" />
   </url>
 
+  <url>
+    <loc>https://villavredestein.com/blog/manonit</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.65</priority>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://villavredestein.com/blog/manonit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://villavredestein.com/blog/manonit" />
+  </url>
+
   <!-- Blog: Bezoek & Inspiratie -->
   <url>
     <loc>https://villavredestein.com/blog/bezoek-inspiratie</loc>

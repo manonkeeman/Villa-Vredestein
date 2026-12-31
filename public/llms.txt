@@ -58,6 +58,7 @@ Een huisbiografie over Villa Vredestein: negen hoofdstukken over wie er woonden,
 - [De omgeving](https://villavredestein.com/blog/omgeving)
 - [Maxim & Manon](https://villavredestein.com/blog/over-ons)
 - [Project Carpe Diem](https://villavredestein.com/blog/carpe-diem-design)
+- [ManonIT](https://villavredestein.com/blog/manonit)
 - [Bezoek en inspiratie](https://villavredestein.com/blog/bezoek-inspiratie)
 - [Kamer huren in Driebergen als IVA-student](https://villavredestein.com/blog/kamer-huren-driebergen-iva)
 
